@@ -55,8 +55,8 @@ books:
       thanks: "Your purchase helps support the development and maintenance of these free resources."
 
   - id: general
-    status: rc
-    badge: "Release candidate"
+    status: now
+    badge: "Available now"
     title: "General Class"
     pool: "2023–2027 question pool"
     cover: "/general2023.jpg"
@@ -69,8 +69,19 @@ books:
       - "<b>Operate like a pro:</b> SSB, CW, digital modes, DX, contesting, and more"
       - "<b>Stay safe and legal:</b> grounding, RF exposure, towers, and all the rules"
       - "<b>Study efficiently:</b> clear explanations that stay on topic"
-    note: "This book is in final review. Everything is believed to be accurate; please email support@hamstudy.org if you find any errors."
-    buy_soon: "PDF, EPUB and paperback editions are not available yet. The full book is free to read online now."
+    buy:
+      intro: "Support development and get offline access. From $11.99."
+      groups:
+        - label: "From SignalStuff"
+          items:
+            - { name: "PDF", note: "Multiple page sizes available", url: "https://signalstuff.com/products/hambook-general2023/?format=pdf", price: "<b>$11.99</b>" }
+            - { name: "E-Book (EPUB3)", url: "https://signalstuff.com/products/hambook-general2023/?format=epub", price: "<b>$11.99</b>" }
+            - { name: "Audiobook", note: "Text to speech, so it stays up to date", url: "https://signalstuff.com/products/hambook-general2023/?format=audiobook", price: "<b>$11.99</b>" }
+        - label: "Paperback from Amazon"
+          items:
+            - { name: "6\" × 9\" Paperback", url: "https://link.amazon/B0d2pdC5N", price: "<b>$21.99</b>" }
+            - { name: "8.5\" × 11\" Large Print", url: "https://link.amazon/B0fjeODUH", price: "<b>$31.99</b>" }
+      thanks: "Your purchase helps support the development and maintenance of these free resources."
 
   - id: extra
     status: draft
