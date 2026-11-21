@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="331" viewBox="0 7 640 331" role="img" aria-labelledby="title desc">
+<title id="title">La MUF y la LUF definen un intervalo utilizable</title><desc id="desc">Left, a range above LUF and below MUF supports ordinary skywave on the path. Right, LUF is higher than MUF, so no frequency satisfies both conditions. No numerical frequencies are shown.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111} .small{font-size:22px} .head{font-weight:bold} .wire{fill:none;stroke:#111;stroke-width:4;stroke-linecap:round;stroke-linejoin:round} .thin{fill:none;stroke:#555;stroke-width:2.5} .dash{stroke-dasharray:8 6} .arrow{fill:none;stroke:#111;stroke-width:3;marker-end:url(#arrow)} .box{fill:#fff;stroke:#111;stroke-width:2.5} .light{fill:#eee;stroke:#555;stroke-width:2} </style>
+
+<text x="179" y="35" class="head" text-anchor="middle">Intervalo utilizable</text><text x="473" y="35" class="head" text-anchor="middle">Sin intervalo</text><line x1="54" y1="328" x2="54" y2="72" class="arrow"/><text x="182" y="83" class="small" text-anchor="middle">Mayor frecuencia</text><rect x="101" y="130" width="160" height="130" fill="#ddd" class="c-passband-tint"/><line x1="92" y1="130" x2="276" y2="130" class="thin c-primary-stroke"/><line x1="92" y1="260" x2="276" y2="260" class="thin c-secondary-stroke"/><text x="180" y="117" class="" text-anchor="middle">MUF</text><text x="180" y="296" class="" text-anchor="middle">LUF</text><text x="180" y="188" class="small" text-anchor="middle">Rango</text><text x="180" y="219" class="small" text-anchor="middle">utilizable</text><line x1="380" y1="130" x2="565" y2="130" class="thin c-secondary-stroke"/><line x1="380" y1="260" x2="565" y2="260" class="thin c-primary-stroke"/><text x="473" y="117" class="" text-anchor="middle">LUF</text><text x="473" y="296" class="" text-anchor="middle">MUF</text><text x="473" y="191" class="small" text-anchor="middle">Muy débil</text><text x="473" y="223" class="small" text-anchor="middle">o sin retorno</text>
+<style id="semantic-color">.c-passband-tint{fill:#e0f2ee}.c-primary-stroke{stroke:#0068a8}.c-secondary-stroke{stroke:#b45309}</style>
+
+<!-- Keep the light palette for print and SVG readers without theme support. -->
+<style id="figure-theme">
+  @media screen and (prefers-color-scheme: dark) {
+    [fill="white"] { fill: #000000; }
+    [fill="#111"] { fill: #e9eef4; }
+    [fill="#ddd"] { fill: #344455; }
+    text { fill: #e9eef4; }
+    .wire { stroke: #e9eef4; }
+    .thin { stroke: #b8c5d4; }
+    .arrow { stroke: #e9eef4; }
+    .box { fill: #000000; stroke: #e9eef4; }
+    .light { fill: #24313f; stroke: #b8c5d4; }
+    .c-passband-tint { fill: #143c36; }
+    .c-primary-stroke { stroke: #79c6ff; }
+    .c-secondary-stroke { stroke: #ffc078; }
+  }
+</style>
+</svg>

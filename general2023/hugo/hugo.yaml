@@ -1,6 +1,38 @@
 # baseURL: 'https://hambook.org/tech2022'
-languageCode: 'en-us'
 title: 'The HamStudy General Class HamBook (2023 - 2027)'
+
+defaultContentLanguage: 'en'
+defaultContentLanguageInSubdir: false
+
+languages:
+  en:
+    languageName: "English"
+    languageCode: 'en-us'
+    contentDir: "content"
+    weight: 1
+  es:
+    languageName: "Español"
+    languageCode: 'es-PR'
+    title: 'El HamBook de HamStudy para la Clase General (2023 - 2027)'
+    contentDir: "content.es"
+    weight: 2
+    params:
+      figureDescriptions:
+        g7-1: >-
+          La Figura G7-1 es un diagrama esquemático con once componentes numerados. Los cables
+          unen los símbolos en un circuito, con una conexión de alimentación de CC positiva arriba,
+          una salida a la derecha y varios símbolos de tierra que marcan una conexión común. El
+          número 1 es un transistor de efecto de campo, con una flecha de puerta que apunta hacia
+          su canal. El número 2 es un transistor NPN, con la flecha del emisor apuntando hacia
+          afuera. El número 3 es un diodo común, con una barra recta en el cátodo. El número 4 es
+          un diodo varactor, con un par de placas adicionales como las de un condensador. El
+          número 5 es un diodo Zener, cuya barra de cátodo tiene los extremos doblados. El número
+          6 es un transformador con dos embobinados y líneas entre ellos que indican un núcleo
+          sólido. El número 7 es un inductor con una derivación conectada en un punto de su
+          bobina. Los números 8 y 10 son condensadores, cada uno dibujado con una placa recta y
+          una placa curva. El número 9 es un resistor fijo, dibujado en zigzag. El número 11 es un
+          potenciómetro, dibujado como un resistor con una flecha que lo toca para representar
+          una conexión ajustable.
 
 relativeURLs: false
 canonifyURLs: false
