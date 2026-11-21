@@ -7,7 +7,7 @@ status: publish1
 
 ### Sección 1.4: Transformadores y acoplamiento
 
-Como vimos en la sección anterior, la impedancia afecta cómo fluye la energía de RF por tu estación. Cuando transmites en una banda de HF nueva y tu radio muestra lecturas altas de ROE (“SWR”) y reduce la potencia, estás experimentando un desacople de impedancias (“mismatch”): una situación en la que tu transceptor y tu sistema de antena no están bien acoplados.
+Como vimos en la sección anterior, la impedancia afecta cómo fluye la energía de RF por tu estación. Cuando transmites en una banda de HF nueva y tu radio muestra lecturas altas de SWR y reduce la potencia, estás experimentando un desacople de impedancias (“mismatch”): una situación en la que tu transceptor y tu sistema de antena no están bien acoplados.
 
 En esta sección exploraremos los transformadores y las redes de acoplamiento, herramientas prácticas que ayudan a transferir potencia entre las distintas partes de tu estación.
 
@@ -17,7 +17,7 @@ En esta sección exploraremos los transformadores y las redes de acoplamiento, h
 
 Para la fuente resistiva que describe este teorema, resistencias iguales de fuente y de carga dan la máxima potencia en la carga. Cuando hay reactancia, la carga acoplada también necesita una reactancia opuesta. En la operación de la estación, la meta práctica es la carga que especifica el equipo, normalmente 50 ohmios con poca reactancia. Un desacople puede causar ondas reflejadas en la línea de alimentación, aumentar las pérdidas de la línea o hacer que el transmisor reduzca la potencia; la potencia reflejada no se pierde toda automáticamente.
 
-Tu radio podría mostrar una ROE (relación de ondas estacionarias) alta en algunas bandas pero no en otras, porque la impedancia de la antena varía con la frecuencia, lo que crea acoplamientos en algunas frecuencias y desacoples en otras.
+Tu radio podría mostrar una SWR (relación de ondas estacionarias) alta en algunas bandas pero no en otras, porque la impedancia de la antena varía con la frecuencia, lo que crea acoplamientos en algunas frecuencias y desacoples en otras.
 
 Veamos las herramientas que nos ayudan a acoplar impedancias distintas:
 
@@ -29,7 +29,7 @@ Los transformadores son dispositivos elegantes que transfieren energía entre ci
 
 En un transformador de dos embobinados, las bobinas primaria y secundaria comparten un núcleo. Cuando la corriente alterna fluye por el embobinado primario, crea un campo magnético cambiante que induce un voltaje en el embobinado secundario. La corriente fluye cuando una carga completa ese circuito. La relación de vueltas (espiras) entre estos embobinados determina cómo se transforman el voltaje, la corriente y la impedancia.
 
-Un uso común de un transformador es convertir entre distintos voltajes de CA. Por ejemplo, supón que un transformador tiene diez vueltas en el primario por cada vuelta en el secundario. Con 120 V CA en el embobinado primario, obtienes ($\frac{1}{10} \cdot 120V$) = 12 V CA a la salida. Este es el primer paso básico en muchos diseños sencillos de fuentes de poder (en el examen: fuente de alimentación). Como los transformadores funcionan con señales de CA, también pueden cambiar el voltaje *o la impedancia* de señales de audio o de RF cuando están diseñados para esa frecuencia y esa potencia.
+Un uso común de un transformador es convertir entre distintos voltajes de AC (en el examen: CA). Por ejemplo, supón que un transformador tiene diez vueltas en el primario por cada vuelta en el secundario. Con 120 V AC en el embobinado primario, obtienes ($\frac{1}{10} \cdot 120V$) = 12 V AC a la salida. Este es el primer paso básico en muchos diseños sencillos de fuentes de poder (en el examen: fuente de alimentación). Como los transformadores funcionan con señales de AC, también pueden cambiar el voltaje *o la impedancia* de señales de audio o de RF cuando están diseñados para esa frecuencia y esa potencia.
 
 ##### Cómo entender la relación de vueltas
 
@@ -37,7 +37,7 @@ Un uso común de un transformador es convertir entre distintos voltajes de CA. P
 
 En un transformador ideal, la relación de vueltas determina cómo cambian el voltaje, la corriente y la impedancia:
 
-![Un transformador enlaza dos circuitos separados a través de un núcleo magnético. Una fuente de CA alimenta el embobinado primario a la izquierda; el embobinado secundario a la derecha alimenta una carga. No hay conexión directa por cable entre los embobinados. El secundario tiene el doble de vueltas que el primario. En este transformador ideal, eso da el doble del voltaje del primario en el secundario y la mitad de la corriente del primario a través de su carga, con la misma potencia transferida. Las flechas indican la corriente en cada circuito.](../../../images/s1-4-transformer-ratios-es.svg)
+![Un transformador enlaza dos circuitos separados a través de un núcleo magnético. Una fuente de AC alimenta el embobinado primario a la izquierda; el embobinado secundario a la derecha alimenta una carga. No hay conexión directa por cable entre los embobinados. El secundario tiene el doble de vueltas que el primario. En este transformador ideal, eso da el doble del voltaje del primario en el secundario y la mitad de la corriente del primario a través de su carga, con la misma potencia transferida. Las flechas indican la corriente en cada circuito.](../../../images/s1-4-transformer-ratios-es.svg)
 {.img-centered caption="El doble de vueltas en el secundario duplica el voltaje y reduce a la mitad la corriente de carga, con la misma potencia transferida en un transformador ideal."}
 
 * **Relación de vueltas**: Una comparación de las vueltas de los dos embobinados. En estas fórmulas, $p$ es el primario, $s$ es el secundario y $n$ significa las vueltas del secundario divididas entre las vueltas del primario ($N_s/N_p$)
@@ -95,7 +95,7 @@ Como la potencia ($P = I \cdot E$) se mantiene aproximadamente constante (menos 
 
 Resolvamos un ejemplo práctico que podría aparecer en tu examen:
 
-¿Cuál es el voltaje de salida de un transformador con un primario de 500 vueltas y un secundario de 1500 vueltas cuando se aplican 120 V CA al primario? {{< link id="G5C06" >}}
+¿Cuál es el voltaje de salida de un transformador con un primario de 500 vueltas y un secundario de 1500 vueltas cuando se aplican 120 V AC al primario? {{< link id="G5C06" >}}
 
 Usando la fórmula de transformación de voltaje:
 
@@ -146,6 +146,6 @@ Conectar un coaxial a una antena balanceada también puede permitir una corrient
 
 #### Redes de acoplamiento LC
 
-Además de los transformadores, las combinaciones sencillas de inductores y condensadores (capacitores), o redes LC, también pueden acoplar impedancias. Aparecen en varias configuraciones (redes en L, en Pi o en T) en los sintonizadores de antena y en los circuitos de salida de los amplificadores. En un sintonizador de antena (“tuner”), la red ayuda a que tu transmisor vea la carga de 50 ohmios que espera. Un buen acoplamiento en la entrada no elimina las pérdidas de la línea de alimentación ni hace eficiente una antena ineficiente.
+Además de los transformadores, las combinaciones sencillas de inductores y capacitores, o redes LC, también pueden acoplar impedancias. Aparecen en varias configuraciones (redes en L, en Pi o en T) en los sintonizadores de antena y en los circuitos de salida de los amplificadores. En un sintonizador de antena (“tuner”), la red ayuda a que tu transmisor vea la carga de 50 ohmios que espera. Un buen acoplamiento en la entrada no elimina las pérdidas de la línea de alimentación ni hace eficiente una antena ineficiente.
 
-Cuando cambies de banda, compara la ROE con los límites de tu transmisor para la potencia que piensas usar. Si estás dentro de esos límites, normalmente se gana poco con ajustar el sintonizador hasta lograr una lectura perfecta de 1:1.
+Cuando cambies de banda, compara la SWR con los límites de tu transmisor para la potencia que piensas usar. Si estás dentro de esos límites, normalmente se gana poco con ajustar el sintonizador hasta lograr una lectura perfecta de 1:1.

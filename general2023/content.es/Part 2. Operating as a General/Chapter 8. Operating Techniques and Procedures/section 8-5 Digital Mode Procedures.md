@@ -27,13 +27,13 @@ FT8 y varios modos relacionados comparten una convención de banda lateral. Dent
 
 > **Información clave:**
 > - USB es la banda lateral estándar para las señales JT65, JT9, FT4 y FT8 cuando se utiliza AFSK. {{< link id="G2E05" >}}
-> - FT8 se encuentra comúnmente aproximadamente entre 14.074 MHz y 14.077 MHz. {{< link id="G2E15" >}}
+> - Una ubicación común para FT8 es aproximadamente entre 14.074 MHz y 14.077 MHz. {{< link id="G2E15" >}}
 
 La convención de USB se mantiene aun en las bandas donde la voz en SSB normalmente usa LSB. La etiqueta del modo de datos de un radio puede variar, así que sigue las instrucciones del software y del radio para la configuración adecuada basada en USB.
 
 Para FT8 en 20 metros, el ajuste de dial usual en USB es 14.074 MHz. Las señales individuales ocupan distintas posiciones por encima de esa frecuencia dentro de la banda de paso de audio que muestra la cascada (“waterfall”). Por ejemplo, un desplazamiento de audio de 1,500 Hz coloca una señal transmitida cerca de 14.0755 MHz. Escoger otra posición dentro de esa banda de paso no es lo mismo que cambiar la frecuencia del dial del radio.
 
-El tiempo determina cuándo usar esa posición:
+La sincronización determina cuándo usar esa posición:
 
 > **Información clave:** Al responder a una estación que llama CQ en FT8, busca una frecuencia libre durante la franja de tiempo alterna a la de la estación que llama. {{< link id="G2E04" >}}
 
@@ -48,7 +48,7 @@ Un intercambio normal establece los indicativos, pasa los reportes de señal y a
 
 #### Cómo enviar mensajes por Winlink
 
-Winlink ofrece otra opción: enviar un mensaje escrito a través de una red para que el destinatario lo recoja más tarde, igual que el correo electrónico común. Le puede servir a un operador que tiene conexión por radio pero no tiene acceso local a internet:
+Winlink ofrece otra opción: enviar un mensaje escrito a través de una red para que el destinatario lo recoja más tarde, de forma muy parecida al correo electrónico común. Le puede servir a un operador que tiene conexión por radio pero no tiene acceso local a internet:
 
 > **Información clave:**
 > - Winlink es una red de radioaficionados para enviar y recibir correo electrónico por internet, una forma de radio por paquetes (“packet radio”) y una red inalámbrica capaz de operar tanto en VHF como en HF. {{< link id="G2E12" >}}

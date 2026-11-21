@@ -87,7 +87,7 @@ Las **antenas direccionales** concentran tu señal, y la exposición a RF, en di
 
 Las **antenas interiores** necesariamente están cerca de los espacios donde vive la gente. Ese dipolo en el ático podría estar a solo unos pies por encima de tu cuarto. Operar desde un apartamento con una antena interior exige prestar mucha atención a los niveles de potencia y a quién está cerca cuando transmites. Incluye los espacios ocupados de arriba, de abajo y de al lado, y usa un método de evaluación válido a esas distancias cortas.
 
-Las **estaciones de baja potencia** no están exentas automáticamente de las reglas. Un milivatio es 0.001 vatios. Las reglas actuales incluyen una exención de la evaluación rutinaria para una fuente individual con una potencia disponible promediada en el tiempo igual o menor que esa. La obligación general de evitar la exposición excesiva sigue aplicando. Por encima de esa potencia, revisa los criterios de exención o de evaluación aplicables; la baja potencia por sí sola no establece un margen seguro a cualquier distancia.
+Las **estaciones de baja potencia** no están exentas automáticamente de las reglas. Un milivatio es 0.001 vatios. Las reglas actuales incluyen una exención de la evaluación rutinaria para una fuente individual con una potencia disponible promediada en el tiempo igual o menor que esa. La obligación general de evitar la exposición excesiva sigue aplicando. Por encima de esa potencia, revisa los criterios de exención o de evaluación aplicables; la baja potencia por sí sola no establece un margen seguro a todas las distancias.
 
 #### La exposición y las quemaduras por contacto son problemas distintos
 

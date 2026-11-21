@@ -58,6 +58,6 @@ Una señal de RTTY puede ser fuerte y parecer bien sintonizada y aun así produc
 
 Seleccionar la banda lateral de recepción equivocada invierte la relación entre marca y espacio. La mayoría de los programas de RTTY también tienen un control **Reverse** que intercambia su interpretación de esos tonos. La velocidad en baudios tiene que coincidir con la velocidad de la estación que transmite; unos 45 baudios es lo común para el RTTY de radioaficionados en HF.
 
-Verifica el ajuste de banda lateral o de **Reverse**, y luego confirma la velocidad en baudios y el desplazamiento. Cambia un ajuste a la vez para que puedas identificar qué fue lo que corrigió el problema.
+Verifica el ajuste de banda lateral o de Reverse, y luego confirma la velocidad en baudios y el desplazamiento. Cambia un ajuste a la vez para que puedas identificar qué fue lo que corrigió el problema.
 
 Los medidores del radio y la cascada son verificaciones útiles. El equipo de prueba puede mostrar más sobre la forma de onda transmitida y el sistema de antena.

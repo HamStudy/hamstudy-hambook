@@ -24,7 +24,7 @@ Este diagrama en forma de 8 significa que tu señal radia *con más fuerza de co
 
 #### La altura transforma el rendimiento de tu dipolo
 
-La altura de un dipolo afecta tanto su diagrama de radiación como la impedancia de su punto de alimentación. Mover el mismo alambre puede cambiar las estaciones que alcanzas y la ROE (“SWR”) que ve tu radio.
+La altura de un dipolo afecta tanto su diagrama de radiación como la impedancia de su punto de alimentación. Mover el mismo alambre puede cambiar las estaciones que alcanzas y la SWR que ve tu radio.
 
 Cuando montas un dipolo bajo (a menos de media longitud de onda de altura), las reflexiones del suelo le dan otra forma a su diagrama de radiación. A ángulos de elevación altos —ángulos por encima del horizonte—, la señal se reparte *casi por igual en todas las direcciones de la brújula*, o azimut. {{< link id="G9B05" >}}
 
@@ -32,13 +32,13 @@ Cuando montas un dipolo bajo (a menos de media longitud de onda de altura), las 
 > - Si una antena dipolo horizontal de HF está a menos de 1/2 longitud de onda de altura, su diagrama de radiación azimutal es casi omnidireccional a ángulos de elevación mayores de unos 45 grados 
 > - La impedancia del punto de alimentación de una antena dipolo de 1/2 onda horizontal disminuye continuamente a medida que su altura se baja hasta 1/10 de la longitud de onda sobre el suelo {{< link id="G9B07" >}}
 
-Cerca del suelo, bajar el alambre tiende a *reducir la impedancia de su punto de alimentación*. A mayores alturas, las reflexiones del suelo pueden hacer que la impedancia suba o baje. Verifica la ROE después de que la antena esté a su altura de trabajo.
+Cerca del suelo, bajar el alambre tiende a *reducir la impedancia de su punto de alimentación*. A mayores alturas, las reflexiones del suelo pueden hacer que la impedancia suba o baje. Verifica la SWR después de que la antena esté a su altura de trabajo.
 
 Un dipolo bajo envía gran parte de su señal hacia arriba. Esto le conviene al NVIS (onda ionosférica de incidencia casi vertical), que usa señales de ángulo alto para contactos regionales. Un dipolo más alto puede dar más radiación útil de ángulo bajo para DX. Volveremos al NVIS más adelante en esta sección.
 
 #### La magia del punto de alimentación: cómo controlar la impedancia
 
-La altura no es lo único que afecta el acople. También importa dónde conectas la línea de alimentación. Un dipolo presenta impedancias diferentes en distintos puntos a lo largo de su largo.
+La altura no es lo único que afecta el acople. También importa dónde conectas la línea de alimentación. Un dipolo presenta impedancias diferentes en distintos puntos de su largo.
 
 > **Información clave:** La impedancia del punto de alimentación de un dipolo de 1/2 onda aumenta continuamente cuando dicho punto se mueve desde el centro hacia los extremos. {{< link id="G9B08" >}}
 
@@ -71,7 +71,7 @@ No todo el mundo tiene dos soportes altos con la separación perfecta para un di
 ![Vista lateral de un dipolo en V invertida. Un mástil central alto sostiene el punto de alimentación en la parte más alta de la antena. Dos patas de alambre iguales bajan inclinadas hacia afuera, con una leve curvatura, y forman una V al revés. Cada alambre termina en un aislador, seguido de una soga de soporte hasta un anclaje bajo; las puntas del alambre quedan por encima del suelo. El coaxial sube desde el radio hasta el punto de alimentación central, donde alimenta ambas patas del dipolo. El mástil y las sogas de soporte mantienen la antena en su lugar.](../../../images/s4-3-inverted-v-es.svg)
 {.img-centered .mw-70 .img-mobile-full}
 
-Además de ahorrarte un soporte alto, las patas inclinadas cambian el diagrama de radiación y la impedancia del punto de alimentación. Pueden dar una cobertura útil en más direcciones que un dipolo horizontal. La impedancia también puede quedar cerca de 50 ohmios, aunque el ángulo, la altura y el entorno afectan el acople. Mide la ROE una vez esté montada. En muchos patios, una V invertida es una buena forma de acomodar un dipolo útil en el espacio disponible.
+Además de ahorrarte un soporte alto, las patas inclinadas cambian el diagrama de radiación y la impedancia del punto de alimentación. Pueden dar una cobertura útil en más direcciones que un dipolo horizontal. La impedancia también puede quedar cerca de 50 ohmios, aunque el ángulo, la altura y el entorno afectan el acople. Mide la SWR una vez esté montada. En muchos patios, una V invertida es una buena forma de acomodar un dipolo útil en el espacio disponible.
 
 #### Antenas alimentadas por un extremo: libertad para la línea de alimentación
 
@@ -142,9 +142,9 @@ Ese alambre todavía necesita un camino de retorno para la corriente de RF. Sin 
 
 > **Información clave:** Una característica de una antena de HF de alambre de longitud aleatoria conectada directamente al transmisor es que el equipo de la estación puede conducir corrientes de RF significativas.
 
-Esta RF no deseada puede hacer que un micrófono te dé una quemadura de RF o interferir con los equipos electrónicos cercanos. Un contrapeso proporciona un camino de retorno planificado. Un choque adecuado puede ayudar a mantener la corriente no deseada fuera de los cables de conexión, mientras el sintonizador se encarga del acople de impedancias. Estas piezas trabajan juntas; lograr una ROE baja por sí solo no resuelve el problema del camino de retorno. Con un arreglo adecuado, un alambre que quepa en tu espacio todavía puede lograr contactos útiles en HF.
+Esta RF no deseada puede hacer que un micrófono te dé una quemadura de RF o interferir con los equipos electrónicos cercanos. Un contrapeso proporciona un camino de retorno planificado. Un choque adecuado puede ayudar a mantener la corriente no deseada fuera de los cables de conexión, mientras el sintonizador se encarga del acople de impedancias. Estas piezas trabajan juntas; lograr una SWR baja por sí solo no resuelve el problema del camino de retorno. Con un arreglo adecuado, un alambre que quepa en tu espacio todavía puede lograr contactos útiles en HF.
 
-#### NVIS: tu potencia para la comunicación regional
+#### NVIS: tu gran herramienta para la comunicación regional
 
 Antes vimos cómo un dipolo bajo puede favorecer a las estaciones cercanas. Eso se vuelve útil durante las redes de emergencia o cuando quieres cubrir tu región en lugar de trabajar DX lejano. La onda ionosférica de incidencia casi vertical (NVIS) usa señales que se envían casi directamente hacia arriba y que la ionosfera devuelve a la región circundante.
 
@@ -158,7 +158,7 @@ Los privilegios de la licencia General incluyen las nueve bandas de HF de radioa
 
 ¿Poco espacio? Las antenas se encogen a medida que sube la frecuencia. Un dipolo de media onda que necesita unos 132 pies en 80 metros cabe en unos 16 pies en 10 metros. Los lazos pequeños de transmisión, las antenas acortadas con bobinas de carga y las instalaciones en el ático ofrecen otras opciones cuando una antena exterior de tamaño completo no cabe.
 
-Escoge la altura según los contactos que quieres hacer: una antena alta para DX y una antena baja para NVIS sirven a trayectos distintos. Usa un balun o un choque adecuado donde el diseño lo pida, verifica la ROE después de la instalación y protege de la intemperie las conexiones exteriores.
+Escoge la altura según los contactos que quieres hacer: una antena alta para DX y una antena baja para NVIS sirven a trayectos distintos. Usa un balun o un choque adecuado donde el diseño lo pida, verifica la SWR después de la instalación y protege de la intemperie las conexiones exteriores.
 
 Recuerda que hasta las antenas modestas trabajan DX cuando las condiciones cooperan. Enfócate en montar algo en el aire y luego mejóralo con el tiempo. Tu primera antena no será la última, pero será la que te ponga en marcha.
 

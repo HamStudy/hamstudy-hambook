@@ -15,7 +15,7 @@ Lo básico es lo mismo para casi cualquier estación de HF: un transceptor, una 
 
 **Transceptor**: El corazón de tu estación, que combina el transmisor y el receptor en una sola caja. La mayoría de los transceptores de HF modernos entregan 100 vatios y cubren de 160 a 10 metros. Otras opciones pueden tener bandas adicionales o menos bandas, especializarse en operación súper portátil de baja potencia u ofrecer capacidades avanzadas de radio definido por software (SDR).
 
-**Fuente de energía**: La mayoría de los transceptores de HF de 100 vatios funcionan con 13.8 voltios de CC (“DC”) y consumen de 20 a 25 amperios a plena potencia. Eso puede venir de una fuente de poder (“power supply”) de CA (“AC”) a CC, de una batería o de un cable de calibre grueso conectado a la batería de tu vehículo. Sigue las instrucciones de los fabricantes del radio y del vehículo en cuanto al calibre del cable, los fusibles y las conexiones a la batería; el enchufe de accesorios de un vehículo y su cableado podrían no aguantar tanta corriente.
+**Fuente de energía**: La mayoría de los transceptores de HF de 100 vatios funcionan con 13.8 voltios de DC y consumen de 20 a 25 amperios a plena potencia. Eso puede venir de una fuente de poder (“power supply”) de AC a DC, de una batería o de un cable de calibre grueso conectado a la batería de tu vehículo. Sigue las instrucciones de los fabricantes del radio y del vehículo en cuanto al calibre del cable, los fusibles y las conexiones a la batería; el enchufe de accesorios de un vehículo y su cableado podrían no aguantar tanta corriente.
 
 **Línea de alimentación**: Conecta el transceptor a la antena.
 
@@ -37,30 +37,30 @@ Un sintonizador en el radio no cambia la frecuencia de resonancia de la antena n
 
 Muchos transceptores traen un sintonizador integrado, aunque por lo general estos solo manejan un rango limitado de impedancias. Los sintonizadores externos a menudo pueden acoplar una variedad más amplia de sistemas de antena.
 
-##### Monitoreo de la ROE
+##### Monitoreo de la SWR
 
-La [Sección 4.2]({{% pageref "4.2" %}}) explicó la ROE (“SWR”) como la medida de qué tan bien acoplado está tu sistema de antena. Un medidor de ROE te pone ese número delante mientras operas, y resuelve más de un problema. Muestra el acoplamiento en el punto donde lo conectas y verifica el acoplamiento del lado del radio cuando lo colocas entre el radio y un sintonizador. Muchos medidores también muestran si tu transmisor está entregando potencia. Una buena lectura en el radio no prueba, por sí sola, un buen acoplamiento en la antena.
+La [Sección 4.2]({{% pageref "4.2" %}}) explicó la SWR (en el examen: ROE) como la medida de qué tan bien acoplado está tu sistema de antena. Un medidor de SWR te pone ese número delante mientras operas, y resuelve más de un problema. Muestra el acoplamiento en el punto donde lo conectas y verifica el acoplamiento del lado del radio cuando lo colocas entre el radio y un sintonizador. Muchos medidores también muestran si tu transmisor está entregando potencia. Una buena lectura en el radio no prueba, por sí sola, un buen acoplamiento en la antena.
 
-Muchos transceptores modernos incluyen un medidor de ROE integrado. Si el tuyo no lo tiene, o si necesitas una lectura en otro punto o a otro nivel de potencia, puedes añadir uno de dos instrumentos muy parecidos:
+Muchos transceptores modernos incluyen un medidor de SWR integrado. Si el tuyo no lo tiene, o si necesitas una lectura en otro punto o a otro nivel de potencia, puedes añadir uno de dos instrumentos muy parecidos:
 
 > **Información clave:** Con un vatímetro direccional (“directional wattmeter”) se puede determinar la relación de ondas estacionarias (“SWR”). {{< link id="G4B10" >}}
 
-* **Vatímetro direccional**: Mide por separado la potencia directa (“forward”) y la potencia reflejada. Al comparar las dos obtienes la ROE, y muchos medidores traen una práctica escala de ROE integrada. La lectura de potencia directa también sirve para verificar “¿de verdad estoy transmitiendo?”. El flujo neto de potencia en el medidor es la potencia directa menos la potencia reflejada; la potencia directa por sí sola no te dice cuánta llega a la antena o sale de ella.
+* **Vatímetro direccional**: Mide por separado la potencia directa (“forward”) y la potencia reflejada. Al comparar las dos obtienes la SWR, y muchos medidores traen una práctica escala de SWR integrada. La lectura de potencia directa también sirve para verificar “¿de verdad estoy transmitiendo?”. El flujo neto de potencia en el medidor es la potencia directa menos la potencia reflejada; la potencia directa por sí sola no te dice cuánta llega a la antena o sale de ella.
 
-* **Medidor de ROE**: Muestra la ROE directamente. Por dentro suele ser el mismo dispositivo básico que un vatímetro direccional, solo que presenta menos información de una forma más sencilla.
+* **Medidor de SWR**: Muestra la SWR directamente. Por dentro suele ser el mismo dispositivo básico que un vatímetro direccional, solo que presenta menos información de una forma más sencilla.
 
-![Una fuente de energía de CC alimenta el transceptor. De izquierda a derecha, la señal de transmisión pasa del transceptor a través de un medidor de ROE, un sintonizador opcional de la estación, la línea de alimentación y la antena. El medidor está antes del sintonizador, así que verifica el acoplamiento que se le presenta al radio. Una buena lectura ahí no prueba que la línea de alimentación y la antena estén acopladas.](../../../images/s7-1-station-signal-path-es.svg)
-{.img-centered .img-xlarge .img-mobile-full caption="El medidor de ROE verifica el acoplamiento que se le presenta al radio. Un sintonizador de la estación puede mejorar ese acoplamiento mientras sigue habiendo un desacople en la línea de alimentación más allá de él."}
+![Una fuente de energía de DC alimenta el transceptor. De izquierda a derecha, la señal de transmisión pasa del transceptor a través de un medidor de SWR, un sintonizador opcional de la estación, la línea de alimentación y la antena. El medidor está antes del sintonizador, así que verifica el acoplamiento que se le presenta al radio. Una buena lectura ahí no prueba que la línea de alimentación y la antena estén acopladas.](../../../images/s7-1-station-signal-path-es.svg)
+{.img-centered .img-xlarge .img-mobile-full caption="El medidor de SWR verifica el acoplamiento que se le presenta al radio. Un sintonizador de la estación puede mejorar ese acoplamiento mientras sigue habiendo un desacople en la línea de alimentación más allá de él."}
 
-Estos medidores también se ganan su lugar mucho después del día de la instalación. El clima, los daños a la antena, los problemas en la línea de alimentación y otros factores pueden cambiar las características de tu sistema de antena con el tiempo. Una ROE que sube poco a poco suele ser tu primer aviso de que algo afuera necesita atención. Vigilar la ROE se vuelve más importante a medida que aumenta la potencia, tanto para proteger tu equipo como para que tu señal siga llegando a donde quieres.
+Estos medidores también se ganan su lugar mucho después del día de la instalación. El clima, los daños a la antena, los problemas en la línea de alimentación y otros factores pueden cambiar las características de tu sistema de antena con el tiempo. Una SWR que sube poco a poco suele ser tu primer aviso de que algo afuera necesita atención. Vigilar la SWR se vuelve más importante a medida que aumenta la potencia, tanto para proteger tu equipo como para que tu señal siga llegando a donde quieres.
 
 ##### Analizador de antenas
 
-Un medidor de ROE es excelente para vigilar las cosas mientras operas, pero tiene dos limitaciones. Requiere que transmitas para hacer una medición, y solo muestra la ROE en la frecuencia en la que estás transmitiendo. Cuando estás construyendo, ajustando o buscando averías en una antena, lo que quieres es un instrumento que genere su propia señal de prueba de baja potencia: un analizador de antenas.
+Un medidor de SWR es excelente para vigilar las cosas mientras operas, pero tiene dos limitaciones. Requiere que transmitas para hacer una medición, y solo muestra la SWR en la frecuencia en la que estás transmitiendo. Cuando estás construyendo, ajustando o buscando averías en una antena, lo que quieres es un instrumento que genere su propia señal de prueba de baja potencia: un analizador de antenas.
 
 > **Información clave:** Cuando se utiliza un analizador de antena para mediciones de ROE (“SWR”), deben estar conectadas la antena y la línea de alimentación. {{< link id="G4B11" >}}
 
-Los analizadores te permiten probar antenas antes de instalarlas, localizar averías midiendo en distintos puntos del sistema, identificar una línea de alimentación dañada y graficar la ROE y la impedancia a lo largo de una banda. Un analizador puede ayudar con las verificaciones iniciales, pero haz las mediciones finales con la antena en su posición definitiva. Su altura y los objetos cercanos pueden cambiar el resultado. Más adelante en este capítulo profundizaremos en lo que los analizadores pueden medir.
+Los analizadores te permiten probar antenas antes de instalarlas, localizar averías midiendo en distintos puntos del sistema, identificar una línea de alimentación dañada y graficar la SWR y la impedancia a lo largo de una banda. Un analizador puede ayudar con las verificaciones iniciales, pero haz las mediciones finales con la antena en su posición definitiva. Su altura y los objetos cercanos pueden cambiar el resultado. Más adelante en este capítulo profundizaremos en lo que los analizadores pueden medir.
 
 ##### Amplificador
 

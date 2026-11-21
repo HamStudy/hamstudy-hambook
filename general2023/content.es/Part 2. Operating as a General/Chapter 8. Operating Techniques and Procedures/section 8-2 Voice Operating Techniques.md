@@ -49,9 +49,7 @@ Para invitar a un contacto con cualquier estación disponible, llama CQ:
 
 Por ejemplo:
 
-> “CQ CQ CQ, this is W1ABC, Whiskey One Alpha Bravo Charlie, calling CQ and standing by.”
->
-> (“CQ CQ CQ, esta es W1ABC, Whiskey Uno Alpha Bravo Charlie, llamando CQ y a la escucha”).
+> “CQ CQ CQ, this is W1ABC, Whiskey One Alpha Bravo Charlie, calling CQ and standing by.” (“CQ CQ CQ, esta es W1ABC, Whiskey Uno Alpha Bravo Charlie, llamando CQ y a la escucha”).
 
 La pausa para escuchar es parte de la llamada. Una estación no puede contestar mientras tú sigues transmitiendo. Cuando contestes el CQ de otra persona, espera esa pausa y da su indicativo seguido del tuyo: “W2XYZ, this is W1ABC, Whiskey One Alpha Bravo Charlie”.
 
@@ -59,7 +57,7 @@ Unirse a una conversación que ya está en curso es distinto de comenzar una:
 
 > **Información clave:** La forma recomendada de entrar (“break-in”) a un contacto de fonía es decir tu indicativo una vez. {{< link id="G2A08" >}}
 
-Espera una pausa y da tu indicativo. Deja que los participantes te reconozcan antes de unirte a la conversación. Si no contestan, puede que no te hayan escuchado; evita llamar una y otra vez por encima de su intercambio. CQ invita a un contacto nuevo, así que no es la forma correcta de entrar aquí.
+Espera una pausa y da tu indicativo. Deja que los participantes te reconozcan antes de intervenir en la conversación. Si no contestan, puede que no te hayan escuchado; evita llamar una y otra vez por encima de su intercambio. CQ invita a un contacto nuevo, así que no es la forma correcta de entrar aquí.
 
 #### Intercambia lo que el otro operador necesita
 
@@ -71,9 +69,7 @@ Un reporte de voz da la legibilidad del 1 al 5 y luego la intensidad de la seña
 
 En un primer contacto corto, podrías decir:
 
-> “W2XYZ, you’re five and seven. My name is Alex, and I’m in Denver, Colorado. How do you copy? W1ABC.”
->
-> (“W2XYZ, te copio cinco siete. Mi nombre es Alex y estoy en Denver, Colorado. ¿Cómo me copias? W1ABC”).
+> “W2XYZ, you’re five and seven. My name is Alex, and I’m in Denver, Colorado. How do you copy? W1ABC.” (“W2XYZ, te copio cinco siete. Mi nombre es Alex y estoy en Denver, Colorado. ¿Cómo me copias? W1ABC”).
 
 La otra estación puede devolver un reporte, su nombre y su ubicación. El intercambio puede terminar ahí o continuar con el equipo y otros temas. Si no captas algo, señala la parte que necesitas: “Please repeat your city” (“por favor, repite tu ciudad”) le dice al otro operador exactamente qué volver a enviar.
 

@@ -65,8 +65,8 @@ La edad mínima aplica a la función de examinador, no a la obtención de una li
 
 #### Del estudio a la operación
 
-Mientras te preparas para el examen, usa las preguntas enlazadas para identificar los temas que todavía necesitas repasar. Cuando una respuesta no esté clara, vuelve a la explicación y trabaja el ejemplo.
+Mientras te preparas para el examen, usa las preguntas enlazadas para identificar los temas que todavía necesitas repasar. Cuando una respuesta no esté clara, vuelve a la explicación y repasa el ejemplo paso a paso.
 
-Una vez que logres subir de categoría, escoge una actividad que te interese y empieza con un contacto que tu estación pueda manejar. Ten a mano una tabla de bandas, busca una estación que esté llamando CQ y tómate tiempo para escuchar. Cuando estés listo, contesta el llamado. Un reporte de señal y tu nombre bastan para empezar una conversación.
+Una vez que logres subir de clase, escoge una actividad que te interese y empieza con un contacto que tu estación pueda manejar. Ten a mano una tabla de bandas, busca una estación que esté llamando CQ y tómate tiempo para escuchar. Cuando estés listo, contesta el llamado. Un reporte de señal y tu nombre bastan para empezar una conversación.
 
 <!-- Editorial sources, checked 2026-09-26: 47 CFR 97.5, 97.9(b), 97.21, 97.25, 97.119(f), 97.505, 97.509, 97.511, 97.519, and 1.949; current questions G1D01–G1D04 and G1D06–G1D11. -->

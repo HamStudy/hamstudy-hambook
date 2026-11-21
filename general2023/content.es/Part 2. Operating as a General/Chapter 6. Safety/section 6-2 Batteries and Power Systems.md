@@ -33,7 +33,7 @@ Aquí está la trampa: el voltaje baja bajo carga. Una caída repentina cuando t
 
 Cuando tu transmisor exige más de 20 amperios, la resistencia interna determina si la batería cumple o te decepciona. Una resistencia interna alta causa una caída de voltaje considerable bajo carga, lo que puede hacer que tu transmisor se apague o funcione mal. Revisa la corriente de descarga nominal de la batería y su voltaje bajo carga, en lugar de confiar solo en una etiqueta de “alta tasa de descarga”. Un cortocircuito entre los terminales de la batería puede producir una corriente peligrosa; no dejes que herramientas o joyas los unan.
 
-La batería de arranque de un carro tiene una resistencia interna muy baja, así que puede suministrar los cientos de amperios que consume el motor de arranque (“starter”) para prender el carro. Está diseñada para mantenerse casi siempre cargada, y las descargas profundas repetidas acortan rápido su vida. Las baterías de ciclo profundo toleran ciclos repetidos, pero a menudo tienen una resistencia más alta. AGM (Absorbed Glass Mat, fibra de vidrio absorbente) describe cómo una batería de plomo-ácido retiene su electrolito, no si es una batería de arranque o de ciclo profundo. Un modelo AGM certificado para ciclo profundo y para tu corriente de transmisión puede funcionar bien para la radioafición.
+La batería de arranque de un carro tiene una resistencia interna muy baja, así que puede suministrar los cientos de amperios que consume el motor de arranque (“starter”) para prender el carro. Está diseñada para mantenerse casi siempre cargada, y las descargas profundas repetidas acortan rápido su vida. Las baterías de ciclo profundo toleran ciclos repetidos, pero a menudo tienen una resistencia más alta. AGM (Absorbed Glass Mat, fibra de vidrio absorbente) describe cómo una batería de plomo-ácido retiene su electrolito, no si es una batería de arranque o de ciclo profundo. Un modelo AGM especificado para ciclo profundo y para tu corriente de transmisión puede funcionar bien para la radioafición.
 
 #### Baterías de litio: un estándar en crecimiento
 
@@ -65,7 +65,7 @@ Está ahí mismo. Ya está cableado. Hasta tiene un enchufe conveniente...
 
 > **Información clave:** El voltaje CC (“DC”) para un transceptor de HF de 100 vatios no se debe suministrar desde la toma de energía auxiliar de un vehículo, porque el cableado de la toma puede ser inadecuado para la corriente que consume el transceptor. {{< link id="G4E04" >}}
 
-La capacidad de los receptáculos de accesorios varía, y muchos no pueden suministrar la corriente que necesita un transceptor de 100 vatios. Cable fino, fusibles pequeños y conectores que no se diseñaron para más de 20 amperios suman problemas. En el mejor de los casos, se te funden fusibles en los momentos menos oportunos. En el peor, el cableado se recalienta sin que nadie lo note en algún lugar detrás del tablero. No lo hagas.
+La capacidad de los enchufes de accesorios varía, y muchos no pueden suministrar la corriente que necesita un transceptor de 100 vatios. Cable fino, fusibles pequeños y conectores que no se diseñaron para más de 20 amperios suman problemas. En el mejor de los casos, se te funden fusibles en los momentos menos oportunos. En el peor, el cableado se recalienta sin que nadie lo note en algún lugar detrás del tablero. No lo hagas.
 
 #### Carga solar
 
@@ -112,7 +112,7 @@ Cuando el sol no brilla y las baterías están bajas, el generador (planta eléc
 
 El escape de un generador contiene monóxido de carbono: incoloro, inodoro y mortal. No lo puedes oler, no lo puedes ver y, para cuando sientes los síntomas, puede que estés demasiado confundido para salvarte.
 
-> **Información clave:** Un generador de emergencia debe operarse en un área bien ventilada. {{< link id="G0B09" >}}
+> **Información clave:** En una instalación de generador de emergencia, el generador debe estar ubicado en un área bien ventilada. {{< link id="G0B09" >}}
 
 Para un generador portátil de combustible, “bien ventilado” significa *al aire libre*, nunca dentro de una casa o un garaje, aunque tenga las puertas o ventanas abiertas. El escape todavía puede entrar a un edificio desde un generador que está afuera, así que estar afuera por sí solo no garantiza una ubicación segura.
 

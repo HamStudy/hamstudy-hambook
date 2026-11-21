@@ -9,7 +9,7 @@ status: publish1
 
 Acabas de hacer tu primer contacto transatlántico. La estación europea te da un reporte de “cinco por tres”: perfectamente legible, pero tu señal está débil. Estás usando 100 vatios en lo que debería ser una antena decente. ¿Adónde se fue tu potencia?
 
-Como Technician, aprendiste que el acople de impedancias importa y que la ROE (“SWR”) te dice algo sobre tu sistema de antena. Ahora que te preparas para usar más bandas de HF y quizás tramos más largos de línea de alimentación, necesitas entender que el “sistema de antena” no es solo la antena: es la cadena completa desde tu radio, pasando por los conectores y la línea de alimentación, hasta llegar finalmente a la antena misma.
+Como Technician, aprendiste que el acople de impedancias importa y que la SWR (en el examen: ROE) te dice algo sobre tu sistema de antena. Ahora que te preparas para usar más bandas de HF y quizás tramos más largos de línea de alimentación, necesitas entender que el “sistema de antena” no es solo la antena: es la cadena completa desde tu radio, pasando por los conectores y la línea de alimentación, hasta llegar finalmente a la antena misma.
 
 #### Cómo entender la impedancia característica
 
@@ -84,10 +84,10 @@ Tanto la línea de escalerilla como el coaxial tienen su lugar. Las bajas pérdi
 Un coaxial de calidad sacrifica algo de eficiencia a cambio de comodidad: resiste la intemperie si las conexiones exteriores están bien selladas, le afecta menos el metal cercano y se conecta directamente a tu radio. Para la mayoría de las estaciones de HF, un buen coaxial es la opción práctica.
 
 **Operación en VHF/UHF:**
-Frecuencias más altas significan pérdidas más altas. Un coaxial que funciona bien en HF podría perder la mitad de tu potencia en 2 metros en un tramo largo. En UHF podrías ver pérdidas significativas incluso con un buen coaxial. ¿Tramos cortos? Tu cable actual podría servir si sus especificaciones se ajustan al trabajo. ¿Tramos más largos? Invierte en un cable de mejor calidad.
+Frecuencias más altas significan pérdidas más altas. Un coaxial que funciona adecuadamente en HF podría perder la mitad de tu potencia en 2 metros en un tramo largo. En UHF podrías ver pérdidas significativas incluso con un buen coaxial. ¿Tramos cortos? Tu cable actual podría servir si sus especificaciones se ajustan al trabajo. ¿Tramos más largos? Invierte en un cable de mejor calidad.
 
 **Consideraciones de potencia:**
-Los operadores QRP pueden usar un coaxial más liviano si la pérdida es aceptable para el tramo; cuando trabajas con 5 vatios, el manejo de potencia por lo general no es la preocupación principal. Súbelo a 1,500 vatios y un coaxial demasiado pequeño puede calentarse lo suficiente como para derretir su aislante, sobre todo con una ROE alta.
+Los operadores QRP pueden usar un coaxial más liviano si la pérdida es aceptable para el tramo; cuando trabajas con 5 vatios, el manejo de potencia por lo general no es la preocupación principal. Súbelo a 1,500 vatios y un coaxial demasiado pequeño puede calentarse lo suficiente como para derretir su aislante, sobre todo con una SWR alta.
 
 #### Conectores de RF: más allá de los adaptadores del portátil
 
@@ -121,4 +121,4 @@ Esos conectores RCA en la parte de atrás de tu transceptor manejan las señales
 
 #### Cómo armar tu sistema de antena completo
 
-Llevar la potencia a tu antena de forma eficiente es solo parte de la historia. ¿Qué pasa cuando esa potencia llega a la antena? ¿La acepta tu antena, o refleja potencia de vuelta por la línea de alimentación y crea las ondas estacionarias que estudiaste como Technician? Ahí es donde entran en juego el acople de impedancias y la ROE: el eslabón final crítico de tu sistema de antena, que exploraremos en la próxima sección.
+Llevar la potencia a tu antena de forma eficiente es solo parte de la historia. ¿Qué pasa cuando esa potencia llega a la antena? ¿La acepta tu antena, o refleja potencia de vuelta por la línea de alimentación y crea las ondas estacionarias que estudiaste como Technician? Ahí es donde entran en juego el acople de impedancias y la SWR: el eslabón final crítico de tu sistema de antena, que exploraremos en la próxima sección.

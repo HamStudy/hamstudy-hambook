@@ -24,7 +24,7 @@ A medida que aumenta el número de manchas solares, el aumento de la radiación 
 
 Lo contrario ocurre durante el mínimo solar, cuando el número de manchas solares baja casi a cero. {{< link id="G3A04" >}} Con menos radiación ultravioleta ionizante llegando a la alta atmósfera, se liberan menos electrones. En algunos trayectos la MUF puede quedarse por debajo de 14 MHz durante períodos largos, lo que hace que las bandas altas de HF sean mucho menos confiables. La operación de DX se traslada a 40 y 80 metros, donde la absorción y el ruido crean retos adicionales.
 
-A través de estos extremos, hay una banda que sigue siendo confiable. {{< link id="G3A07" >}} La frecuencia de 20 metros está en un punto ideal: lo bastante alta como para reducir la absorción de la región D, pero requiere menos ionización que 10 metros. Eso la convierte en un lugar confiable para buscar *DX diurno durante todo el ciclo*, aunque ninguna banda está abierta en todos los trayectos todo el tiempo.
+En cualquiera de estos extremos, hay una banda que sigue siendo confiable. {{< link id="G3A07" >}} La frecuencia de 20 metros está en un punto ideal: lo bastante alta como para reducir la absorción de la región D, pero requiere menos ionización que 10 metros. Eso la convierte en un lugar confiable para buscar *DX diurno durante todo el ciclo*, aunque ninguna banda está abierta en todos los trayectos todo el tiempo.
 
 #### Cómo se mide la actividad solar
 

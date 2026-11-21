@@ -62,7 +62,7 @@ Más allá de los rayos y la RF, está la seguridad eléctrica básica. Los equi
 
 > **Información clave:** Las carcasas metálicas de los equipos de la estación se conectan a tierra para que no puedan aparecer voltajes peligrosos en el chasis. {{< link id="G4C12" >}}
 
-Cuando falla el aislamiento o un componente hace cortocircuito dentro de tu equipo, el chasis podría quedar energizado al voltaje de la línea. Una tierra de seguridad adecuada le da a la corriente de falla un camino de baja impedancia, lo que permite que el fusible o el breaker desconecte la energía. Una varilla de tierra no reemplaza el cable de tierra de protección que regresa a la fuente de suministro eléctrico. La conexión a tierra reduce el peligro; no es un permiso para tocar un equipo que sospechas que tiene una falla.
+Cuando falla el aislamiento o un componente hace cortocircuito dentro de tu equipo, el chasis podría quedar energizado al voltaje de la línea. Una tierra de seguridad adecuada le da a la corriente de falla un camino de baja impedancia, lo que permite que el fusible o el breaker (en el examen: disyuntor) desconecte la energía. Una varilla de tierra no reemplaza el cable de tierra de protección que regresa a la fuente de suministro eléctrico. La conexión a tierra reduce el peligro; no es un permiso para tocar un equipo que sospechas que tiene una falla.
 
 Nunca anules las tierras de seguridad cortando la pata de tierra, usando adaptadores de dos patas o dejando las tierras “flotando” para arreglar problemas de zumbido. Si tienes un equipo antiguo con un enchufe de dos patas, haz que un técnico calificado evalúe su seguridad. Un cable de tres conductores por sí solo no es un arreglo adecuado para todos los diseños de circuito.
 

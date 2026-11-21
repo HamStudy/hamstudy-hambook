@@ -73,11 +73,15 @@ Rules:
    pool questions, so they use the pool's terms (e.g. *disyuntor (“breaker”)*,
    *fuente de alimentación*, *panel solar*, *categoría General*).
 2. **PR usage wins in running prose** where the pool term is not what PR hams
-   actually say. Where the two differ, the first prose mention in a section
-   connects them, e.g. *fuente de poder (en el examen: fuente de
-   alimentación)*. Do this once per section, not every time.
+   actually say. Where the two differ and the section's Key Information uses
+   the pool term, the first prose mention in that section connects them, e.g.
+   *fuente de poder (en el examen: fuente de alimentación)*, *SWR (en el
+   examen: ROE)*. Do this once per section, not every time.
+   Second-pass research (Nov 2026) moved four terms to PR usage in prose:
+   SWR (not ROE), capacitor (not condensador), AC/DC (not CA/CC), and
+   *subir de clase* (not *subir de categoría*).
 3. **Gloss the English** in parentheses with curly quotes the first time a
-   glossed term appears in a section: *ROE (“SWR”)*. After that use the
+   glossed term appears in a section: *indicativo (“call sign”)*. After that use the
    Spanish (or the agreed form) alone. Don't gloss everything — only terms
    marked "gloss" below, or a term the reader will meet in English on gear,
    software, or on the air.
@@ -114,7 +118,7 @@ Rules:
 |---|---|---|
 | amateur radio / ham | **radioafición**; **radioaficionado(a)**; “ham” in quotes, sparingly | PR hams also call themselves “KP4” |
 | General class (license) | **licencia General**, **clase General**; Key Info: *categoría General* | Technician, General, Amateur Extra stay in English (pool does this) |
-| upgrade | **subir de categoría (“upgrade”)**; pool noun: *ascenso* | PR hams say "hacer el upgrade" |
+| upgrade | **subir de clase (“upgrade”)**; pool noun: *ascenso* | matches *clase General* (ARRL Spanish uses *clase*); PR hams also say "hacer el upgrade" |
 | Element 3 | Elemento 3 | |
 | question pool | **banco de preguntas** | |
 | Volunteer Examiner (VE) | examinador voluntario (VE) | VEC = Coordinador de Examinadores Voluntarios |
@@ -142,11 +146,11 @@ Rules:
 | ground rod | varilla de tierra | |
 | lightning arrestor | descargador de rayos (pararrayos de línea) | pool: descargador |
 | bonding | interconexión / unir eléctricamente (“bond”) | |
-| AC / DC | **CA (“AC”) / CC (“DC”)** first time in a section, then CA / CC | pool convention |
+| AC / DC | prose: **AC / DC**; Key Info: *CA / CC* (pool); bridge *AC (en el examen: CA)* | PR technical usage (UPR labs: "voltaje dc", "fuente ac") |
 | voltage | **voltaje** (not *tensión*) | |
 | current / power | corriente / potencia | |
 | resistor | resistor; resistance = **resistencia** | |
-| capacitor | **condensador** (first mention: *condensador (capacitor)*) | pool term; PR techs also say capacitor |
+| capacitor | prose: **capacitor**; Key Info: *condensador* (pool); bridge *capacitor (en el examen: condensador)* | PR usage (UPR labs use *capacitor* only; in PR *condensadora* is the A/C outdoor unit) |
 | capacitance | prose: **capacitancia** (first mention: *capacitancia (en el examen: capacidad)*); Key Info and restated questions: *capacidad* | *capacidad* alone also means "capacity"; keep pool term *sombrero de capacidad* |
 | (impedance) mismatch | **desacople** (de impedancias) (“mismatch”) | pool has no term |
 | matching | acoplamiento / acople | pool: *adaptar la impedancia* in G5A10 |
@@ -191,8 +195,8 @@ Rules:
 | highway | expreso | PR |
 | error correction (FEC), checksum | corrección de errores hacia adelante (FEC), suma de comprobación | |
 | antenna tuner / matching network | **sintonizador de antena (“tuner”)**; *acoplador de antena* where pool says so; red de acoplamiento | |
-| SWR | **ROE (“SWR”)** first mention per section, then ROE | PR hams say “el SWR” aloud; ROE keeps the book aligned with the exam |
-| SWR meter / wattmeter | medidor de ROE / vatímetro (direccional) | |
+| SWR | prose: **SWR** (*la SWR*); Key Info: *ROE* (pool); bridge *SWR (en el examen: ROE)* | PR club magazine is titled “SWR” (WP4CRG); no PR source uses ROE |
+| SWR meter / wattmeter | medidor de SWR / vatímetro (direccional) | |
 | antenna analyzer | analizador de antenas | |
 | dummy load | **carga ficticia (“dummy load”)** | **never *carga fantasma*** (PR = phantom power draw) |
 | feed line | **línea de alimentación** | 4.1 may mention PR slang *bajante* once |

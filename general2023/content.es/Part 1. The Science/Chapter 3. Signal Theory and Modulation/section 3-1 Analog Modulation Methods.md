@@ -143,7 +143,7 @@ Uno de los problemas más comunes en todos los tipos de modulación es la sobrem
 
 > **Información clave:** Un ancho de banda excesivo es un efecto de la sobremodulación. {{< link id="G8A08" >}}
 
-Las señales de sobremodulación incluyen:
+Los indicios de sobremodulación incluyen:
 - Reportes de otras estaciones de que tu audio suena distorsionado
 - Indicaciones del ALC (control automático de nivel, que reduce el exceso de excitación) fuera del rango recomendado por el fabricante del radio
 - Formas de onda con crestas aplanadas en un osciloscopio
@@ -157,4 +157,4 @@ Las señales de sobremodulación incluyen:
 
 **AM** es útil para contactos con equipos antiguos o cuando la otra estación tiene un receptor de AM sencillo.
 
-Para comprobar cómo suena tu señal, escúchala en un segundo receptor o pídele a otro operador un reporte de audio. Un osciloscopio puede mostrar distorsión que el medidor de ROE (“SWR”) no te va a revelar. La ROE te dice qué tan bien acoplada está la carga.
+Para comprobar cómo suena tu señal, escúchala en un segundo receptor o pídele a otro operador un reporte de audio. Un osciloscopio puede mostrar distorsión que el medidor de SWR no te va a revelar. La SWR te dice qué tan bien acoplada está la carga.

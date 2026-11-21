@@ -180,6 +180,6 @@ z
    <rect x="0" y="-0" width="207.021126" height="120.96"/>
   </clipPath>
  </defs>
-  <text x="44.21" y="75.22" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="14" font-weight="normal" fill="#000">Entrada CA</text>
+  <text x="44.21" y="75.22" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="14" font-weight="normal" fill="#000">Entrada de AC</text>
   <text x="140.63" y="49.65" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="14" font-weight="normal" fill="#000">Carga</text>
 </svg>

@@ -9,7 +9,7 @@ status: publish1
 
 ¿Alguna vez usaste esas luces de Navidad de antes, en las que un solo bombillito fundido apagaba toda la tira? Ese es un ejemplo de un circuito en serie: componentes conectados uno tras otro en un solo camino. Ahora piensa en los receptáculos de tu casa: desconectas la lámpara y tu radio sigue sonando. Ese es un circuito en paralelo: cada aparato tiene su propio camino hacia la electricidad.
 
-Los condensadores (capacitores) en paralelo se suman y dan más filtrado, pero los condensadores en serie en realidad disminuyen su valor total. Entender por qué los componentes se combinan de forma distinta en serie y en paralelo te ayuda a comprender los circuitos de toda tu estación, desde los filtros hasta las redes de acoplamiento de antena.
+Los capacitores (en el examen: condensadores) en paralelo se suman y dan más filtrado, pero los capacitores en serie en realidad disminuyen su valor total. Entender por qué los componentes se combinan de forma distinta en serie y en paralelo te ayuda a comprender los circuitos de toda tu estación, desde los filtros hasta las redes de acoplamiento de antena.
 
 #### Cómo se comportan la corriente y el voltaje en circuitos en serie y en paralelo
 
@@ -50,11 +50,11 @@ Ahora que entendemos cómo se comportan la corriente y el voltaje, veamos cómo 
 | Componente | Conexión en serie | Conexión en paralelo |
 |-----------|------------------|---------------------|
 | Resistores | Suma directa: <br />$$R_{total} = R_1 + R_2 + R_3 + \ldots$$ | Método recíproco:<br /> $$\frac{1}{R_{total}} = \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + \ldots$$|
-| Condensadores | Método recíproco: <br />$$\frac{1}{C_{total}} = \frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3} + \ldots$$| Suma directa: <br />$$C_{total} = C_1 + C_2 + C_3 + \ldots$$ |
+| Capacitores | Método recíproco: <br />$$\frac{1}{C_{total}} = \frac{1}{C_1} + \frac{1}{C_2} + \frac{1}{C_3} + \ldots$$| Suma directa: <br />$$C_{total} = C_1 + C_2 + C_3 + \ldots$$ |
 | Inductores | Suma directa: <br />$$L_{total} = L_1 + L_2 + L_3 + \ldots$$ | Método recíproco:<br /> $$\frac{1}{L_{total}} = \frac{1}{L_1} + \frac{1}{L_2} + \frac{1}{L_3} + \ldots$$|
 {{< /captioned >}}
 
-**Truco para recordar:** Los resistores y los inductores siguen las mismas reglas (se suman en serie, recíproco en paralelo). Los condensadores invierten el patrón: se suman en paralelo porque placas en paralelo significan más área para almacenar carga. Ahora exploremos cada tipo con ejemplos prácticos.
+**Truco para recordar:** Los resistores y los inductores siguen las mismas reglas (se suman en serie, recíproco en paralelo). Los capacitores invierten el patrón: se suman en paralelo porque placas en paralelo significan más área para almacenar carga. Ahora exploremos cada tipo con ejemplos prácticos.
 
 #### Combinaciones de resistores
 
@@ -89,22 +89,22 @@ R_{\text{total}} &= \frac{R_1 \cdot R_2}{R_1 + R_2} \\[1.25em]
 &\approx 66.7 \text{ ohmios} \approx 67 \text{ ohmios}
 \end{align*}$$
 
-#### Combinaciones de condensadores
+#### Combinaciones de capacitores
 
-Recuerda que un condensador no es más que dos conductores (normalmente placas de metal) separados por un aislante (el dieléctrico). La capacitancia (en el examen: *capacidad*) mide cuánta carga almacena un condensador por cada voltio. Depende del área de las placas: placas más grandes pueden almacenar más carga. Cuando conectas condensadores en paralelo, en esencia estás combinando el área de sus placas en un solo condensador más grande. En serie, cada condensador almacena la misma cantidad de carga, pero sus caídas de voltaje se suman. Almacenar esa carga requiere más voltaje total, así que la capacitancia combinada es menor. Por eso los condensadores se suman en paralelo, mientras que los resistores se suman en serie.
+Recuerda que un capacitor no es más que dos conductores (normalmente placas de metal) separados por un aislante (el dieléctrico). La capacitancia (en el examen: *capacidad*) mide cuánta carga almacena un capacitor por cada voltio. Depende del área de las placas: placas más grandes pueden almacenar más carga. Cuando conectas capacitores en paralelo, en esencia estás combinando el área de sus placas en un solo capacitor más grande. En serie, cada capacitor almacena la misma cantidad de carga, pero sus caídas de voltaje se suman. Almacenar esa carga requiere más voltaje total, así que la capacitancia combinada es menor. Por eso los capacitores se suman en paralelo, mientras que los resistores se suman en serie.
 
 > **Información clave:** Para aumentar la capacidad total de un circuito, añade un condensador en paralelo. {{< link id="G5C13" >}}
 
-¿Cuál es la capacidad equivalente de dos condensadores de 5.0 nanofaradios y un condensador de 750 picofaradios conectados en paralelo? {{< link id="G5C08" >}}
+¿Cuál es la capacidad equivalente de dos capacitores de 5.0 nanofaradios y un capacitor de 750 picofaradios conectados en paralelo? {{< link id="G5C08" >}}
 
-Como los condensadores en paralelo se suman directamente, solo tenemos que convertirlos a la misma unidad (750 pF = 0.75 nF) y sumar:
+Como los capacitores en paralelo se suman directamente, solo tenemos que convertirlos a la misma unidad (750 pF = 0.75 nF) y sumar:
 
 $$\begin{align*}
 C_{\text{total}} &= 5.0 \text{ nF} + 5.0 \text{ nF} + 0.75 \text{ nF} \\[1.25em]
 &= 10.75 \text{ nF}
 \end{align*}$$
 
-¿Cuál es la capacidad de tres condensadores de 100 microfaradios conectados en serie? {{< link id="G5C09" >}}
+¿Cuál es la capacidad de tres capacitores de 100 microfaradios conectados en serie? {{< link id="G5C09" >}}
 
 $$\begin{align*}
 \frac{1}{C_{\text{total}}} &= \frac{1}{100} + \frac{1}{100} + \frac{1}{100} \\[1.25em]
@@ -113,13 +113,13 @@ C_{\text{total}} &= \frac{100}{3}\\[1.25em]
 &\approx 33.33 \,\mu\mathrm{F}
 \end{align*}$$
 
-Para dos condensadores en serie, podemos usar el mismo atajo que para dos resistores en paralelo. Multiplica sus valores y luego divide entre su suma:
+Para dos capacitores en serie, podemos usar el mismo atajo que para dos resistores en paralelo. Multiplica sus valores y luego divide entre su suma:
 
 $$C_{\text{total}} = \frac{C_1 \cdot C_2}{C_1 + C_2}$$
 
 El resultado es menor que la capacitancia individual más pequeña: otra forma útil de verificar tu trabajo.
 
-¿Cuál es la capacidad de un condensador de 20 microfaradios conectado en serie con un condensador de 50 microfaradios? {{< link id="G5C12" >}}
+¿Cuál es la capacidad de un capacitor de 20 microfaradios conectado en serie con un capacitor de 50 microfaradios? {{< link id="G5C12" >}}
 
 $$\begin{align*}
 C_{\text{total}} &= \frac{C_1 \cdot C_2}{C_1 + C_2} \\[1.25em]
@@ -153,13 +153,13 @@ L_{\text{total}} &= \frac{10}{3} \approx 3.33 \text{ mH} \approx 3.3 \text{ mH}
 
 Estos cálculos no son solo para el examen: son herramientas que te ayudan a entender lo que está haciendo tu equipo. Aquí tienes algunos ejemplos de dónde verás estos principios en acción:
 
-1. **Circuitos resonantes**: Ajustar un condensador variable conectado en paralelo con un inductor cambia la frecuencia de resonancia del circuito.
-2. **Acoplamiento de impedancias**: Los sintonizadores de antena (“tuners”) pueden combinar inductores y condensadores en arreglos en serie y en paralelo para presentarle al transmisor una carga de 50Ω
-3. **Filtrado**: Un diseño de filtro pasa-bajos usa inductores en línea con la señal para oponerse a las frecuencias más altas, y condensadores desde la línea de señal a tierra para desviarlas
-4. **Distribución de potencia**: Con cargas resistivas de CC (“DC”), la misma corriente fluye por cada resistor en serie ($P = I^2R$), mientras que cada resistor en paralelo tiene el mismo voltaje aplicado ($P = E^2/R$)
+1. **Circuitos resonantes**: Ajustar un capacitor variable conectado en paralelo con un inductor cambia la frecuencia de resonancia del circuito.
+2. **Acoplamiento de impedancias**: Los sintonizadores de antena (“tuners”) pueden combinar inductores y capacitores en arreglos en serie y en paralelo para presentarle al transmisor una carga de 50Ω
+3. **Filtrado**: Un diseño de filtro pasa-bajos usa inductores en línea con la señal para oponerse a las frecuencias más altas, y capacitores desde la línea de señal a tierra para desviarlas
+4. **Distribución de potencia**: Con cargas resistivas de DC, la misma corriente fluye por cada resistor en serie ($P = I^2R$), mientras que cada resistor en paralelo tiene el mismo voltaje aplicado ($P = E^2/R$)
 
 #### Tu base está lista
 
 Puedes predecir cómo se divide la corriente en las ramas en paralelo y cómo se divide el voltaje entre los componentes en serie. Sabes por qué los resistores en paralelo siempre te dan menos resistencia que la del más pequeño del grupo.
 
-Pero aquí viene la sorpresa: aunque la capacitancia y la inductancia no cambien, su oposición a la corriente cambia con la frecuencia de la CA (“AC”). Este tipo especial de oposición abre nuevas posibilidades para filtrar, sintonizar y acoplar.
+Pero aquí viene la sorpresa: aunque la capacitancia y la inductancia no cambien, su oposición a la corriente cambia con la frecuencia de la AC. Este tipo especial de oposición abre nuevas posibilidades para filtrar, sintonizar y acoplar.

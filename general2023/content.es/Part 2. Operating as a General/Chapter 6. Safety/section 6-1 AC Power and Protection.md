@@ -5,7 +5,7 @@ questions: ["G0B06", "G0B02", "G0B03", "G0B01", "G0B05", "G0B12"]
 status: publish1
 ---
 
-### Sección 6.1: Energía de CA y protección
+### Sección 6.1: Energía de AC y protección
 
 Los cuartos de radio (“shacks”) vienen en todas las formas y tamaños: desde una esquina de la mesa de la cocina hasta un cuarto dedicado lleno de equipos. Cada vez que cambias la distribución eléctrica de tu estación, estás tomando decisiones que afectan la seguridad. Eso incluye desde añadir una simple regleta (“power strip”) para cargar tu radio portátil hasta instalar un circuito dedicado de 240 voltios para un amplificador.
 
@@ -17,9 +17,9 @@ Antes de pensar en lo que necesita tu estación, ayuda entender lo que ya tienes
 - **Circuitos de 240 voltios**: enseres de alta potencia como secadoras eléctricas, hornos/estufas, aire acondicionado central, calentadores de agua y cargadores de vehículos eléctricos.
 - **Circuitos de 120/240 voltios**: aparatos que necesitan ambos voltajes, como una secadora que usa 240 V para el elemento calefactor pero 120 V para el motor y el temporizador, o una estufa que calienta a 240 V pero alimenta su reloj y sus luces a 120 V.
 
-La mayoría de las estaciones de radioaficionado funcionan sin problema en receptáculos estándar de 120 voltios. Un transceptor de HF típico de 100 vatios consume alrededor de 20-25 amperios a 13.8 voltios de CC (“DC”), lo que se traduce en solo unos pocos amperios del receptáculo de 120 voltios a través de su fuente de poder (“power supply”; en el examen: fuente de alimentación). Revisa la especificación de entrada de CA (“AC”) de la fuente para conocer el consumo real. Añade una computadora, un monitor y algunos accesorios, y todavía podrías estar muy por debajo de lo que aguanta un solo circuito de 15 o 20 amperios, pero cuenta también las otras cargas que comparten ese circuito.
+La mayoría de las estaciones de radioaficionado funcionan sin problema en receptáculos estándar de 120 voltios. Un transceptor de HF típico de 100 vatios consume alrededor de 20-25 amperios a 13.8 voltios de DC, lo que se traduce en solo unos pocos amperios del receptáculo de 120 voltios a través de su fuente de poder (“power supply”; en el examen: fuente de alimentación). Revisa la especificación de entrada de AC (en el examen: CA) de la fuente para conocer el consumo real. Añade una computadora, un monitor y algunos accesorios, y todavía podrías estar muy por debajo de lo que aguanta un solo circuito de 15 o 20 amperios, pero cuenta también las otras cargas que comparten ese circuito.
 
-Dicho esto, hay razones por las que con el tiempo podrías querer ampliar: añadir un amplificador que requiere 240 voltios, o simplemente querer un circuito dedicado para que el microondas no le cause hipo a tu radio. La clave es ajustar el sistema eléctrico de tu estación a lo que de verdad necesitas.
+Dicho esto, hay razones por las que con el tiempo podrías querer ampliar: añadir un amplificador que requiere 240 voltios, o simplemente querer un circuito dedicado para que el microondas no le cause fallos momentáneos a tu radio. La clave es ajustar el sistema eléctrico de tu estación a lo que de verdad necesitas.
 
 #### Los cables dentro de tus paredes
 
@@ -86,11 +86,11 @@ La protección GFCI se exige en muchos lugares, incluidos baños, cocinas, garaj
 
 #### Bloqueos de seguridad y energía almacenada
 
-Los equipos de alto voltaje pueden ser peligrosos incluso desenchufados: los condensadores (capacitores) almacenan energía que tarda en disiparse. Muchas fuentes de poder y amplificadores incluyen bloqueos de seguridad (“interlocks”): interruptores que desconectan automáticamente los voltajes peligrosos cuando se abre el gabinete.
+Los equipos de alto voltaje pueden ser peligrosos incluso desenchufados: los capacitores almacenan energía que tarda en disiparse. Muchas fuentes de poder y amplificadores incluyen bloqueos de seguridad (“interlocks”): interruptores que desconectan automáticamente los voltajes peligrosos cuando se abre el gabinete.
 
 > **Información clave:** El propósito del bloqueo (“interlock”) de una fuente de alimentación es asegurarse de que se eliminan los voltajes peligrosos si se abre el armario (gabinete). {{< link id="G0B12" >}}
 
-Cuando el bloqueo abre el circuito de la fuente, los condensadores todavía pueden retener una carga peligrosa.
+Cuando el bloqueo abre el circuito de la fuente, los capacitores todavía pueden retener una carga peligrosa.
 
 Los bloqueos ofrecen una capa importante de protección, pero no son infalibles. Deja el trabajo interno de alto voltaje a alguien adiestrado para hacerlo. Dar servicio de forma correcta requiere aislar el equipo de todas sus fuentes de energía, seguir el procedimiento del fabricante para la energía almacenada y verificar que está en condición segura con un equipo de prueba adecuado. Esperar unos minutos o confiar en el bloqueo no sustituye esa verificación.
 
@@ -101,6 +101,6 @@ Algunos consejos prácticos al montar o ampliar tu estación:
 - **Conoce tus circuitos.** Averigua qué breakers controlan qué receptáculos antes de necesitar esa información en una emergencia.
 - **No sobrecargues los receptáculos ni las regletas.** Conecta las regletas directamente a un receptáculo de pared, no a otra regleta ni a una extensión.
 - **Prueba antes de confiar.** Un probador de receptáculos sencillo puede encontrar algunas fallas comunes de cableado: vale la pena revisar cualquier receptáculo del que vayas a depender, pero eso no prueba que cada parte del circuito sea segura.
-- **Considera un interruptor general.** Poder cortar rápidamente la energía de toda tu estación puede ser muy valioso si algo sale mal.
+- **Considera un interruptor general.** Poder cortar rápidamente la energía de toda tu estación puede ser valioso si algo sale mal.
 
 La meta no es exagerar con la ingeniería de tu sistema eléctrico, sino entenderlo lo suficiente para usarlo con seguridad y saber cuándo necesitas ayuda profesional.

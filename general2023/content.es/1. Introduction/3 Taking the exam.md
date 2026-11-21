@@ -39,7 +39,7 @@ Ten listos tu FRN y una identificación aceptada, junto con cualquier documento 
 
 Los VE te entregan un Certificado de Finalización Exitosa del Examen (CSCE) y envían tu solicitud a través de su VEC. Guarda el certificado y verifica que tu registro de licencia en la FCC se actualice.
 
-Si ya tienes una licencia Technician, puedes usar privilegios temporales de General con un CSCE vigente una vez que completes los requisitos de General y los VE presenten correctamente tu solicitud. Cuando uses esos privilegios antes de que el ascenso aparezca en la base de datos de la FCC, *añade /AG después de tu indicativo*. Quienes solicitan su primera licencia tienen que esperar a que la FCC se la otorgue antes de transmitir como operador de control. Consulta la [Sección 9.6]({{% pageref "9.6" %}}) para conocer los límites de tiempo de los privilegios temporales.
+Si ya tienes una licencia Technician, puedes usar privilegios temporales de General con un CSCE vigente una vez que completes los requisitos de General y presentes correctamente tu solicitud a través de los VE. Cuando uses esos privilegios antes de que el ascenso aparezca en la base de datos de la FCC, *añade /AG después de tu indicativo*. Quienes solicitan su primera licencia tienen que esperar a que la FCC se la otorgue antes de transmitir como operador de control. Consulta la [Sección 9.6]({{% pageref "9.6" %}}) para conocer los límites de tiempo de los privilegios temporales.
 
 ### Cómo mantener tu licencia
 

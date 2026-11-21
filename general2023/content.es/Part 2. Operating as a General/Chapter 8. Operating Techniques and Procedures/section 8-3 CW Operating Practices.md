@@ -7,7 +7,7 @@ status: publish1
 
 ### Sección 8.3: Prácticas de operación en CW
 
-Un contacto en CW puede contener solo unas pocas líneas de información: indicativos, un reporte, nombres y ubicaciones. Unos códigos cortos indican cuándo responder, cómo pedir una velocidad más lenta o cómo confirmar lo que recibiste. Aprender esas señales junto con el código te ayuda a seguir el contacto como una conversación.
+Un contacto en CW puede contener solo unas pocas líneas de información: indicativos, un reporte, nombres y ubicaciones. Unos códigos cortos indican cuándo responder, piden una velocidad más lenta o confirman lo que recibiste. Aprender esas señales junto con el código te ayuda a seguir el contacto como una conversación.
 
 Como CW usa un ancho de banda estrecho, es útil cuando las señales son débiles o la banda está congestionada. Puedes transmitir a mano y copiar de oído a la velocidad que ambos operadores puedan seguir.
 

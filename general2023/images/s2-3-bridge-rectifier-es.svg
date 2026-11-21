@@ -461,9 +461,9 @@ z
    <rect x="0" y="0" width="280.08" height="253.649973"/>
   </clipPath>
  </defs>
-  <text x="97.29" y="100.19" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="14" font-weight="normal" fill="#000">CC−</text>
-  <text x="249.68" y="100.19" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="14" font-weight="normal" fill="#000">CC+</text>
+  <text x="97.29" y="100.19" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="14" font-weight="normal" fill="#000">DC−</text>
+  <text x="249.68" y="100.19" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="14" font-weight="normal" fill="#000">DC+</text>
   <text x="180.8" y="224.52" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="14" font-weight="normal" fill="#000">Carga</text>
   <text x="44.18" y="64" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.5" font-weight="normal" fill="#000">Entrada</text>
-  <text x="44.18" y="79" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.5" font-weight="normal" fill="#000">de CA</text>
+  <text x="44.18" y="79" text-anchor="start" font-family="DejaVu Sans, Verdana, sans-serif" font-size="12.5" font-weight="normal" fill="#000">de AC</text>
 </svg>

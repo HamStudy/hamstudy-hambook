@@ -49,7 +49,7 @@
   <path class="rope" d="M 69.7,188 L 38,273 M 570.3,188 L 602,273"/>
   <path class="ground" d="M 32,273 H 44 M 38,273 L 35,284 M 596,273 H 608 M 602,273 L 605,284"/>
   <path class="leader" d="M 104,218 L 83,190"/>
-  <text x="113" y="225">Aislador del extremo</text>
+  <text x="113" y="225">Aislador final</text>
   <path class="leader" d="M 532,221 H 551 L 577,202"/>
   <text x="531" y="218" text-anchor="end">Soga de soporte</text>
 

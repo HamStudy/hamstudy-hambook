@@ -54,12 +54,12 @@ A veces necesitas cobertura en una región de unos cientos de millas de ancho, i
 
 > **Información clave:** La propagación NVIS es propagación en MF o HF a corta distancia utilizando *ángulos de elevación elevados*.
 
-Para una red de emergencia regional en terreno montañoso, hasta un dipolo horizontal bajo puede ser útil. Una altura de 0.1 a 0.25 longitudes de onda favorece los ángulos altos que necesitas. Escoge una frecuencia por debajo de la frecuencia crítica para que haya retorno vertical, pero lo bastante alta como para evitar una absorción excesiva en la región D. De día, 40 o 60 metros pueden funcionar bien. A medida que la ionización baja después del anochecer, 80 o 160 metros pueden funcionar mejor. Prueba las bandas en tu trayecto y pregúntales a los operadores locales cuáles les funcionan para sus redes regionales.
+Para una red (“net”) de emergencia regional en terreno montañoso, hasta un dipolo horizontal bajo puede ser útil. Una altura de 0.1 a 0.25 longitudes de onda favorece los ángulos altos que necesitas. Escoge una frecuencia por debajo de la frecuencia crítica para que haya retorno vertical, pero lo bastante alta como para evitar una absorción excesiva en la región D. De día, 40 o 60 metros pueden funcionar bien. A medida que la ionización baja después del anochecer, 80 o 160 metros pueden funcionar mejor. Prueba las bandas en tu trayecto y pregúntales a los operadores locales cuáles les funcionan para sus redes regionales.
 
 ![Dos rayos salen del mismo transmisor y se curvan de vuelta hacia la Tierra a través de la ionosfera. El rayo que sube con mucha inclinación regresa cerca; el rayo más rasante viaja mucho más lejos antes de regresar. Este es el principio de la onda ionosférica de incidencia casi vertical: un trayecto de ángulo alto puede llegar a estaciones cercanas por encima de las cuales pasa un trayecto de ángulo más bajo. Ambos rayos suponen una frecuencia que la ionosfera puede devolver. Los ángulos, las distancias y las alturas no están a escala.](../../../images/s5-3-nvis-es.svg)
 {.img-centered .mw-70 .img-mobile-full caption="Ambos rayos suponen una frecuencia que la ionosfera puede devolver. El diagrama no está a escala."}
 
-#### La MUF y la selección del trayecto
+#### Cómo entender la MUF y la selección del trayecto
 
 Escoger entre estos trayectos también significa escoger una frecuencia. La [Sección 5.1]({{% pageref "5.1" %}}) presentó la frecuencia máxima utilizable (MUF) de un trayecto. ¿Cómo cambia esa frecuencia cuando apuntas a otra estación? {{< link id="G3B02" >}}
 

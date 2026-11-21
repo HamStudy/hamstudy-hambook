@@ -28,20 +28,20 @@ P &= \frac{E^2}{R}\\[1.25em]
 P &= I^2 \times R
 \end{align*}$$
 
-Estas ecuaciones nos permiten calcular la potencia en una carga resistiva cuando conocemos al menos dos de estos valores: voltaje, corriente o resistencia. En los circuitos de CA (“AC”) que contienen reactancia también hay que prestar atención a la relación de fase entre el voltaje y la corriente.
+Estas ecuaciones nos permiten calcular la potencia en una carga resistiva cuando conocemos al menos dos de estos valores: voltaje, corriente o resistencia. En los circuitos de AC (en el examen: CA) que contienen reactancia también hay que prestar atención a la relación de fase entre el voltaje y la corriente.
 
 Por ejemplo:
 - Con 12 voltios y 0.2 amperios: {{< link id="G5B04" >}} $P = I \times E = 0.2A \times 12V = 2.4W$
 - Con 7 miliamperios a través de 1,250 ohmios: {{< link id="G5B05" >}} $P = I^2 \times R = (0.007A)^2 \times 1250\Omega \approx 0.061W = 61mW$
 
-Si aplicamos 400 V de CC (“DC”) a una carga de 800 ohmios, podemos calcular la potencia: {{< link id="G5B03" >}}
+Si aplicamos 400 V de DC (en el examen: CC) a una carga de 800 ohmios, podemos calcular la potencia: {{< link id="G5B03" >}}
 
 $$\begin{align*}
 I &= \frac{E}{R} = \frac{400V}{800\Omega} = 0.5A \\[1.25em]
 P &= I \times E = 0.5A \times 400V = 200W
 \end{align*}$$
 
-#### Potencia de CA y mediciones RMS
+#### Potencia de AC y mediciones RMS
 
 Con la corriente alterna, el voltaje y la corriente cambian constantemente. En una onda sinusoidal centrada en cero, las mitades positiva y negativa se cancelan cuando promediamos su voltaje. Si el voltaje promedio es cero, ¿cómo calculamos la potencia que se entrega a un resistor?
 
@@ -64,8 +64,8 @@ En un resistor, usar el voltaje RMS en $P = E^2/R$ da la potencia promedio que s
 
 Por ejemplo:
 
-- Si tienes 17 voltios pico de CA, el voltaje RMS es: {{< link id="G5B09" >}} $E_{RMS} = \frac{17V}{1.414} \approx 12V$
-- Si tienes 120 voltios RMS de CA, el voltaje pico a pico es: {{< link id="G5B08" >}} $E_{p-p} = 120V \times 2.828 = 339.4V$
+- Si tienes 17 voltios pico de AC, el voltaje RMS es: {{< link id="G5B09" >}} $E_{RMS} = \frac{17V}{1.414} \approx 12V$
+- Si tienes 120 voltios RMS de AC, el voltaje pico a pico es: {{< link id="G5B08" >}} $E_{p-p} = 120V \times 2.828 = 339.4V$
 
 También podemos calcular el voltaje RMS a partir de mediciones de potencia:
 - Con una carga de 50 ohmios que disipa 1200 vatios: {{< link id="G5B12" >}} $E_{RMS} = \sqrt{P \times R} = \sqrt{1200W \times 50\Omega} = \sqrt{60000} \approx 245V$
@@ -155,7 +155,7 @@ En tu examen puede aparecer como máximo una de las preguntas de esta tabla.
 | **Pregunta**                                             | **Ecuación**                    | **Respuesta** |
 |----------------------------------------------------------|--------------------------------|------------|
 | **G5B01**: Cambio en dB para duplicar o reducir a la mitad la potencia      | $10 \log_{10}(2) \approx 3$ dB | 3 dB |
-| **G5B03**: Potencia con 400 V CC y 800 ohmios              | $P = \frac{E^2}{R}$           | $P = 200W$ |
+| **G5B03**: Potencia con 400 V DC y 800 ohmios              | $P = \frac{E^2}{R}$           | $P = 200W$ |
 | **G5B04**: Potencia con 12V y 0.2 amperios               | $P = I \times E$               | $P = 2.4W$ |
 | **G5B05**: Potencia con 7mA y 1,250 ohmios                | $P = I^2 \times R$            | $P = 61mW$ |
 | **G5B06**: PEP con 200V pico a pico a través de 50 ohmios    | $PEP = \frac{E_{p-p}^2}{8R}$  | $PEP = 100W$ |

@@ -13,7 +13,7 @@ Imagínate esto: estás tratando de trabajar una estación de DX rara en Japón 
 
 La antena Yagi convierte tu estación de una fogata en un faro. En la sección anterior vimos cómo un dipolo radia con más fuerza de costado a su alambre. Una Yagi concentra aún más esa energía en un haz. Esta concentración de potencia es lo que permite que estaciones modestas trabajen el mundo entero.
 
-![Una Yagi de tres elementos tiene tres elementos paralelos montados a lo largo de un “boom” que los sostiene. El elemento excitado está en el medio, con un punto de alimentación en su centro. El reflector que está detrás es más largo; el director que está delante es más corto. El haz delantero apunta a lo largo del “boom” hacia el director, perpendicular a los elementos. Los largos son ilustrativos, no medidas de construcción.](../../../images/s4-4-yagi-es.svg)
+![Una Yagi de tres elementos tiene tres elementos paralelos montados de forma transversal sobre un “boom” que los sostiene. El elemento excitado está en el medio, con un punto de alimentación en su centro. El reflector que está detrás es más largo; el director que está delante es más corto. El haz delantero apunta a lo largo del “boom” hacia el director, perpendicular a los elementos. Los largos son ilustrativos, no medidas de construcción.](../../../images/s4-4-yagi-es.svg)
 {.img-centered .mw-70 .img-mobile-full caption="Se muestran los largos relativos de los elementos; esto no es un plano de construcción."}
 
 Una Yagi tiene elementos de aluminio montados en un soporte horizontal llamado **“boom”**. Usa tres tipos de elementos que trabajan juntos:
@@ -54,9 +54,9 @@ El acoplamiento gamma es otra opción común para las antenas direccionales:
 El acoplamiento gamma ofrece varias ventajas:
 * Permite la conexión directa del “boom” al elemento excitado *sin aislamiento*
 * Proporciona un acople de impedancias ajustable; aun así, un choque de modo común aparte puede ser útil
-* Te permite ajustar el acople cambiando el largo de la varilla gamma y el ajuste del condensador (capacitor)
+* Te permite ajustar el acople cambiando el largo de la varilla gamma y el ajuste del capacitor
 
-![Dos esquemas de alimentación muestran maneras diferentes de acoplar el elemento excitado de una Yagi. El acoplamiento de horquilla, o beta, usa un elemento dividido en su centro. Los alambres de la línea de alimentación se conectan a las dos mitades, y un conductor corto en forma de U une la separación como un tramo en cortocircuito. El acoplamiento gamma usa un elemento excitado continuo sujeto en su centro al “boom”. Una varilla gamma corre junto a parte de ese elemento y se conecta a él lejos del centro. La alimentación por coaxial se conecta a la varilla a través de un condensador en serie, y su otro conductor se conecta en el centro del elemento.](../../../images/s4-4-yagi-matching-basics-es.svg)
+![Dos esquemas de alimentación muestran maneras diferentes de acoplar el elemento excitado de una Yagi. El acoplamiento de horquilla, o beta, usa un elemento dividido en su centro. Los alambres de la línea de alimentación se conectan a las dos mitades, y un conductor corto en forma de U une la separación como un tramo en cortocircuito. El acoplamiento gamma usa un elemento excitado continuo sujeto en su centro al “boom”. Una varilla gamma corre junto a parte de ese elemento y se conecta a él lejos del centro. La alimentación por coaxial se conecta a la varilla a través de un capacitor en serie, y su otro conductor se conecta en el centro del elemento.](../../../images/s4-4-yagi-matching-basics-es.svg)
 {.img-centered .mw-70 .img-mobile-full caption="Una horquilla une un punto de alimentación dividido. Un acoplamiento gamma puede usar un elemento excitado continuo sujeto al “boom”. Estas son vistas esquemáticas, no dibujos de construcción."}
 
 #### Cómo construir mejores antenas direccionales: factores de rendimiento
@@ -69,11 +69,11 @@ Cuando estés listo para montar una antena direccional, entender qué hace que u
 
 Añadir directores con los largos y la separación correctos puede estrechar aún más el haz. Por ejemplo, si un diseño tiene 3 dB más de ganancia que otro usando la misma referencia, ¡eso duplica su potencia efectiva en la dirección de la comparación! Verifica si la ganancia se expresa en dBi o en dBd, como explica la [Sección 1.5]({{% pageref "1.5" %}}).
 
-**El diámetro de los elementos** afecta cómo rinde tu antena a lo largo de una banda. Las bandas de HF son anchas —la de 20 metros abarca 350 kHz— y quieres una buena ROE (“SWR”) en todo el rango.
+**El diámetro de los elementos** afecta cómo rinde tu antena a lo largo de una banda. Las bandas de HF son anchas —la de 20 metros abarca 350 kHz— y quieres una buena SWR (en el examen: ROE) en todo el rango.
 
 > **Información clave:** Usar elementos de mayor diámetro aumentaría el ancho de banda de una antena Yagi. {{< link id="G9C01" >}}
 
-Los elementos más gruesos son como tuberías más anchas: toleran mejor los pequeños cambios de frecuencia. Por eso las Yagis comerciales suelen usar tubos de aluminio en lugar de elementos de alambre. Aquí, “toleran mejor” significa que la impedancia del punto de alimentación tiende a cambiar menos rápido con la frecuencia, así que la ROE se mantiene dentro de un límite útil en un rango más amplio.
+Los elementos más gruesos son como tuberías más anchas: toleran mejor los pequeños cambios de frecuencia. Por eso las Yagis comerciales suelen usar tubos de aluminio en lugar de elementos de alambre. Aquí, “toleran mejor” significa que la impedancia del punto de alimentación tiende a cambiar menos rápido con la frecuencia, así que la SWR se mantiene dentro de un límite útil en un rango más amplio.
 
 #### Cómo entender las especificaciones de una antena
 
@@ -87,11 +87,11 @@ El ancho de este lóbulo principal, llamado **ancho del haz (“beamwidth”)**,
 
 > **Información clave:** La relación frente/espalda (“front-to-back ratio”) significa la potencia radiada en el lóbulo principal de radiación comparada con la de la dirección opuesta. {{< link id="G9C07" >}}
 
-Imagínate trabajando Europa desde la costa este mientras una estación fuerte en California está en la misma frecuencia. Una Yagi con una relación frente-espalda de 20 dB les da a dos señales que llegan con la misma intensidad una diferencia de potencia recibida de 100 a 1 entre el frente y la espalda. Las señales reales de California y de Europa también dependen de sus potencias y sus trayectos. ¡Es como tener un oído selectivo que se enfoca en la conversación que quieres!
+Imagínate que estás trabajando Europa desde la costa este mientras una estación fuerte en California está en la misma frecuencia. Una Yagi con una relación frente-espalda de 20 dB les da a dos señales que llegan con la misma intensidad una diferencia de potencia recibida de 100 a 1 entre el frente y la espalda. Las señales reales de California y de Europa también dependen de sus potencias y sus trayectos. ¡Es como tener un oído selectivo que se enfoca en la conversación que quieres!
 
 #### Cómo optimizar tu antena direccional
 
-Todo diseño de Yagi implica concesiones. ¿Quieres la máxima ganancia? Puede que sacrifiques ancho de banda. ¿Necesitas cubrir una banda completa con ROE baja? Puede que renuncies a algo de ganancia. Lo bonito es que puedes adaptar la antena a tu estilo de operación.
+Todo diseño de Yagi implica concesiones. ¿Quieres la máxima ganancia? Puede que sacrifiques ancho de banda. ¿Necesitas cubrir una banda completa con SWR baja? Puede que renuncies a algo de ganancia. Lo bonito es que puedes adaptar la antena a tu estilo de operación.
 
 > **Información clave:** La ganancia hacia adelante (“forward gain”), la relación frente/espalda y el ancho de banda de la ROE de una antena Yagi se pueden optimizar ajustando la longitud física del “boom”, el número de elementos en el “boom” y la separación de cada elemento a lo largo del “boom”. {{< link id="G9C10" >}}
 

@@ -20,7 +20,7 @@ Estos estados confiables permiten que los circuitos digitales hagan cálculos co
 
 #### Transistores como interruptores
 
-Antes en este capítulo vimos cómo una corriente de base pequeña controla una corriente mayor en un transistor bipolar. La conmutación digital usa dos condiciones de operación:
+Anteriormente en este capítulo vimos cómo una corriente de base pequeña controla una corriente mayor en un transistor bipolar. La conmutación digital usa dos condiciones de operación:
 
 > **Información clave:** Un transistor bipolar utilizado como interruptor opera en corte y en saturación. {{< link id="G6A07" >}}
 

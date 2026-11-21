@@ -19,13 +19,13 @@ La Comisión Federal de Comunicaciones (FCC) otorga tres clases de licencia a qu
 
 Cada licencia se basa en la anterior y también requiere tener crédito por los exámenes de las clases inferiores. La mayoría de los solicitantes obtiene ese crédito aprobando los exámenes. Para tener una licencia Amateur Extra, necesitas crédito por los tres.
 
-## Requisitos para subir de categoría
+## Requisitos para subir de clase
 
 Para obtener una licencia de clase General, necesitas crédito por los exámenes Technician y General. Si todavía no has aprobado el examen Technician, busca el HamBook de Technician en [HamBook.org](https://hambook.org). Si estás listo, puedes tomar ambos exámenes en la misma sesión.
 
 **Nota importante**: Si tuviste una licencia Technician otorgada antes del 21 de marzo de 1987, es posible que califiques para recibir crédito por el Elemento 3. Consulta con un equipo de examinadores voluntarios (VE) sobre la prueba requerida y la solicitud. El documento de la licencia antigua no otorga por sí solo privilegios de operación de General.
 
-## ¿Por qué subir de categoría?
+## ¿Por qué subir de clase?
 
 Para muchos radioaficionados, obtener la licencia General es donde realmente empieza la experiencia de radioafición que se imaginaron al principio.
 

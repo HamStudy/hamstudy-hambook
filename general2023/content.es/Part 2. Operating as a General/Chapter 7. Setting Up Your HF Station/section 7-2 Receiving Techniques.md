@@ -23,7 +23,7 @@ La sobrecarga es solo una de las causas de una mala recepción. Cuando una estac
 
 Un receptor que funciona normalmente todavía puede dejar pasar un tono no deseado, pulsos de ruido repetidos o un siseo de fondo. Los filtros de rechazo (“notch”), los supresores de ruido (“noise blanker”) y los controles de reducción de ruido atacan estos problemas distintos.
 
-Supón que un silbido constante se superpone a la voz que intentas escuchar. Puede venir de la portadora de otra estación o de equipos electrónicos cercanos. Un filtro de rechazo reduce un rango estrecho de frecuencias alrededor de ese tono:
+Supón que un silbido constante se superpone a la voz que intentas escuchar. Puede venir de la portadora de otra estación o de equipos electrónicos cercanos. Un filtro de rechazo (en el examen: *filtro de hendidura*) reduce un rango estrecho de frecuencias alrededor de ese tono:
 
 > **Información clave:** El filtro de hendidura (“notch filter”) que se encuentra en muchos transceptores de HF reduce la interferencia de portadoras (“carrier”) en la banda de paso del receptor. {{< link id="G4A01" >}}
 
@@ -65,15 +65,15 @@ La solución depende de por dónde entra la RF o dónde se detecta:
 > - Un condensador en derivación (“bypass capacitor”) puede ser útil para reducir la interferencia de RF en los circuitos de audiofrecuencia. {{< link id="G4C01" >}}
 > - Colocar un inductor de ferrita (“choke”) en un cable de audio puede reducir la interferencia de RF causada por la corriente en modo común en ese cable. {{< link id="G4C08" >}}
 
-Un condensador (capacitor) de derivación (“bypass”) bien escogido puede desviar la RF lejos de un punto sensible del circuito de audio. El condensador tiene menor reactancia en RF que en las frecuencias de audio. Eso le permite reducir la interferencia sin afectar mucho el audio deseado.
+Un capacitor (en el examen: condensador) de derivación (“bypass”) bien escogido puede desviar la RF lejos de un punto sensible del circuito de audio. El capacitor tiene menor reactancia en RF que en las frecuencias de audio. Eso le permite reducir la interferencia sin afectar mucho el audio deseado.
 
 La RF también puede llegar al equipo como corriente en modo común en un cable de audio. Un inductor de ferrita (“choke”) puede añadirle impedancia a esa corriente sin cambiar el circuito dentro del equipo.
 
-El valor y la ubicación del condensador importan, y un “choke” tiene que ser eficaz en la frecuencia que interfiere. Deja las modificaciones internas a alguien que conozca el circuito y sus peligros.
+El valor y la ubicación del capacitor importan, y un “choke” tiene que ser eficaz en la frecuencia que interfiere. Deja las modificaciones internas a alguien que conozca el circuito y sus peligros.
 
 #### Cómo entender las lecturas del medidor S
 
-Escuchar te dice si una señal se entiende. El medidor S (“S meter”) te da otro dato: su intensidad de recepción. La escala va de S1 a S9, seguida de lecturas en decibeles por encima de S9, como “20 sobre S9”.
+Escuchar te dice si una señal se entiende. El medidor S (“S meter”) te da otro dato: la intensidad con la que se recibe. La escala va de S1 a S9, seguida de lecturas en decibeles por encima de S9, como “20 sobre S9”.
 
 > **Información clave:**
 > - Un medidor S (“S meter”) mide la intensidad de la señal recibida. {{< link id="G4D04" >}}

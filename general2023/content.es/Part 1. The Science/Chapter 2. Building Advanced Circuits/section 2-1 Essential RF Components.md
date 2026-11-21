@@ -7,7 +7,7 @@ status: publish1
 
 ### Sección 2.1: Componentes esenciales de RF
 
-¿Recuerdas esos componentes electrónicos básicos de cuando estudiaste para Technician? A radiofrecuencias, sobre todo en las bandas de HF, ¡se comportan de maneras sorprendentes! Ese condensador (capacitor) que funciona perfectamente en un circuito de audio puede ser inútil en un filtro de RF. Un simple resistor podría, de pronto, actuar como un inductor indeseado.
+¿Recuerdas esos componentes electrónicos básicos de cuando estudiaste para Technician? A radiofrecuencias, sobre todo en las bandas de HF, ¡se comportan de maneras sorprendentes! Ese capacitor (en el examen: condensador) que funciona perfectamente en un circuito de audio puede ser inútil en un filtro de RF. Un simple resistor podría, de pronto, actuar como un inductor indeseado.
 
 Entender estos comportamientos en RF ayuda a explicar por qué las antenas funcionan mejor en unas bandas que en otras y cómo tu transceptor separa una señal entre miles.
 
@@ -29,25 +29,25 @@ Las señales que llegan de una antena pueden ser diminutas. Los diodos de german
 
 Con una buena antena y un audífono sensible, un radio de galena (“crystal radio”) te puede permitir escuchar una emisora local de AM potente sin batería ni amplificador. La propia señal recibida suministra la energía.
 
-#### Condensadores: cómo escoger el tipo correcto para RF
+#### Capacitores: cómo escoger el tipo correcto para RF
 
-Quizás recuerdes de tus estudios para Technician que los condensadores almacenan energía en campos eléctricos y bloquean la CC (“DC”) mientras dejan pasar la CA (“AC”). A radiofrecuencias, el tipo de condensador que uses se vuelve crítico.
+Quizás recuerdes de tus estudios para Technician que los capacitores almacenan energía en campos eléctricos y bloquean la DC mientras dejan pasar la AC. A radiofrecuencias, el tipo de capacitor que uses se vuelve crítico.
 
 > **Información clave:**
 > - Los condensadores electrolíticos se caracterizan por su alta capacidad para un volumen (tamaño) dado. {{< link id="G6A04" >}}
 > - Los condensadores cerámicos de bajo voltaje se caracterizan por su costo comparativamente bajo. {{< link id="G6A08" >}}
 
-Aunque los condensadores electrolíticos meten una capacitancia impresionante (en el examen: *capacidad*) en poco espacio, tienen limitaciones importantes a radiofrecuencias. La mayoría están polarizados, lo que significa que el voltaje entre sus terminales debe tener la polaridad marcada. ¡Eso no es lo mismo que exigir que la corriente fluya en una sola dirección! El condensador de una fuente de poder (“power supply”) se carga y se descarga, así que su corriente se invierte mientras su terminal positivo puede seguir estando al voltaje más alto.
+Aunque los capacitores electrolíticos meten una capacitancia impresionante (en el examen: *capacidad*) en poco espacio, tienen limitaciones importantes a radiofrecuencias. La mayoría están polarizados, lo que significa que el voltaje entre sus terminales debe tener la polaridad marcada. ¡Eso no es lo mismo que exigir que la corriente fluya en una sola dirección! El capacitor de una fuente de poder (“power supply”) se carga y se descarga, así que su corriente se invierte mientras su terminal positivo puede seguir estando al voltaje más alto.
 
-Si lo que se invierte es el voltaje, queda aplicado en la dirección equivocada y puede dañar el condensador. No existe un margen general de 1–2 V de voltaje inverso que puedas dar por seguro. Sigue las especificaciones del fabricante de voltaje y de corriente de rizado (“ripple current”); la especificación de corriente de rizado te dice cuánta corriente de carga y descarga puede manejar el condensador.
+Si lo que se invierte es el voltaje, queda aplicado en la dirección equivocada y puede dañar el capacitor. No existe un margen general de 1–2 V de voltaje inverso que puedas dar por seguro. Sigue las especificaciones del fabricante de voltaje y de corriente de rizado (“ripple current”); la especificación de corriente de rizado te dice cuánta corriente de carga y descarga puede manejar el capacitor.
 
-Los condensadores electrolíticos también tienen resistencia e inductancia internas, lo que puede limitar su eficacia a radiofrecuencias. Piensa en ellos como tanques de agua elevados: excelentes para almacenar grandes cantidades, pero lentos para responder a cambios rápidos. Por eso tu transceptor usa condensadores electrolíticos principalmente para el filtrado de la fuente de poder, donde manejan cambios relativamente lentos en el voltaje de CC.
+Los capacitores electrolíticos también tienen resistencia e inductancia internas, lo que puede limitar su eficacia a radiofrecuencias. Piensa en ellos como tanques de agua elevados: excelentes para almacenar grandes cantidades, pero lentos para responder a cambios rápidos. Por eso tu transceptor usa capacitores electrolíticos principalmente para el filtrado de la fuente de poder, donde manejan cambios relativamente lentos en el voltaje de DC.
 
-Para la mayoría de las aplicaciones de RF, los condensadores cerámicos son mejor opción. No están polarizados (se permite cualquier polaridad de voltaje) y son baratos. Los tipos adecuados responden bien a los cambios rápidos de las señales de RF. Por eso tu transceptor tiene tantos condensadores cerámicos en sus circuitos de RF para filtrar, sintonizar y acoplar señales entre etapas.
+Para la mayoría de las aplicaciones de RF, los capacitores cerámicos son mejor opción. No están polarizados (se permite cualquier polaridad de voltaje) y son baratos. Los tipos adecuados responden bien a los cambios rápidos de las señales de RF. Por eso tu transceptor tiene tantos capacitores cerámicos en sus circuitos de RF para filtrar, sintonizar y acoplar señales entre etapas.
 
 #### Inductores y ferritas: maestros del campo magnético
 
-Los inductores (bobinas) son esenciales en los circuitos de RF: ayudan a filtrar señales, acoplar impedancias y formar circuitos resonantes junto con los condensadores. En RF, el material dentro de una bobina afecta muchísimo su rendimiento.
+Los inductores (bobinas) son esenciales en los circuitos de RF: ayudan a filtrar señales, acoplar impedancias y formar circuitos resonantes junto con los capacitores. En RF, el material dentro de una bobina afecta muchísimo su rendimiento.
 
 ##### Núcleos de ferrita: materiales selectivos en frecuencia
 
@@ -69,11 +69,11 @@ Esos núcleos de ferrita en forma de dona que ves en filtros y sintonizadores de
 
 ##### La frecuencia de autorresonancia de una bobina
 
-Hay otro comportamiento de RF que debes vigilar: las vueltas adyacentes de una bobina tienen una pequeña capacitancia entre ellas. Aunque no hayas instalado un condensador aparte, esta capacitancia parásita y la inductancia de la bobina forman un circuito resonante.
+Hay otro comportamiento de RF que debes vigilar: las vueltas adyacentes de una bobina tienen una pequeña capacitancia entre ellas. Aunque no hayas instalado un capacitor aparte, esta capacitancia parásita y la inductancia de la bobina forman un circuito resonante.
 
 > **Información clave:** Por encima de su frecuencia auto-resonante, un inductor se vuelve capacitivo. {{< link id="G6A11" >}}
 
-![El diagrama de arriba muestra un inductor ideal como una bobina entre dos terminales. El diagrama de abajo modela una bobina real como el mismo inductor con un condensador conectado en paralelo. Este condensador representa la pequeña capacitancia indeseada entre las vueltas de la bobina, no una pieza aparte añadida al circuito. Por lo tanto, la bobina tiene tanto inductancia como capacitancia, que pueden entrar en resonancia juntas en lugar de comportarse como un inductor ideal a todas las frecuencias.](../../../images/s2-1-inductor-self-resonance-es.svg)
+![El diagrama de arriba muestra un inductor ideal como una bobina entre dos terminales. El diagrama de abajo modela una bobina real como el mismo inductor con un capacitor conectado en paralelo. Este capacitor representa la pequeña capacitancia indeseada entre las vueltas de la bobina, no una pieza aparte añadida al circuito. Por lo tanto, la bobina tiene tanto inductancia como capacitancia, que pueden entrar en resonancia juntas en lugar de comportarse como un inductor ideal a todas las frecuencias.](../../../images/s2-1-inductor-self-resonance-es.svg)
 {.img-centered .mw-60 .img-mobile-full caption="Una bobina real tiene capacitancia entre sus vueltas. Cerca de la autorresonancia y por encima de ella, el modelo de inductor ideal ya no basta."}
 
 Por ejemplo, un choque de RF (“RF choke”) cuya autorresonancia esté por debajo de tu frecuencia de operación quizás no te dé la reactancia inductiva creciente que esperas. Verifica su comportamiento a la frecuencia que necesitas, no solo la inductancia marcada en la pieza.
@@ -96,7 +96,7 @@ Los resistores (en el examen: *resistencias*) parecen sencillos, pero a radiofre
 
 Los resistores de alambre bobinado son exactamente lo que su nombre indica: alambre enrollado alrededor de un soporte para crear resistencia. Ese embobinado crea un inductor junto con el resistor, un componente oculto que puede causar estragos en los circuitos de RF.
 
-Para trabajos de RF, los resistores adecuados de composición de carbón, los de película metálica o los resistores especiales para RF son mejores opciones porque minimizan la inductancia indeseada. Revisa las especificaciones de RF de la pieza.
+Para trabajos de RF, los resistores adecuados, ya sean de composición de carbón, de película metálica o especiales para RF, son mejores opciones porque minimizan la inductancia indeseada. Revisa las especificaciones de RF de la pieza.
 
 #### LED: diodos emisores de luz
 

@@ -21,9 +21,9 @@ Un sombrero de capacidad (“capacitance hat”) es otra forma de añadir largo 
 
 > **Información clave:** El propósito de un sombrero de capacidad en una antena móvil es *alargar eléctricamente una antena físicamente corta*. 
 
-Piensa en el sombrero de capacidad como algo que extiende el campo eléctrico de la antena en la parte de arriba, donde la corriente es más baja. El sombrero suele ser un conjunto de cuatro a ocho varillas horizontales en forma de rayos o un disco de metal sólido. Cualquiera de las dos formas añade capacitancia a tierra, lo que *reduce la reactancia capacitiva de la antena corta*.
+Piensa en el sombrero de capacidad como algo que extiende el campo eléctrico de la antena en la parte de arriba, donde la corriente es más baja. El sombrero suele ser un conjunto de cuatro a ocho varillas horizontales en forma de rayos o un disco de metal sólido. Cualquiera de las dos formas añade capacitancia (en el examen: capacidad) a tierra, lo que *reduce la reactancia capacitiva de la antena corta*.
 
-![Un látigo corto tiene una bobina de carga insertada a lo largo de su largo. El otro tiene tanto una bobina de carga como un sombrero de capacidad, con rayos que salen hacia los lados desde la punta. El sombrero añade capacitancia; la bobina añade inductancia para ayudar a llevar la antena corta a resonancia. Cada instalación necesita un camino de retorno de RF en la base. El dibujo no da dimensiones de construcción.](../../../images/s4-5-loaded-whips-es.svg)
+![Un látigo corto tiene una bobina de carga intercalada en su largo. El otro tiene tanto una bobina de carga como un sombrero de capacidad, con rayos que salen hacia los lados desde la punta. El sombrero añade capacitancia; la bobina añade inductancia para ayudar a llevar la antena corta a resonancia. Cada instalación necesita un camino de retorno de RF en la base. El dibujo no da dimensiones de construcción.](../../../images/s4-5-loaded-whips-es.svg)
 {.img-centered .mw-70 .img-mobile-full caption="Se muestran las piezas; sus tamaños dependen del diseño."}
 
 Toda solución de ingeniería tiene sus desventajas. {{< link id="G4E06" >}} Cuando acortas una antena y le añades componentes para hacerla resonar, estás creando un circuito de Q alto con *un ancho de banda estrecho*.
@@ -62,7 +62,7 @@ El nombre se refiere al ajuste motorizado de la carga. {{< link id="G9D08" >}}
 
 > **Información clave:** Una antena móvil “screwdriver” ajusta la impedancia de su punto de alimentación *variando la inductancia de carga en su base*. 
 
-Dentro de esa base cilíndrica hay un inductor variable movido por un motor. A medida que el motor gira, *cambia la inductancia* para cancelar la reactancia capacitiva de la antena a la frecuencia que deseas, igual que cuando ajustas un condensador (capacitor) variable en un circuito sintonizado. Las versiones modernas incluyen controladores que recuerdan los ajustes de cada banda, lo que te permite cambiar de banda tan fácilmente como cambias de estación en el radio del carro.
+Dentro de esa base cilíndrica hay un inductor variable movido por un motor. A medida que el motor gira, *cambia la inductancia* para cancelar la reactancia capacitiva de la antena a la frecuencia que deseas, igual que cuando ajustas un capacitor variable en un circuito sintonizado. Las versiones modernas incluyen controladores que recuerdan los ajustes de cada banda, lo que te permite cambiar de banda tan fácilmente como cambias de estación en el radio del carro.
 
 #### Magia multibanda: las antenas con trampas
 

@@ -198,7 +198,7 @@ Dos factores influyen en el calentamiento: la potencia de RF promedio mientras t
 - Una transmisión normal de FT8 dura unos 12.6 segundos. Una transmisión en un ciclo de transmisión/recepción de 30 segundos da aproximadamente un 42% de tiempo de transmisión, no un 100%.
 - La manipulación en CW, las pausas al hablar y el tiempo que pasas escuchando le dan al equipo distintas oportunidades de enfriarse.
 
-Sigue las especificaciones del radio, del amplificador y de la fuente de poder (“power supply”); no des por sentado que el transceptor reduce automáticamente la salida lo suficiente para proteger cada equipo. La [Sección 7.4]({{% pageref "7.4" %}}) aplica estos límites a la configuración de amplificadores. La [Sección 6.5]({{% pageref "6.5" %}}) cubre los intervalos de promediado, que son distintos, usados para evaluar la exposición a RF.
+Sigue las especificaciones del radio, del amplificador y de la fuente de poder (“power supply”); no des por sentado que el transceptor reduce automáticamente la salida lo suficiente para proteger cada equipo. La [Sección 7.4]({{% pageref "7.4" %}}) aplica estos límites a la configuración de amplificadores. La [Sección 6.5]({{% pageref "6.5" %}}) cubre los intervalos de promediado, distintos de estos, que se usan para evaluar la exposición a RF.
 
 ##### Sensibilidad del receptor
 
@@ -222,6 +222,6 @@ Con la misma modulación y la misma forma de pulso, aumentar la velocidad de sí
 - Los modos de velocidad media como RTTY (~45 baudios) necesitan más ancho de banda
 - Los modos de alta velocidad como packet (radio por paquetes, 1200+ baudios) requieren un ancho de banda amplio
 
-Puedes meter más bits en cada símbolo sin aumentar la velocidad de símbolos, pero entonces el receptor tiene que distinguir más estados. Con un esquema de señalización fijo, enviar los símbolos demasiado rápido para el ancho de banda disponible hace que se solapen y causa errores.
+Puedes meter más bits en cada símbolo sin aumentar la velocidad de símbolos, pero entonces el receptor tiene que distinguir más estados. Con un esquema de señalización fijo, enviar los símbolos demasiado rápido para el ancho de banda disponible hace que se traslapen y causa errores.
 
 La mezcla puede mover una señal deseada a una frecuencia útil, pero el receptor todavía tiene que separarla del ruido y de la interferencia. Ya vimos cómo el ancho de banda afecta esa tarea. Ahora veremos cómo el procesamiento digital de señales le da a un radio maneras flexibles de filtrar y recuperar la señal.

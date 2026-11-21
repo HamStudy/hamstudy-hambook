@@ -12,7 +12,7 @@ El examen General se basa en los principios eléctricos y de radio que se presen
 
 Los próximos capítulos cubren:
 
-- **[Fundamentos eléctricos]({{% pageref "chpt1" %}})**: Circuitos de CA, reactancia, impedancia, transformadores y medición de potencia
+- **[Fundamentos eléctricos]({{% pageref "chpt1" %}})**: Circuitos de AC, reactancia, impedancia, transformadores y medición de potencia
 - **[Componentes y circuitos]({{% pageref "chpt2" %}})**: Componentes de RF, transistores, fuentes de poder y circuitos digitales
 - **[Teoría de señales y modulación]({{% pageref "chpt3" %}})**: Cómo viaja la información en las ondas de radio
 - **[Sistemas de antenas avanzados]({{% pageref "chpt4" %}})**: Líneas de alimentación, acoplamiento de impedancias y antenas direccionales

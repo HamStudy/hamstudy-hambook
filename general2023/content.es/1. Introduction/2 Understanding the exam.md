@@ -27,6 +27,6 @@ Todas las preguntas y sus respuestas correctas están disponibles públicamente.
 
 ## Por qué el banco cubre tanto
 
-Una sola licencia sirve para muchos intereses distintos. Quien disfruta construir circuitos necesita destrezas distintas de las de quien organiza una red de emergencia o prueba modos digitales. El examen te presenta esas distintas áreas y a la vez les da a todos una base común en radio, prácticas de operación y seguridad.
+Una sola licencia sirve para muchos intereses distintos. Quien disfruta construir circuitos necesita destrezas distintas de las de quien organiza una red (“net”) de emergencia o prueba modos digitales. El examen te presenta esas distintas áreas y a la vez les da a todos una base común en radio, prácticas de operación y seguridad.
 
 Puede que no uses todos los temas de inmediato. Aprende lo básico de todo el banco y luego dedícales más tiempo a los temas que te interesan o que te ayudan con tus planes. Puedes volver a los demás temas a medida que crezcan tus intereses.

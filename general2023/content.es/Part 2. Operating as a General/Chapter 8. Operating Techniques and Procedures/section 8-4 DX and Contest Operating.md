@@ -37,7 +37,7 @@ A veces la propagación favorece, en cambio, la ruta más larga alrededor de la 
 
 Antes de contestarle a una estación que tiene un “pileup” (muchas estaciones llamándola a la vez), escucha varios intercambios. Identifica su indicativo, determina si está trabajando en “split” y fíjate en cualquier instrucción. Verifica qué VFO va a transmitir, como se explica en la [Sección 7.3]({{% pageref "7.3" %}}). Que puedas recibir una estación legalmente no significa que puedas transmitir en su frecuencia.
 
-Llama durante el período de escucha y luego escucha la respuesta. Si el operador contesta a otro indicativo o pide un indicativo parcial que no coincide con el tuyo, deja el intercambio libre. Las llamadas repetidas mientras le responden a otra persona hacen más difícil que ambas estaciones terminen.
+Llama durante el período de escucha y luego escucha la respuesta. Si el operador contesta a otro indicativo o pide un indicativo parcial que no coincide con el tuyo, no interfieras con ese intercambio. Las llamadas repetidas mientras le responden a otra persona hacen más difícil que ambas estaciones terminen.
 
 A medida que cambian las condiciones, puede que estaciones en contactos separados empiecen a escucharse entre sí. Puede que ningún grupo hubiera escuchado al otro cuando comenzó su contacto:
 

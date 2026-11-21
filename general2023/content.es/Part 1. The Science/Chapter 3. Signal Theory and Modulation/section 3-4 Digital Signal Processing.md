@@ -26,7 +26,7 @@ Este es un principio clave para una buena recepción:
 ¿Qué pasa a medida que cambias el ancho del filtro?
 - **Demasiado ancho**: deja entrar ruido innecesario y reduce la relación señal/ruido
 - **Demasiado estrecho**: puede distorsionar la señal, haciendo que suene apagada o cortando información
-- **Justo**: deja entrar la señal deseada y rechaza el ruido fuera de su ancho de banda
+- **Adecuado**: deja entrar la señal deseada y rechaza el ruido fuera de su ancho de banda
 
 Por ejemplo, una señal de CW estrecha no necesita la banda de paso amplia que se usa para voz. Estrechar esa banda de paso puede dejar fuera el ruido y conservar la señal de CW. En cambio, para una señal de voz, una banda de paso demasiado estrecha elimina partes del habla junto con el ruido.
 

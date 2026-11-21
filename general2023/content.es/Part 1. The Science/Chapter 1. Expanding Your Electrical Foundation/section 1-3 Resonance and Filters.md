@@ -26,18 +26,18 @@ Veamos cómo funciona la resonancia en configuraciones de circuito prácticas.
 
 #### Resonancia en serie y en paralelo: dos comportamientos fundamentales
 
-Hay dos formas fundamentales de conectar inductores y condensadores (capacitores) en circuitos resonantes, y se comportan de manera muy distinta:
+Hay dos formas fundamentales de conectar inductores y capacitores en circuitos resonantes, y se comportan de manera muy distinta:
 
-![Dos circuitos comparan un inductor y un condensador en serie y en paralelo. En el circuito en serie, la corriente sigue un solo camino a través de ambos componentes. En el circuito en paralelo, el inductor y el condensador forman ramas separadas entre los mismos dos terminales. Debajo de cada circuito, una gráfica muestra la frecuencia aumentando hacia la derecha y la impedancia aumentando hacia arriba. La curva en serie baja hasta su mínimo en resonancia y luego vuelve a subir. La curva en paralelo llega a su máximo en resonancia y baja a ambos lados. Son respuestas simplificadas; las pérdidas reales de los componentes limitan el mínimo y el máximo.](../../../images/s1-3-resonance-comparison-es.svg)
+![Dos circuitos comparan un inductor y un capacitor en serie y en paralelo. En el circuito en serie, la corriente sigue un solo camino a través de ambos componentes. En el circuito en paralelo, el inductor y el capacitor forman ramas separadas entre los mismos dos terminales. Debajo de cada circuito, una gráfica muestra la frecuencia aumentando hacia la derecha y la impedancia aumentando hacia arriba. La curva en serie baja hasta su mínimo en resonancia y luego vuelve a subir. La curva en paralelo llega a su máximo en resonancia y baja a ambos lados. Son respuestas simplificadas; las pérdidas reales de los componentes limitan el mínimo y el máximo.](../../../images/s1-3-resonance-comparison-es.svg)
 {.img-centered .img-xlarge .img-mobile-full caption="Cada línea central discontinua marca la frecuencia de resonancia en el eje horizontal. En estos circuitos sencillos, la resonancia en serie da la impedancia mínima y la resonancia en paralelo da la impedancia máxima. Los componentes reales limitan ambas respuestas."}
 
 1. **Circuito resonante en serie**: Cuando L y C están en serie, sus reactancias se cancelan en resonancia y solo queda la resistencia para limitar el flujo de corriente. Esto crea una impedancia mínima en la frecuencia de resonancia, lo que permite el flujo máximo de corriente.
    
    *Aplicación*: Colocado en línea con la señal, un circuito resonante en serie puede formar un filtro pasa-banda que selecciona un rango de frecuencias específico.
 
-2. **Circuito resonante en paralelo (circuito tanque)**: Cuando L y C están en paralelo, ocurre lo contrario: la impedancia es máxima en resonancia. Las corrientes del inductor y del condensador se cancelan en la conexión externa, lo que crea un camino de alta impedancia en resonancia aun mientras la corriente circula entre los dos componentes.
+2. **Circuito resonante en paralelo (circuito tanque)**: Cuando L y C están en paralelo, ocurre lo contrario: la impedancia es máxima en resonancia. Las corrientes del inductor y del capacitor se cancelan en la conexión externa, lo que crea un camino de alta impedancia en resonancia aun mientras la corriente circula entre los dos componentes.
    
-   La analogía del tanque encaja bien: la energía va y viene entre el campo magnético del inductor y el campo eléctrico del condensador, como el agua que se mece de un lado a otro en un tanque, y eso crea una corriente oscilante. En un circuito real, las pérdidas hacen que esa oscilación se apague a menos que una fuente reponga la energía perdida.
+   La analogía del tanque encaja bien: la energía va y viene entre el campo magnético del inductor y el campo eléctrico del capacitor, como el agua que se mece de un lado a otro en un tanque, y eso crea una corriente oscilante. En un circuito real, las pérdidas hacen que esa oscilación se apague a menos que una fuente reponga la energía perdida.
 
 > **Información clave:** La inductancia y la capacidad en el circuito tanque determinan la frecuencia de un oscilador LC. {{< link id="G7B09" >}}
 
@@ -47,7 +47,7 @@ Hay dos formas fundamentales de conectar inductores y condensadores (capacitores
 
 Los filtros son circuitos que dejan pasar algunas frecuencias y rechazan otras. El rango que un filtro está diseñado para dejar pasar es su **banda de paso** (“passband”). Al empezar a operar con la licencia General, te encontrarás con varios tipos:
 
-![Cuatro gráficas muestran la salida de un filtro a medida que la frecuencia aumenta de izquierda a derecha; una curva más alta significa más salida. La curva pasa-bajos se mantiene alta en las frecuencias bajas y luego baja en las frecuencias más altas. La curva pasa-altos hace lo contrario. La curva pasa-banda sube en un rango intermedio de frecuencias y baja a ambos lados. La curva de rechazo (notch) se mantiene alta excepto por una caída estrecha alrededor de una frecuencia. Las transiciones inclinadas muestran que estos filtros no cambian de golpe entre dejar pasar y rechazar una señal.](../../../images/s1-3-filter-responses-es.svg)
+![Cuatro gráficas muestran la salida de un filtro a medida que la frecuencia aumenta de izquierda a derecha; una curva más alta significa más salida. La curva pasa-bajos se mantiene alta en las frecuencias bajas y luego baja en las frecuencias más altas. La curva pasa-altos hace lo contrario. La curva pasa-banda sube en un rango intermedio de frecuencias y baja a ambos lados. La curva de rechazo (“notch”) se mantiene alta excepto por una caída estrecha alrededor de una frecuencia. Las transiciones inclinadas muestran que estos filtros no cambian de golpe entre dejar pasar y rechazar una señal.](../../../images/s1-3-filter-responses-es.svg)
 {.img-centered .mw-70 .img-mobile-full caption="Las curvas muestran qué frecuencias deja pasar o reduce cada filtro. El filtro de rechazo es estrecho para poder reducir un tono interferente sin afectar la mayor parte de la señal a su alrededor."}
 
 1. **Filtros pasa-bajos**: Dejan pasar las frecuencias por debajo de un punto de corte
@@ -66,7 +66,7 @@ Los filtros son circuitos que dejan pasar algunas frecuencias y rechazan otras. 
    - *Aplicación*: Reducir una señal interferente estrecha
    - *Ejemplo*: Los filtros de rechazo (“notch”) de los transceptores modernos
 
-#### Especificaciones de filtros que debes conocer
+#### Especificaciones clave de los filtros que debes conocer
 
 Ya sea que estés evaluando un equipo o construyendo tus propios circuitos, entender estas especificaciones te ayudará a tomar decisiones informadas:
 
@@ -118,7 +118,7 @@ Una red de acoplamiento cambia la relación entre voltaje y corriente que se ve 
 
 - **Transformadores**: Cambian el voltaje y la corriente en proporciones inversas; la próxima sección lo explica en detalle.
 
-- **Redes en Pi**: El nombre viene de que en un diagrama esquemático se parecen a la letra griega π (condensador-inductor-condensador). Los sintonizadores de antena y los circuitos de salida de los amplificadores usan a menudo estas redes.
+- **Redes en Pi**: El nombre viene de que en un diagrama esquemático se parecen a la letra griega π (capacitor-inductor-capacitor). Los sintonizadores de antena y los circuitos de salida de los amplificadores usan a menudo estas redes.
 
 - **Redes en L**: Más sencillas que las redes en Pi, usan solo dos componentes (uno en serie y uno en paralelo) y son comunes en aplicaciones de acoplamiento de antenas.
 
@@ -128,7 +128,7 @@ Una red de acoplamiento cambia la relación entre voltaje y corriente que se ve 
 
 Los equipos modernos de radioafición emplean varias tecnologías de filtros:
 
-1. **Filtros LC**: Combinaciones tradicionales de inductores y condensadores
+1. **Filtros LC**: Combinaciones tradicionales de inductores y capacitores
 
 2. **Filtros de cristal**: Usan cristales de cuarzo para un filtrado preciso y estrecho
 

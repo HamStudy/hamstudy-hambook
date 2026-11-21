@@ -5,9 +5,9 @@
 <g font-family="Arial, sans-serif">
 <text x="106" y="35" fill="#111" font-size="20" text-anchor="middle" font-weight="bold">Un ciclo son 360°</text>
 <text x="320" y="25" fill="#111" font-size="20" text-anchor="middle" font-weight="bold">Inductor</text>
-<text x="320" y="49" fill="#111" font-size="18" text-anchor="middle">La corriente se atrasa</text>
-<text x="534" y="25" fill="#111" font-size="20" text-anchor="middle" font-weight="bold">Condensador</text>
-<text x="534" y="49" fill="#111" font-size="18" text-anchor="middle">La corriente se adelanta</text>
+<text x="320" y="45" fill="#111" font-size="15" text-anchor="middle">La corriente se atrasa</text><text x="320" y="62" fill="#111" font-size="15" text-anchor="middle">respecto al voltaje</text>
+<text x="534" y="25" fill="#111" font-size="20" text-anchor="middle" font-weight="bold">Capacitor</text>
+<text x="534" y="45" fill="#111" font-size="15" text-anchor="middle">La corriente se adelanta</text><text x="534" y="62" fill="#111" font-size="15" text-anchor="middle">respecto al voltaje</text>
 <g fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
 <line x1="14" y1="104" x2="206" y2="104" stroke-width="1.5" marker-end="url(#arrow)"/>
 <line x1="228" y1="104" x2="420" y2="104" stroke-width="1.5" marker-end="url(#arrow)"/>

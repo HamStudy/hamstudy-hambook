@@ -8,7 +8,7 @@ status: publish1
 
 # Apéndice
 
-Usa el [alfabeto fonético]({{% pageref "phonetics" %}}) para practicar a deletrear indicativos con claridad. El [banco de preguntas]({{% pageref "/appendx/banco-de-preguntas-de-la-clase-general-2023-2027" %}}) te permite repasar preguntas individuales por su número de identificación.
+Usa el [alfabeto fonético]({{% pageref "phonetics" %}}) para practicar cómo deletrear indicativos con claridad. El [banco de preguntas]({{% pageref "/appendx/banco-de-preguntas-de-la-clase-general-2023-2027" %}}) te permite repasar preguntas individuales por su número de identificación.
 
 Para actualizaciones y estudio adicional, estas fuentes son útiles:
 

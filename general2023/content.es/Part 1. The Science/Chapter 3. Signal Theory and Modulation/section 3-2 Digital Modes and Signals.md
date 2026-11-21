@@ -9,7 +9,7 @@ status: publish1
 
 En una señal de voz analógica, los cambios en la onda de RF siguen el sonido que quieres enviar. Un modo digital, en cambio, representa la información con opciones discretas: una frecuencia u otra, por ejemplo, o una de varias posiciones de fase. El receptor tiene que reconocer esas opciones y convertirlas de nuevo en datos.
 
-Eso abre la puerta a varios tipos de comunicación. El radioteletipo (RTTY) puede llevar una conversación escrita, FT8 intercambia mensajes cortos y estructurados con niveles de señal bajos, y los sistemas de radio por paquetes (“packet radio”) pueden pasar mensajes con dirección a través de una red. No todos ofrecen la misma velocidad, flexibilidad o protección contra errores. Un contacto ruidoso en RTTY puede producir caracteres ilegibles; otros protocolos añaden verificaciones, corrección o retransmisión para mejorar la confiabilidad.
+Eso abre la puerta a varios tipos de comunicación. El radioteletipo (RTTY) puede llevar una conversación escrita, FT8 intercambia mensajes cortos y estructurados con niveles de señal bajos, y los sistemas de radio por paquetes (“packet radio”) pueden pasar mensajes con dirección de destino a través de una red. No todos ofrecen la misma velocidad, flexibilidad o protección contra errores. Un contacto ruidoso en RTTY puede producir caracteres ilegibles; otros protocolos añaden verificaciones, corrección o retransmisión para mejorar la confiabilidad.
 
 La base útil es entender cómo la información se convierte en una señal, cómo los bits representan caracteres y qué pasa cuando algunos de esos bits llegan incorrectos. La configuración de la estación y los procedimientos al aire se basan en estas ideas en las Secciones [7.5]({{% pageref "7.5" %}}) y [8.5]({{% pageref "8.5" %}}).
 
@@ -36,7 +36,7 @@ Un receptor identifica cada bit detectando cuál de las dos frecuencias está pr
 
 ¿Por qué quedarse en dos tonos? Los modos digitales modernos amplían la FSK básica usando más frecuencias.
 
-> **Información clave:** FT8 usa modulación por manipulación por desplazamiento de frecuencia de 8 tonos. {{< link id="G8A09" >}}
+> **Información clave:** El tipo de modulación que usa FT8 es la manipulación por desplazamiento de frecuencia de 8 tonos. {{< link id="G8A09" >}}
 
 Con 8 tonos distintos, cada símbolo de datos puede representar 3 bits codificados (ya que 2³ = 8 combinaciones posibles). ¡Es como tener una escala musical de 8 notas en la que cada nota lleva información! FT8 envía un tono a la vez; su secuencia también incluye información de sincronización y de corrección de errores.
 
@@ -107,7 +107,7 @@ Los reportes de señal de FT8 usan un sistema de medición estandarizado. Según
 
 #### Detección y corrección de errores
 
-Una computadora puede detectar una señal débil, pero eso no garantiza que recupere cada bit correctamente. El ruido o la interferencia pueden cambiar un símbolo recibido. Los protocolos digitales atacan ese problema añadiendo información que ayuda a detectar o corregir errores, o haciendo arreglos para volver a enviar la información dañada.
+Una computadora puede detectar una señal débil, pero eso no garantiza que recupere cada bit correctamente. El ruido o la interferencia pueden cambiar un símbolo recibido. Los protocolos digitales atacan ese problema añadiendo información que ayuda a detectar o corregir errores, o haciendo que se vuelva a enviar la información dañada.
 
 ##### Corrección de errores hacia adelante (FEC)
 

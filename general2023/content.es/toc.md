@@ -41,7 +41,7 @@ status: generated
 ### Capítulo 4: Sistemas de antenas avanzados
 
 - Sección 4.1: Líneas de alimentación y conectores
-- Sección 4.2: ROE y acople de antenas
+- Sección 4.2: SWR y acople de antenas
 - Sección 4.3: Dipolos y antenas verticales
 - Sección 4.4: Antenas direccionales
 - Sección 4.5: Antenas móviles y portátiles
@@ -56,7 +56,7 @@ status: generated
 
 ### Capítulo 6: Seguridad
 
-- Sección 6.1: Energía de CA y protección
+- Sección 6.1: Energía de AC y protección
 - Sección 6.2: Baterías y sistemas de energía
 - Sección 6.3: Conexión a tierra y rayos
 - Sección 6.4: Seguridad en torres y antenas

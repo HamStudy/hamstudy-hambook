@@ -22,7 +22,7 @@ Este HamBook cubre el banco de preguntas del examen de clase General de los EE. 
 
 La [Parte 1]({{% pageref "pt1" %}}) sigue una señal desde los circuitos de tu radio, a través de la antena y hacia la ionosfera. Si tienes una buena base en radio y electrónica, gran parte de la Parte 1 te puede resultar conocida.
 
-Si recuerdas los resistores y los condensadores (capacitores) del examen Technician, ahora verás cómo funcionan juntos en un filtro. También ampliarás lo que sabes de antenas al aprender a acoplar una antena a su línea de alimentación.
+Si recuerdas los resistores y los capacitores del examen Technician, ahora verás cómo funcionan juntos en un filtro. También ampliarás lo que sabes de antenas al aprender a acoplar una antena a su línea de alimentación.
 
 ### Parte 2: Más a fondo en la operación de radio {#how-to-use-part-2}
 

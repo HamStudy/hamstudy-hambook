@@ -11,7 +11,7 @@ Una lectura de potencia normal no te dice si una transmisión está distorsionad
 
 #### Cómo escoger un medidor para el trabajo
 
-Verifica el voltaje de CC (“DC”) de una fuente de poder (en el examen: fuente de alimentación) mientras recibes, y luego mientras transmites. Comparar las dos lecturas puede revelar una caída que no aparece mientras el radio está en reposo. Un multímetro digital es útil cuando necesitas leer y comparar diferencias pequeñas:
+Verifica el voltaje de DC de una fuente de poder (en el examen: fuente de alimentación) mientras recibes, y luego mientras transmites. Comparar las dos lecturas puede revelar una caída que no aparece mientras el radio está en reposo. Un multímetro digital es útil cuando necesitas leer y comparar diferencias pequeñas:
 
 > **Información clave:**
 > - Una ventaja de un multímetro digital frente a un multímetro analógico es su mayor precisión. {{< link id="G4B06" >}}
@@ -50,7 +50,7 @@ Un osciloscopio puede revelar una distorsión evidente en la envolvente de RF co
 
 #### Cómo verificar el sistema de antena
 
-Antes en este capítulo presentamos el analizador de antenas para verificar la ROE (“SWR”). También puede ayudarte a investigar la propia línea de alimentación:
+Antes en este capítulo presentamos el analizador de antenas para verificar la SWR (en el examen: ROE). También puede ayudarte a investigar la propia línea de alimentación:
 
 > **Información clave:** Un analizador de antenas puede medir la impedancia de un cable coaxial. {{< link id="G4B13" >}}
 
