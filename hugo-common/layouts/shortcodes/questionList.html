@@ -1,6 +1,9 @@
 {{- $site := .Site }}
-{{- $subelList := .Site.Data.questions.subelements -}}
-{{- $questionsData := .Site.Data.questions.questions -}}
+{{- $lang := .Site.Language.Lang -}}
+{{- /* Use the translated pool (data/questions-<lang>.json) when one exists */ -}}
+{{- $poolData := index .Site.Data (printf "questions-%s" $lang) | default .Site.Data.questions -}}
+{{- $subelList := $poolData.subelements -}}
+{{- $questionsData := $poolData.questions -}}
 {{- $figurePath := .Site.Params.figurePath -}}
 {{- $pages := .Site.Pages -}}
 {{- $shownFigures := dict -}}
@@ -8,17 +11,17 @@
 {{- $inAllPagesTemplate := .Site.Home.Store.Get "inAllPagesTemplate" -}}
 
 <div class="markdown full-pool">
-  <h1>{{ .Site.Data.questions.title }}</h1>
-  {{- with .Site.Data.questions.lastUpdate }}
+  <h1>{{ $poolData.title }}</h1>
+  {{- with $poolData.lastUpdate }}
     <p><strong>{{ i18n "poolUpToDateAsOf" }}</strong> {{ . }}</p>
   {{- end }}
 
   {{- range $subelList -}}
-    <h2 id="{{ .id }}" class="subel subel-{{ .id }} header-text">Subelement <span class="qid">{{ .id }}</span>: {{ .name }}</h2>
+    <h2 id="{{ .id }}" class="subel subel-{{ .id }} header-text">{{ i18n "subelement" | default "Subelement" }} <span class="qid">{{ .id }}</span>: {{ .name }}</h2>
     
     {{- range .sections -}}
       <div id="{{ .id }}" class="section-head">
-        <label class="footer-text">Section <strong class="qid">{{ .id }}</strong></label>
+        <label class="footer-text">{{ i18n "poolSection" | default "Section" }} <strong class="qid">{{ .id }}</strong></label>
         {{ .summary }}
       </div>
       <section class="section section-{{ .id }}">
@@ -27,11 +30,11 @@
           "page" .
           "Site" $site
           "shouldLink" true
-          "lang" "en"
+          "lang" $lang
         ) }}
       </section>
     {{- end -}}
   {{- end -}}
 
-  <div class="h1 text-center">THE END!</div>
+  <div class="h1 text-center">{{ i18n "theEnd" | default "THE END!" }}</div>
 </div>

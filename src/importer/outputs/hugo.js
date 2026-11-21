@@ -79,7 +79,7 @@ async function writeHugoMultilingualBook(books, outputPath, sourcePath) {
         if (await fs.stat(langPoolPath).then(() => true, () => false)) {
             const langPoolContent = await fs.readFile(langPoolPath, 'utf8');
             const langPoolDoc = JSON.parse(langPoolContent);
-            const formattedLangPool = formatPoolData(langPoolDoc);
+            const formattedLangPool = formatPoolData(langPoolDoc, lang);
             const langPoolFile = path.join(dataDir, `questions-${lang}.json`);
             await fs.writeFile(langPoolFile, JSON.stringify(formattedLangPool, null, 2));
             writtenDataFiles.push(langPoolFile);

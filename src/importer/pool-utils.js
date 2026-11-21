@@ -1,13 +1,22 @@
 
-function formatPoolData(poolDoc) {
-    /**  */
+// Titles for translated pools; the default (English) title is built below.
+const POOL_TITLES = {
+    es: (startYear, endYear, poolClass) => `Banco de preguntas de la clase ${poolClass} ${startYear}-${endYear}`,
+};
+
+function formatPoolData(poolDoc, lang) {
+    /** lang: optional language code (e.g. "es") for a translated pool */
     const startDate = new Date(poolDoc.valid_from);
     const endDate = new Date(poolDoc.expires);
     const startYear = startDate.getFullYear();
     const endYear = endDate.getFullYear();
     const updated = new Date(poolDoc.updated);
 
-    const title = `${startYear} - ${endYear} ${poolDoc['class']} Class Question Pool`;
+    // Some callers pass other values here, so only recognized language codes apply.
+    const translated = Object.prototype.hasOwnProperty.call(POOL_TITLES, lang);
+    const title = translated
+        ? POOL_TITLES[lang](startYear, endYear, poolDoc['class'])
+        : `${startYear} - ${endYear} ${poolDoc['class']} Class Question Pool`;
 
     // Record<string, Question>
     const questionMap = {};
@@ -52,7 +61,7 @@ function formatPoolData(poolDoc) {
     const poolOutput = {
         title,
         // e.g. "Mar 4, 2025",
-        lastUpdate: updated.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }),
+        lastUpdate: updated.toLocaleDateString(translated ? lang : 'en-US', { year: 'numeric', month: 'short', day: 'numeric' }),
 
         questions: questionMap,
 
