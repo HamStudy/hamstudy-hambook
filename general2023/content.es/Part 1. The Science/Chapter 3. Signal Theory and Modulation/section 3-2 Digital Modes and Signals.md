@@ -50,7 +50,7 @@ PSK binaria (BPSK) usa dos posiciones de fase: piensa en ello como empezar cada 
 
 Para lograr aún más eficiencia, podemos usar más posiciones de fase:
 
-> **Información clave:** La modulación QPSK transmite datos digitales usando desplazamientos de fase de 0, 90, 180 y 270 grados para representar pares de bits. {{< link id="G8A12" >}}
+> **Información clave:** La modulación QPSK es una modulación en la cual los datos digitales se transmiten usando desplazamientos de fase de 0, 90, 180 y 270 grados para representar los pares de bits. {{< link id="G8A12" >}}
 
 La “Q” viene de “Quadrature” (cuadratura), que se refiere a una relación de 90 grados; QPSK usa cuatro posiciones de fase. Cada posición de fase representa una combinación única de 2 bits: 00, 01, 10 o 11.
 
@@ -120,8 +120,8 @@ Es como enviar el mismo mensaje de varias maneras ligeramente distintas: si el r
 Cuando una estación receptora puede pedir otra transmisión, la solicitud automática de repetición (ARQ) ofrece un enfoque distinto:
 
 > **Información clave:**
-> - En un modo ARQ, un acuse de recibo negativo (NAK) solicita la retransmisión del paquete. {{< link id="G8C05" >}}
-> - En un modo ARQ, un número excesivo de intentos de transmisión hace que la conexión se corte. {{< link id="G8C06" >}}
+> - En un modo ARQ, una respuesta NAK (acuse de recibo negativo) a un paquete transmitido significa que se solicita la retransmisión del paquete. {{< link id="G8C05" >}}
+> - En un modo ARQ, si el intercambio de información falla debido a un número excesivo de intentos de transmisión, la conexión se corta. {{< link id="G8C06" >}}
 
 La estación receptora envía este acuse de recibo negativo (NAK) cuando detecta datos dañados. Es como tener una respuesta automática de “¿me lo repites?”. Cortar la conexión evita que los sistemas se queden atascados intentándolo para siempre cuando la propagación simplemente no coopera.
 

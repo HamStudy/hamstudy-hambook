@@ -21,7 +21,7 @@ Los filtros analógicos tradicionales pueden ser fijos, conmutables o ajustables
 
 Este es un principio clave para una buena recepción:
 
-> **Información clave:** Ajustar el ancho de banda del receptor al ancho de banda del modo de operación provee la mejor relación señal/ruido. {{< link id="G8B09" >}}
+> **Información clave:** Es bueno ajustar el ancho de banda del receptor al ancho de banda del modo de operación porque provee la mejor relación señal/ruido. {{< link id="G8B09" >}}
 
 ¿Qué pasa a medida que cambias el ancho del filtro?
 - **Demasiado ancho**: deja entrar ruido innecesario y reduce la relación señal/ruido

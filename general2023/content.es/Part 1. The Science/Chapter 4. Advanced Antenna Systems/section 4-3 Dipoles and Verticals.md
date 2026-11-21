@@ -140,7 +140,7 @@ La vida no siempre te da ubicaciones perfectas para las antenas. Quizás vives e
 
 Ese alambre todavía necesita un camino de retorno para la corriente de RF. Sin un contrapeso o un sistema de tierra adecuado, *los equipos de la estación y los cables que los conectan pueden convertirse en parte de ese camino*. {{< link id="G9B01" >}}
 
-> **Información clave:** Una característica de una antena de HF de alambre de longitud aleatoria conectada directamente al transmisor es que el equipo de la estación puede conducir corrientes de RF significativas.
+> **Información clave:** Una característica de una antena de HF de alambre de longitud aleatoria conectada directamente al transmisor es que el equipo de tu estación puede conducir corrientes de RF significativas.
 
 Esta RF no deseada puede hacer que un micrófono te dé una quemadura de RF o interferir con los equipos electrónicos cercanos. Un contrapeso proporciona un camino de retorno planificado. Un choque adecuado puede ayudar a mantener la corriente no deseada fuera de los cables de conexión, mientras el sintonizador se encarga del acople de impedancias. Estas piezas trabajan juntas; lograr una SWR baja por sí solo no resuelve el problema del camino de retorno. Con un arreglo adecuado, un alambre que quepa en tu espacio todavía puede lograr contactos útiles en HF.
 

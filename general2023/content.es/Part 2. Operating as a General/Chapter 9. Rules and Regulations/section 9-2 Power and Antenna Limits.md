@@ -17,9 +17,9 @@ La potencia eléctrica de entrada de un amplificador, su salida de RF y la poten
 
 > **Información clave:**
 > - Las normas de la FCC que regulan la potencia máxima del transmisor especifican la salida PEP del transmisor. {{< link id="G1C11" >}}
-> - La potencia máxima del transmisor en la banda de 12 metros es de 1,500 vatios PEP de salida. {{< link id="G1C02" >}}
-> - El límite de potencia del transmisor en la banda de 28 MHz para un operador de control de categoría General es de 1,500 vatios PEP de salida. {{< link id="G1C05" >}}
-> - El límite de potencia del transmisor en la banda de 1.8 MHz es de 1,500 vatios PEP de salida. {{< link id="G1C06" >}}
+> - La potencia máxima del transmisor en la banda de 12 metros es de 1500 vatios PEP de salida. {{< link id="G1C02" >}}
+> - El límite de potencia del transmisor en la banda de 28 MHz para un operador de control de categoría General es de 1500 vatios PEP de salida. {{< link id="G1C05" >}}
+> - El límite de potencia del transmisor en la banda de 1.8 MHz es de 1500 vatios PEP de salida. {{< link id="G1C06" >}}
 
 En banda lateral única (SSB), el límite aplica a los picos de voz que se explicaron en la [Sección 7.3]({{% pageref "7.3" %}}). Una lectura promedio baja en el medidor no demuestra que esos picos estén por debajo del límite.
 
@@ -54,7 +54,7 @@ Para el cálculo de 60 metros de la FCC, multiplica la PEP del transmisor por la
 
 Ese cálculo necesita un valor de ganancia documentado:
 
-> **Información clave:** Cuando operas en 60 metros con una antena que no sea un dipolo, debes mantener un registro de la ganancia de tu antena. {{< link id="G1C04" >}}
+> **Información clave:** Cuando operas en la banda de 60 metros, si estás usando una antena que no sea un dipolo, debes mantener un registro de la ganancia de tu antena. {{< link id="G1C04" >}}
 
 El registro puede basarse en los datos de ganancia del fabricante o en un cálculo apropiado. Verifica si un valor publicado está en dBd o en dBi antes de usarlo.
 
@@ -62,7 +62,7 @@ El registro puede basarse en los datos de ganancia del fabricante o en un cálcu
 
 Una antena puede ser eléctricamente adecuada y aun así requerir aprobación por su altura o su ubicación.
 
-> **Información clave:** Lejos de un aeropuerto de uso público, una estructura de antena generalmente puede tener hasta 200 pies de altura antes de que se requiera notificar a la Administración Federal de Aviación (FAA) y registrarla ante la FCC. {{< link id="G1B01" >}}
+> **Información clave:** La altura máxima sobre el nivel del suelo de una estructura de antena que no está junto a un aeropuerto de uso público, sin necesidad de notificar a la Administración Federal de Aviación (FAA) y de registrarla ante la FCC, es generalmente de 200 pies. {{< link id="G1B01" >}}
 
 El requisito basado en la altura generalmente aplica a estructuras de *más de 200 pies sobre el nivel del suelo*. Las estructuras más bajas que estén cerca de aeropuertos también pueden requerir notificación y registro. Mide la estructura completa, incluida cualquier antena montada encima, y no solo el largo de las secciones de la torre.
 
@@ -72,7 +72,7 @@ Antes de construir, verifica los criterios de la FAA y de la FCC para el lugar, 
 
 Las reglas locales pueden regular la seguridad, la ubicación, la altura y la apariencia de una instalación. La política federal limita hasta dónde pueden llegar esas restricciones:
 
-> **Información clave:** Las normas estatales y locales sobre antenas deben acomodar razonablemente las comunicaciones del Servicio de Radioaficionados y deben constituir el mínimo práctico de regulación necesario para lograr un propósito legítimo de la entidad estatal o local. {{< link id="G1B06" >}}
+> **Información clave:** Se permite a los gobiernos estatales y locales regular las estructuras de las antenas de radioaficionado en estas condiciones: las comunicaciones de Servicio de Radioaficionados deben ser razonablemente acomodadas, y las normas deben constituir el mínimo práctico para acomodar un propósito legítimo de la entidad estatal o local. {{< link id="G1B06" >}}
 
 Este principio proviene de la decisión PRB-1 de la FCC y está recogido en la Sección 97.15(b). No garantiza que se apruebe toda antena propuesta.
 

@@ -108,7 +108,7 @@ Por ejemplo:
 En la ciencia de la radio se usan mucho los decibeles (dB) porque simplifican la forma de expresar cambios grandes de potencia. En vez de decir que una señal tiene “100 veces la potencia”, podemos decir que es “20 dB más fuerte”. Esto facilita los cálculos y nos permite sumar ganancias y pérdidas en vez de multiplicar y dividir.
 
 > **Información clave:**
-> - Un aumento de aproximadamente 3 dB duplica la potencia; una disminución de aproximadamente 3 dB la reduce a la mitad. {{< link id="G5B01" >}}
+> - Un cambio de aproximadamente 3 dB representa un factor de aumento o disminución de potencia de dos: un aumento de 3 dB duplica la potencia y una disminución de 3 dB la reduce a la mitad. {{< link id="G5B01" >}}
 > - Una pérdida de 1 dB equivale a una pérdida de potencia de aproximadamente 20.6 por ciento. {{< link id="G5B10" >}}
 
 Los valores positivos de dB representan aumentos de potencia, mientras que los valores negativos representan disminuciones. Estas son algunas relaciones de potencia aproximadas que vale la pena recordar:

@@ -39,7 +39,7 @@ Al eliminar con filtros todo menos la frecuencia diferencia de 9 MHz, hemos conv
 
 En este diseño de receptor, girar la perilla de sintonía (o pulsar los botones de subir/bajar frecuencia) ajusta la frecuencia del oscilador local:
 
-> **Información clave:** El oscilador local es la entrada del mezclador que se varía o sintoniza para convertir señales de diferentes frecuencias a una frecuencia intermedia (“IF”). {{< link id="G8B01" >}}
+> **Información clave:** El oscilador local es la entrada del mezclador que es variada o sintonizada para convertir señales de diferentes frecuencias a una frecuencia intermedia (“IF”). {{< link id="G8B01" >}}
 
 Piensa en sintonizar de 14.230 MHz a 14.280 MHz:
 

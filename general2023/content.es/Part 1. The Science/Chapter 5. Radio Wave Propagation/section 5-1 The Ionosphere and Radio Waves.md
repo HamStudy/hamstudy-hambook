@@ -17,7 +17,7 @@ Aunque a menudo decimos que las ondas de radio “rebotan” en la ionosfera, en
 
 La ionosfera no es una manta uniforme; piensa en ella más bien como un bizcocho de varias capas, en el que cada capa tiene propiedades distintas y afecta tus señales de manera diferente. {{< link id="G3C01" >}}
 
-> **Información clave:** La región (capa) D es la región ionosférica más cercana a la superficie de la Tierra.
+> **Información clave:** La región D (capa D) es la región ionosférica que está más cerca de la superficie de la Tierra.
 
 ![Subiendo desde la superficie de la Tierra, las regiones diurnas son D, E, F uno y F dos. La D es la más baja y la F dos es la más alta. De noche, la región D se debilita mucho, la región E se debilita y queda una sola región F en lugar de las regiones F uno y F dos separadas. Los bloques muestran su orden, no las alturas ni los grosores exactos, ni límites bien definidos.](../../../images/s5-1-ionosphere-es.svg)
 {.img-centered .mw-70 .img-mobile-full caption="Las regiones y su separación son esquemáticas."}
@@ -27,8 +27,8 @@ La ionosfera no es una manta uniforme; piensa en ella más bien como un bizcocho
 Ubicada entre 30 y 55 millas de altura, la región D se ioniza mucho más con la luz del día y se debilita muchísimo después del anochecer. Piensa en ella como una manta mojada que el Sol les tira encima a tus señales de frecuencias más bajas durante el día. {{< link id="G3C11" >}} {{< link id="G3C05" >}}
 
 > **Información clave:** 
-> - La región D es la *más absorbente para las señales por debajo de 10 MHz* durante las horas diurnas
-> - La comunicación a larga distancia en las *bandas de 40, 60, 80 y 160 metros* es más difícil durante el día porque la región D absorbe estas señales de frecuencias más bajas
+> - La capa D es la región ionosférica *más absorbente para las señales por debajo de 10 MHz* durante las horas diurnas
+> - La comunicación a larga distancia en las *bandas de 40, 60, 80 y 160 metros* es más difícil durante el día porque la capa D absorbe las señales en esas frecuencias durante las horas diurnas
 
 Esto es lo que pasa: tu señal de 80 metros, que funcionaba de maravilla para alcanzar estaciones lejanas al amanecer, es absorbida por la región D antes de poder llegar a las capas reflectoras más altas. Cuando cae la noche y baja la ionización de la región D, esas mismas bandas de repente cobran vida con señales de todo el mundo. Esta transformación diaria es la razón por la que los operadores con experiencia planifican su operación en las bandas bajas alrededor del amanecer y el atardecer: trabajan con la naturaleza, no en contra de ella.
 
@@ -97,7 +97,7 @@ Mientras la MUF marca el techo, la LUF marca el piso por debajo del cual tus se�
 > **Información clave:** 
 > - LUF significa la *frecuencia mínima utilizable* (“Lowest Usable Frequency”) para las comunicaciones entre dos puntos específicos
 > - Las ondas de radio con frecuencias *por debajo de la LUF se atenúan (se debilitan)* antes de llegar a su destino (la versión en español del examen lo expresa como que “son completamente absorbidas por la ionosfera”)
-> - Cuando la LUF es mayor que la MUF, *no es posible la propagación por onda ionosférica ordinaria* en ese trayecto
+> - Cuando la LUF es mayor a la MUF, *no es posible la propagación por onda ionosférica ordinaria* en ese trayecto
 
 La región D es la principal culpable. Durante el día, absorbe las señales de baja frecuencia antes de que puedan llegar a las capas F reflectoras. De noche, a medida que se debilita la absorción de la región D, la LUF a menudo baja. El ruido, la potencia del transmisor, las antenas y la calidad de señal requerida también la afectan. Por eso 80 metros funciona mal para DX al mediodía pero cobra vida después de la puesta del sol: el piso de absorción ha bajado.
 

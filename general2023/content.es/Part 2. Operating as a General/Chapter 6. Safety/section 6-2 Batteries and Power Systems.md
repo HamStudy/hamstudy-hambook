@@ -51,7 +51,7 @@ Operar HF desde tu vehículo puede ser muy divertido cuando vas de pasajero y pu
 
 Para la mayoría de los radios móviles, planifica una conexión dedicada, con fusible, a la batería del vehículo.
 
-> **Información clave:** La mejor conexión de potencia directa, con fusible, para una instalación de HF móvil de 100 vatios es a la batería utilizando un alambre de gran calibre. {{< link id="G4E03" >}}
+> **Información clave:** La mejor conexión de potencia directa, con fusibles, para una instalación de HF móvil de 100 vatios es a la batería utilizando un alambre de gran calibre. {{< link id="G4E03" >}}
 
 Dimensiona el cableado de energía tanto para el consumo de corriente del radio como para la longitud del tramo: los tramos más largos necesitan cable más grueso para limitar la caída de voltaje. Coloca un fusible en el cable positivo, cerca de la batería. Escoge su capacidad para proteger el cable además de alimentar el radio. Ese fusible protege contra un cortocircuito a lo largo del cable, no solo contra una falla dentro del radio. Mantén el cableado lejos de piezas calientes o en movimiento, y protégelo con un pasacables de goma (“grommet”) dondequiera que atraviese un panel de metal, para que la vibración no desgaste el aislamiento.
 
@@ -72,7 +72,7 @@ La capacidad de los enchufes de accesorios varía, y muchos no pueden suministra
 Lejos de tu vehículo o de un receptáculo, la luz del sol te da otra forma de reponer la carga de la batería de la estación. Una placa solar (en el examen: panel solar) convierte la luz en energía eléctrica usando celdas fotovoltaicas, pero una sola celda no puede dar suficiente voltaje para cargar una batería de 12 voltios.
 
 > **Información clave:**
-> - Una celda fotovoltaica de silicio totalmente iluminada tiene un voltaje aproximado en circuito abierto de 0.5 V CC. {{< link id="G4E09" >}}
+> - Una célula fotovoltaica de silicio totalmente iluminada tiene un voltaje aproximado en circuito abierto de 0.5 V CC. {{< link id="G4E09" >}}
 > - El examen describe las celdas individuales de un panel solar como conectadas en una configuración en serie-paralelo. {{< link id="G4E08" >}}
 
 *Circuito abierto* significa medido sin ninguna carga conectada. No es una promesa de que la celda mantendrá ese voltaje mientras suministra cualquier cantidad de corriente que le pidas.

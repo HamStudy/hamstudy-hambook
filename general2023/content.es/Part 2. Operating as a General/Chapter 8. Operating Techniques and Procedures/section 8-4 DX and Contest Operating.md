@@ -19,7 +19,7 @@ Para esa llamada, una estación en Canadá o Alaska cuenta; el contacto no tiene
 
 Los planes de bandas voluntarios a veces también reservan ventanas de operación para DX. Un ejemplo está en 6 metros, más allá de las bandas de HF:
 
-> **Información clave:** Según el plan de bandas voluntario, las estaciones de EE. UU. dentro de los 48 estados contiguos que operan entre 50.1 y 50.125 MHz solo deben hacer contactos con estaciones fuera de los 48 estados contiguos. {{< link id="G2B08" >}}
+> **Información clave:** Según la restricción voluntaria del plan de banda, las estaciones de EE. UU. que transmiten dentro de los 48 estados contiguos en el segmento de banda de 50.1 MHz a 50.125 MHz solo deben hacer contactos con estaciones fuera de los 48 estados contiguos. {{< link id="G2B08" >}}
 
 #### Cómo encontrar el rumbo de la antena
 
@@ -27,7 +27,7 @@ Si usas una antena direccional, puede que un mapamundi rectangular común no mue
 
 > **Información clave:**
 > - Un mapa con proyección azimutal muestra los rumbos y distancias reales desde una ubicación en particular. {{< link id="G2D04" >}}
-> - Para un contacto por el paso largo (“long path”), apunta una antena direccional a 180 grados del rumbo del paso corto hacia la estación. {{< link id="G2D06" >}}
+> - Para un contacto por el paso largo (“long path”), apunta una antena direccional a 180 grados desde el rumbo del paso corto hacia la estación. {{< link id="G2D06" >}}
 
 El mapa centrado en la estación que se usa para esto es un mapa *azimutal equidistante*. Escoge uno centrado en tu ubicación y luego lee el rumbo desde su centro hasta el destino. El rumbo se refiere al norte verdadero, así que toma en cuenta la declinación magnética —la diferencia entre el norte verdadero y el norte magnético— si usas una brújula para alinear la antena.
 
@@ -41,7 +41,7 @@ Llama durante el período de escucha y luego escucha la respuesta. Si el operado
 
 A medida que cambian las condiciones, puede que estaciones en contactos separados empiecen a escucharse entre sí. Puede que ningún grupo hubiera escuchado al otro cuando comenzó su contacto:
 
-> **Información clave:** Si la propagación cambia durante un contacto y crea interferencia de otras estaciones en la frecuencia, intenta resolver el problema con ellas de manera mutuamente aceptable. {{< link id="G2B03" >}}
+> **Información clave:** Si la propagación cambia durante un contacto creando interferencia de otras estaciones que están usando la frecuencia, intenta resolver el problema de interferencia con las demás estaciones de manera mutuamente aceptable. {{< link id="G2B03" >}}
 
 Un grupo puede moverse a otra frecuencia libre, o los operadores pueden acordar turnarse. Ponte de acuerdo sobre el cambio y verifica la nueva frecuencia antes de usarla. Una red (“net”) programada, una operación de DX o un concurso no otorgan acceso exclusivo a una frecuencia.
 

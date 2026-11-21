@@ -15,7 +15,7 @@ Estas diferencias plantean dos preguntas separadas: ¿permiten las reglas esa tr
 
 La radioafición no es un servicio de radiodifusión general, pero las reglas permiten ciertos tipos específicos de transmisión unidireccional. La *práctica de código Morse* es un ejemplo:
 
-> **Información clave:** Están permitidas las transmisiones unidireccionales para ayudar a las personas que están aprendiendo el código Morse Internacional. {{< link id="G1B05" >}}
+> **Información clave:** Están permitidas las transmisiones unidireccionales para ayudar a aprender el código Morse Internacional. {{< link id="G1B05" >}}
 
 Por lo general, las estaciones de radioaficionado no pueden retransmitir señales de otro servicio de radio, pero las reglas permiten esta excepción limitada:
 
@@ -27,7 +27,7 @@ Por ejemplo, un operador puede compartir información de propagación del gobier
 
 Un radiofaro proporciona una señal que otros operadores pueden usar para *investigar un trayecto de radio*:
 
-> **Información clave:** La observación de la propagación y la recepción es un propósito de una estación radiofaro (“beacon”). {{< link id="G1B03" >}}
+> **Información clave:** La observación de la propagación y recepción es un propósito de una estación de radiofaro (“beacon”). {{< link id="G1B03" >}}
 
 Importa cómo se controla el radiofaro. El **punto de control** es el lugar desde el cual el operador de control dirige la estación. Con **control automático**, unos dispositivos y procedimientos mantienen la estación dentro de las reglas sin que el operador de control esté en el punto de control. El titular de la licencia y el operador de control siguen siendo responsables.
 
@@ -37,9 +37,9 @@ Importa cómo se controla el radiofaro. El **punto de control** es el lugar desd
 Normalmente, la Comisión Federal de Comunicaciones (FCC) permite el control automático de radiofaros de HF solo dentro de un rango específico. Aplican otros dos límites para los radiofaros:
 
 > **Información clave:**
-> - Se permite la operación de radiofaros con control automático en HF entre 28.20 y 28.30 MHz. {{< link id="G1B09" >}}
-> - La potencia máxima de una estación radiofaro es de 100 vatios PEP de salida. {{< link id="G1B10" >}}
-> - No más de una estación radiofaro puede transmitir en la misma banda desde la misma ubicación de la estación. {{< link id="G1B02" >}}
+> - Los radiofaros con control automático están permitidos en las frecuencias de HF de 28.20 MHz a 28.30 MHz. {{< link id="G1B09" >}}
+> - El límite de potencia para las estaciones radiofaro es una salida de 100 vatios PEP. {{< link id="G1B10" >}}
+> - Las estaciones radiofaro deben cumplir esta condición: no más de una señal de radiofaro se puede transmitir en la misma banda desde la misma ubicación de la estación. {{< link id="G1B02" >}}
 
 Un radiofaro de HF que se escuche fuera de ese rango puede estar usando otra forma de control autorizada, operando bajo las reglas de otro país o con una autorización específica.
 
@@ -50,8 +50,8 @@ La restricción de ubicación es **por banda**. Puedes tener radiofaros en banda
 Los ejemplos de portales del capítulo anterior usan otra forma de operación automática. Un portal podría intercambiar señales con otra estación con control automático o contestarle a una estación controlada por un operador. Las reglas son distintas para estos dos casos:
 
 > **Información clave:**
-> - Las estaciones controladas automáticamente pueden comunicarse con otras estaciones controladas automáticamente usando RTTY o datos en las bandas de 6 metros y de longitud de onda más corta, y en determinados segmentos de algunas bandas de HF. {{< link id="G1E11" >}}
-> - Para comunicarse con una estación digital bajo control automático fuera de los segmentos de control automático, la estación que inicia el contacto debe estar bajo control local o remoto. {{< link id="G1E03" >}}
+> - Las estaciones controladas automáticamente pueden transmitir emisiones de RTTY o datos para comunicarse con otras estaciones digitales controladas automáticamente en cualquier segmento de las bandas de longitud de onda de 6 metros y más cortas, y en determinados segmentos de algunas bandas de HF. {{< link id="G1E11" >}}
+> - Para realizar comunicaciones con una estación digital que funciona bajo control automático fuera de los segmentos de la banda de control automático, la estación que inicia el contacto debe estar bajo control local o remoto. {{< link id="G1E03" >}}
 
 Las estaciones todavía tienen que usar frecuencias y tipos de emisión que las reglas permitan. “6 metros y longitudes de onda más cortas” significa las bandas de frecuencia más alta. En HF, la [Sección 97.221(b)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-C/section-97.221) enumera los segmentos permitidos; revisa esa lista antes de montar una estación desatendida.
 
@@ -63,7 +63,7 @@ Usar software no es, por sí solo, control automático. Un operador puede usar u
 
 Puedes desarrollar un nuevo protocolo digital, pero tiene que cumplir con las reglas técnicas. Los demás operadores también necesitan tener acceso a su descripción técnica:
 
-> **Información clave:** Antes de utilizar un nuevo protocolo digital en el aire, hay que documentar públicamente sus características técnicas. {{< link id="G1C07" >}}
+> **Información clave:** Antes de utilizar un nuevo protocolo digital en el aire, se deben documentar públicamente las características técnicas del protocolo. {{< link id="G1C07" >}}
 
 Describe cómo funciona la señal, incluyendo su modulación, codificación, temporización, ancho de banda y cualquier método de corrección de errores. Revisa también las reglas sobre códigos digitales que aplican según la Sección 97.309.
 

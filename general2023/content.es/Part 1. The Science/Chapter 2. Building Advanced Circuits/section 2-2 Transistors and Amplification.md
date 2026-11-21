@@ -56,7 +56,7 @@ Las “clases” de amplificador (`A`, `B`, `AB`, `C`) describen cuándo un tran
 
 ##### Eficiencia del amplificador
 
-> **Información clave:** La eficiencia de un amplificador de potencia de RF se determina dividiendo la potencia de salida de RF por la potencia de entrada de CC. {{< link id="G7B08" >}}
+> **Información clave:** Para determinar la eficiencia de un amplificador de potencia de RF, se divide la potencia de salida de RF por la potencia de entrada de CC. {{< link id="G7B08" >}}
 >
 > $$\text{Eficiencia} = \frac{RF_{salida}}{CC_{entrada}} \cdot 100\%$$
 

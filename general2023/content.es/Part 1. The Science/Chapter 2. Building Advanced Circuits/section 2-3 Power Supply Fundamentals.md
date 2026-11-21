@@ -40,7 +40,7 @@ Como puedes ver en la comparación de formas de onda:
 
 #### Rectificación de media onda
 
-> **Información clave:** Un rectificador de media onda se caracteriza por necesitar un solo diodo. {{< link id="G7A04" >}}
+> **Información clave:** Una característica de un rectificador de media onda en una fuente de alimentación es que solo se necesita un diodo. {{< link id="G7A04" >}}
 
 ![Una fuente de AC, el diodo D1 y una carga resistiva forman un solo lazo en serie. La barra del cátodo del diodo mira hacia la carga. Durante el semiciclo que hace positivo el terminal superior de la fuente, la corriente pasa por el diodo, por la carga y regresa a la fuente. Durante el semiciclo opuesto, el diodo bloquea ese camino. Por lo tanto, la carga recibe corriente en una sola dirección y solo durante la mitad de cada ciclo de AC.](../../../images/s2-3-half-wave-rectifier-es.svg)
 {.img-med .float-right .img-bw}
@@ -70,7 +70,7 @@ El examen cubre dos diseños comunes de rectificador de onda completa: con trans
 
 ##### **Diseño con transformador con derivación central**
 
-> **Información clave:** Un circuito rectificador de onda completa con transformador con derivación central utiliza dos diodos. {{< link id="G7A03" >}}
+> **Información clave:** Un circuito rectificador de onda completa utiliza dos diodos y un transformador con derivación central. {{< link id="G7A03" >}}
 
 ![Una fuente de AC alimenta un transformador cuyo embobinado secundario tiene una conexión en su punto medio, llamada derivación central (“center tap”). Cada extremo del secundario se conecta a través de su propio diodo, D1 o D2, al mismo lado positivo de la carga. El otro lado de la carga regresa a la derivación central. Cuando el extremo superior es positivo con respecto a la derivación, conduce D1; cuando el extremo inferior es positivo, conduce D2. Ambos caminos hacen pasar la corriente por la carga en la misma dirección, así que ambos semiciclos producen pulsos de salida positivos.](../../../images/s2-3-center-tap-rectifier-es.svg)
 {.img-centered .mw-70 .img-mobile-full caption="Los dos diodos conducen en semiciclos alternos y mantienen la corriente por la carga en la misma dirección."}
@@ -131,7 +131,7 @@ Los resistores de purga (“bleeder resistors”; en el examen: *resistencia de 
 
 El transformador, el rectificador, el filtro y el regulador que hemos seguido forman una **fuente de poder lineal** tradicional. Estas fuentes funcionan bien, pero suelen ser grandes y pesadas por sus transformadores de 60 Hz y sus enormes capacitores de filtro. Las fuentes conmutadas (“switching” o “switchmode”) ofrecen una alternativa más compacta.
 
-> **Información clave:** La operación a alta frecuencia permite que las fuentes de alimentación conmutadas usen componentes más pequeños que las fuentes de alimentación lineales. {{< link id="G7A08" >}}
+> **Información clave:** En una fuente de alimentación conmutada (“switchmode power supply”), la operación a alta frecuencia permite el uso de componentes más pequeños en comparación con una fuente de alimentación lineal. {{< link id="G7A08" >}}
 
 En lugar de transformar directamente la AC de 60 Hz, una fuente conmutada típica que funciona con la AC de la casa y provee aislamiento eléctrico:
 1. Rectifica la AC de entrada para convertirla en DC

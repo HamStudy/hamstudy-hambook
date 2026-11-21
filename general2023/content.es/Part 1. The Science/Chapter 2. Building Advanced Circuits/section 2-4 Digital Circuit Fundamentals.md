@@ -22,7 +22,7 @@ Estos estados confiables permiten que los circuitos digitales hagan cálculos co
 
 Anteriormente en este capítulo vimos cómo una corriente de base pequeña controla una corriente mayor en un transistor bipolar. La conmutación digital usa dos condiciones de operación:
 
-> **Información clave:** Un transistor bipolar utilizado como interruptor opera en corte y en saturación. {{< link id="G6A07" >}}
+> **Información clave:** Los puntos de operación de un transistor bipolar utilizado como interruptor son los de saturación y de corte. {{< link id="G6A07" >}}
 
 En **corte**, fluye muy poca corriente de colector, como en un interruptor abierto (en posición de apagado). En **saturación**, el voltaje entre colector y emisor es pequeño, como en un interruptor cerrado (en posición de encendido). La carga sigue limitando la corriente. Por ejemplo, un transistor puede apagar un indicador en corte y encenderlo en saturación.
 

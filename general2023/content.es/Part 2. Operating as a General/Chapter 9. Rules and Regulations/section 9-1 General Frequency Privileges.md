@@ -23,7 +23,7 @@ Estas afirmaciones no significan que toda frecuencia no disponible para un Gener
 
 Para la voz, hay un patrón útil:
 
-> **Información clave:** Cuando a los licenciados de categoría General no se les permite utilizar toda la porción de voz de una banda, pueden usar la porción de frecuencia superior. {{< link id="G1A11" >}}
+> **Información clave:** Cuando a los licenciatarios de categoría General no se les permite utilizar toda la porción de voz de una banda, la porción de frecuencia superior está disponible para ellos. {{< link id="G1A11" >}}
 
 Por ejemplo, el segmento de fonía completo de 20 metros es 14.150–14.350 MHz; los privilegios General cubren *la parte superior, 14.225–14.350 MHz*. En 40 metros, el segmento de fonía General comienza en 7.175 MHz:
 
@@ -35,7 +35,7 @@ Ese intervalo de 40 metros está disponible para operadores Advanced y Amateur E
 
 Supón que escuchas una estación de voz en 21.300 MHz (21,300 kHz). Primero identifica la banda: 21.000–21.450 MHz es la banda de radioaficionado de 15 metros. Luego verifica el segmento de fonía General, que va de 21.275 a 21.450 MHz:
 
-> **Información clave:** 21.300 MHz está dentro de la porción de la categoría General de la banda de 15 metros. {{< link id="G1A09" >}}
+> **Información clave:** La frecuencia de 21300 kHz (21.300 MHz) está dentro de la porción de la categoría General de la banda de 15 metros. {{< link id="G1A09" >}}
 
 Está bien adentro de ese segmento de fonía, así que una señal de banda lateral única (SSB) de ancho normal cabe allí. Cerca de un borde, verifica que toda la señal quede dentro de tus privilegios, como se explica en la [Sección 7.3]({{% pageref "7.3" %}}).
 
@@ -51,7 +51,7 @@ En la operación habitual, trata los 30 metros como una banda de CW y de datos a
 
 La CW tiene un permiso más amplio en la mayoría de las bandas: los operadores de control generalmente pueden usarla dondequiera que tengan privilegios de frecuencia, sujeto a cualquier restricción especial. En 10 metros, un operador General tiene acceso a *toda la banda*:
 
-> **Información clave:** Un operador de control de categoría General puede transmitir emisiones de CW en toda la banda de 10 metros. {{< link id="G1A07" >}}
+> **Información clave:** Las estaciones con un operador de control de categoría General pueden transmitir emisiones de CW en toda la banda de 10 metros. {{< link id="G1A07" >}}
 
 Eso significa 28.000–29.700 MHz para CW. No hace que todo ese rango esté disponible para fonía; los privilegios de fonía e imagen en 10 metros comienzan en 28.300 MHz.
 
@@ -76,7 +76,7 @@ Los cuatro canales separados permiten fonía en USB, CW y las emisiones de RTTY/
 
 Algunos contactos en 10 metros usan repetidores en vez de un trayecto directo entre los dos operadores. La operación de repetidores tiene su propia restricción de frecuencia:
 
-> **Información clave:** La porción de la banda de 10 metros disponible para el uso de repetidores es la que está por encima de 29.5 MHz. {{< link id="G1A10" >}}
+> **Información clave:** La porción de la banda de 10 metros disponible para el uso de repetidores es la porción por encima de 29.5 MHz. {{< link id="G1A10" >}}
 
 Tanto la frecuencia de recepción como la de transmisión del repetidor tienen que estar permitidas para ese uso. Usa el par de frecuencias publicado del repetidor y la información de coordinación local en vez de escoger un desplazamiento (“offset”) arbitrario.
 

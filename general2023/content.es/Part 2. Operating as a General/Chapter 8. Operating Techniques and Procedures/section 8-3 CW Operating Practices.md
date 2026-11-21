@@ -15,7 +15,7 @@ Como CW usa un ancho de banda estrecho, es útil cuando las señales son débile
 
 Los contactos de CW independientes necesitan mucha menos separación de frecuencia que las conversaciones en SSB:
 
-> **Información clave:** Al seleccionar una frecuencia de transmisión en CW, debe utilizarse una separación mínima de 150 a 500 Hz de otras estaciones para reducir al mínimo la interferencia en frecuencias cercanas. {{< link id="G2B04" >}}
+> **Información clave:** Al seleccionar una frecuencia de transmisión en telegrafía (CW), debe utilizarse una separación mínima de 150 Hz a 500 Hz de otras estaciones para reducir al mínimo la interferencia a las estaciones en frecuencias cercanas. {{< link id="G2B04" >}}
 
 La separación adecuada depende de la intensidad de la señal, la velocidad de transmisión y el filtrado del receptor. Escucha antes de escoger una frecuencia y deja más espacio cuando las señales cercanas todavía interfieren.
 
@@ -36,7 +36,7 @@ Dos señales en la misma frecuencia tienen una diferencia, o frecuencia de batid
 La velocidad de un CQ te ayuda a decidir cómo contestar:
 
 > **Información clave:**
-> - La mejor velocidad para responder a un CQ en código Morse es la más rápida a la que te sientas cómodo recibiendo, pero no más rápida que la del CQ. {{< link id="G2C05" >}}
+> - La mejor velocidad para responder a un CQ en código Morse es la velocidad más rápida a la que te sientas cómodo recibiendo, pero no más rápida que la del CQ. {{< link id="G2C05" >}}
 > - El código Q “QRS” le pide a la otra estación que transmita más despacio. {{< link id="G2C02" >}}
 
 Si la estación llama a 15 palabras por minuto y tú copias cómodamente a 12, contesta a 12. Si puedes copiar a 25, de todos modos contesta a no más de 15. Transmitir más rápido de lo que puedes recibir puede provocar una respuesta que no podrás seguir.
@@ -87,7 +87,7 @@ Al cierre, identifica tu estación y usa SK para marcar el final del contacto. T
 
 Normalmente, un operador espera a que la otra estación termine antes de responder. El “break-in” completo añade una forma de que la estación receptora capte antes la atención de quien transmite:
 
-> **Información clave:** En la operación de CW con “break-in” completo, o QSK, las estaciones transmisoras pueden recibir entre caracteres y elementos de código. {{< link id="G2C01" >}}
+> **Información clave:** En la telegrafía con “break-in” completo (QSK), las estaciones transmisoras pueden recibir entre elementos y caracteres de código. {{< link id="G2C01" >}}
 
 El radio vuelve a recepción durante las breves pausas entre los elementos transmitidos. Durante esas pausas, quien transmite puede escuchar una respuesta de la otra estación, lo que le indica que debe parar y escuchar. Esto es una conmutación rápida entre transmisión y recepción, no una operación dúplex completa simultánea.
 

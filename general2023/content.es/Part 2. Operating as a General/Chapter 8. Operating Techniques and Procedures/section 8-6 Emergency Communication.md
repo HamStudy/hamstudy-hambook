@@ -14,7 +14,7 @@ Una llamada de auxilio puede interrumpir un contacto ordinario. Las destrezas de
 Las frecuencias de radioaficionado son compartidas. Una red (“net”) programada o una conversación recurrente no es dueña de su frecuencia habitual, pero las comunicaciones de emergencia tienen una prioridad específica:
 
 > **Información clave:**
-> - Excepto durante las emergencias, ninguna estación de radioaficionado tiene acceso prioritario a ninguna frecuencia. {{< link id="G2B01" >}}
+> - Nadie tiene acceso prioritario a ninguna frecuencia excepto durante las emergencias. {{< link id="G2B01" >}}
 > - Lo primero que debes hacer es responder a la estación en peligro y determinar qué tipo de asistencia puede ser necesaria. {{< link id="G2B02" >}}
 
 Ninguna estación es dueña de una frecuencia, pero eso no te da permiso para interferir con un contacto existente. Cuando otras estaciones ya están manejando tráfico de emergencia, dales espacio y escucha. Si escuchas a una estación en peligro entrar en tu propio contacto, responde a la petición en lugar de suponer que otra persona que esté escuchando se encargará.
@@ -29,7 +29,7 @@ Cuando varios operadores tienen reportes o peticiones, una red ayuda a organizar
 
 Una red sigue dependiendo de un trayecto de radio que funcione. La propagación o la interferencia pueden dejar inservible una frecuencia de trabajo:
 
-> **Información clave:** Una buena práctica en la gestión de redes (“net”) es disponer de una frecuencia de reserva en caso de interferencias o condiciones pobres. {{< link id="G2B10" >}}
+> **Información clave:** Una buena práctica en la gestión de redes (“net”) es disponer de una frecuencia en reserva en caso de interferencias o condiciones pobres. {{< link id="G2B10" >}}
 
 Hay que acordar tanto la frecuencia de reserva como las condiciones para moverse antes de que falle la frecuencia principal. De lo contrario, la misma interferencia que obliga al cambio puede impedir que alguien anuncie adónde ir. La alternativa de reserva tiene que usar frecuencias y modos disponibles para los operadores de control que participan. Verifica si tiene otra actividad antes de usarla.
 
@@ -45,7 +45,7 @@ QRV? pregunta “¿Estás listo?”. La respuesta QRV significa “Estoy listo�
 
 Los mensajes formales también necesitan un final claro, distinto del final de todo el contacto:
 
-> **Información clave:** El prosigno AR indica el final de un mensaje formal cuando se usa CW. {{< link id="G2C08" >}}
+> **Información clave:** El prosigno AR se envía para indicar el final de un mensaje formal cuando se usa CW. {{< link id="G2C08" >}}
 
 Envía AR como un solo prosigno continuo, como se explicó antes en este capítulo. Marca el final del mensaje; puede que los operadores todavía tengan que aclarar una palabra que se perdió o acusar recibo. Esto es distinto de SK, que termina el contacto. Usa el acuse de recibo QSL solo después de haber recibido y entendido la información.
 
@@ -70,8 +70,8 @@ Un grupo establecido te da una forma de practicar el manejo de mensajes y de apr
 RACES (Radio Amateur Civil Emergency Service, Servicio Civil de Emergencia de Radioaficionados) se rige por reglas específicas de la FCC para las comunicaciones de defensa civil:
 
 > **Información clave:**
-> - Solo una persona que tenga una licencia de operador radioaficionado emitida por la FCC puede ser el operador de control de una estación de radioaficionado que transmite en RACES para ayudar en las operaciones de socorro durante un desastre. {{< link id="G2B09" >}}
-> - Sin una autorización especial, los simulacros y ensayos rutinarios de RACES pueden llevarse a cabo durante no más de 1 hora por semana. {{< link id="G2B11" >}}
+> - Solo una persona que tenga una licencia de operador radioaficionado emitida por la FCC puede ser el operador de control de una estación de radioaficionado que transmite en RACES para ayudar en las operaciones de socorro durante una catástrofe. {{< link id="G2B09" >}}
+> - Sin una autorización especial, se pueden llevar a cabo simulacros y ensayos RACES de forma rutinaria durante no más de 1 hora por semana. {{< link id="G2B11" >}}
 
 Un cargo en el gobierno no sustituye esa licencia. La organización de defensa civil responsable tiene que certificar que el operador está inscrito y que la estación está registrada con ella, y tiene que autorizar las comunicaciones de RACES. Una licencia de radioaficionado por sí sola no convierte a un operador ni a una estación en participantes de RACES.
 

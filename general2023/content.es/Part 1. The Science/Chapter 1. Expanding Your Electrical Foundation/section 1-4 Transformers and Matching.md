@@ -25,7 +25,7 @@ Veamos las herramientas que nos ayudan a acoplar impedancias distintas:
 
 Los transformadores son dispositivos elegantes que transfieren energía entre circuitos mientras cambian las proporciones de voltaje y corriente y, en consecuencia, la impedancia. Funcionan por inducción electromagnética. Con embobinados separados, la energía puede pasar entre circuitos sin una conexión eléctrica directa. Los autotransformadores usan un solo embobinado con derivación (“tap”) y comparten una conexión eléctrica, así que el nombre “transformador” por sí solo no garantiza aislamiento.
 
-> **Información clave:** La inductancia mutua hace que aparezca un voltaje en el embobinado (devanado) secundario de un transformador cuando se conecta una fuente de voltaje de CA (“AC”) al embobinado primario. {{< link id="G5C01" >}}
+> **Información clave:** La inductancia mutua hace que aparezca un voltaje en el embobinado (devanado) secundario de un transformador cuando se conecta una fuente de CA (“AC”) al embobinado primario. {{< link id="G5C01" >}}
 
 En un transformador de dos embobinados, las bobinas primaria y secundaria comparten un núcleo. Cuando la corriente alterna fluye por el embobinado primario, crea un campo magnético cambiante que induce un voltaje en el embobinado secundario. La corriente fluye cuando una carga completa ese circuito. La relación de vueltas (espiras) entre estos embobinados determina cómo se transforman el voltaje, la corriente y la impedancia.
 
@@ -76,7 +76,7 @@ La capacidad de cambiar la impedancia hace que los transformadores sean útiles 
 
 ¿Qué pasa cuando aplicas una señal al embobinado secundario en vez de al primario? El transformador sigue funcionando, pero las relaciones de transformación se invierten:
 
-> **Información clave:** Cuando aplicas una señal de entrada al embobinado secundario de un transformador reductor (“step-down”) de voltaje 4:1, el voltaje de salida es igual al voltaje de entrada multiplicado por 4. {{< link id="G5C02" >}}
+> **Información clave:** Cuando aplicas una señal de entrada al embobinado secundario de un transformador reductor (“step-down”) de voltaje 4:1 en lugar del embobinado primario, el voltaje de entrada se multiplica por 4. {{< link id="G5C02" >}}
 
 Aquí, reductor 4:1 significa cuatro vueltas en el primario por cada vuelta en el secundario. Invertir las conexiones da la transformación opuesta sin tener que volver a embobinar el transformador. Un transformador reductor se convierte en un transformador elevador (“step-up”) cuando inviertes las conexiones, siempre que respetes sus especificaciones de voltaje, corriente y frecuencia.
 

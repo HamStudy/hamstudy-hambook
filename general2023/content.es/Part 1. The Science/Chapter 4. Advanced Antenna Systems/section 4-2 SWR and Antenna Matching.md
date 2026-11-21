@@ -66,7 +66,7 @@ Anota la frecuencia y la posición del medidor cuando compares lecturas de SWR. 
 
 Para pasar del acople en una conexión al rendimiento de un radioenlace completo, tomamos en cuenta las ganancias y pérdidas de potencia a lo largo de todo el trayecto:
 
-> **Información clave:** El análisis de un enlace (“link budget”) es la suma de la potencia del transmisor y las ganancias de las antenas menos las pérdidas del sistema tal como se observan desde el receptor. {{< link id="G8A13" >}}
+> **Información clave:** El análisis de un enlace (“link budget”) es la suma de la potencia del transmisor y la ganancia de las antenas menos las pérdidas del sistema tal como se observan desde el receptor. {{< link id="G8A13" >}}
 
 Piensa en el balance de enlace (el “análisis de un enlace” del examen) como una contabilidad de la comunicación para determinar si un enlace va a funcionar:
 

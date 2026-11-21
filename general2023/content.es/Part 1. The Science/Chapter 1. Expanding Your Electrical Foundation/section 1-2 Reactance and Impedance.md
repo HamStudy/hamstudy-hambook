@@ -48,7 +48,7 @@ La reactancia de un inductor depende de la frecuencia. Piensa en el inductor com
 
 > **Información clave:**
 > - La reactancia capacitiva es la oposición al flujo de la corriente alterna en un condensador. {{< link id="G5A04" >}}
-> - A medida que la frecuencia de la CA aplicada aumenta, la reactancia capacitiva disminuye. {{< link id="G5A06" >}}
+> - A medida que la frecuencia de la CA aumenta, la reactancia capacitiva disminuye. {{< link id="G5A06" >}}
 
 Los capacitores se resisten a los cambios de voltaje almacenando energía en un campo eléctrico. En un capacitor ideal, la corriente va 90° adelantada con respecto al voltaje.
 
@@ -88,7 +88,7 @@ La admitancia se mide en siemens (S). En paralelo, las admitancias se suman.
 Los comportamientos opuestos de los inductores y los capacitores crean una situación fascinante cuando los combinas en un circuito:
 
 > **Información clave:** 
-> - En un circuito LC en serie en resonancia, la impedancia es muy baja {{< link id="G5A01" >}}
+> - En un circuito LC en serie, la resonancia provoca que la impedancia sea muy baja {{< link id="G5A01" >}}
 > - En resonancia, la reactancia inductiva y la reactancia capacitiva son iguales y se cancelan entre sí {{< link id="G5A12" >}}
 
 Como la reactancia inductiva aumenta con la frecuencia mientras que la reactancia capacitiva disminuye, un circuito LC ideal sencillo tiene una frecuencia en la que ambas son iguales: la frecuencia de resonancia.

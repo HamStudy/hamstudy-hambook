@@ -13,7 +13,7 @@ En un contacto normal, intercambias mensajes con otro radioaficionado. Pasar un 
 
 Por lo general, puedes contactar a un radioaficionado en otro país sin que haya un acuerdo aparte entre los gobiernos. Una excepción tiene que ver con la **Unión Internacional de Telecomunicaciones (UIT, “ITU”)**, la agencia de las Naciones Unidas que coordina el uso de las radiocomunicaciones entre los países:
 
-> **Información clave:** Las estaciones de radioaficionado pueden comunicarse con radioaficionados de otros países, excepto aquellos cuyas administraciones hayan notificado a la UIT que se oponen a tales comunicaciones. {{< link id="G1B08" >}}
+> **Información clave:** Está permitido comunicarse con estaciones de radioaficionado en países fuera de las áreas administradas por la FCC cuando el contacto es con radioaficionados de cualquier país, excepto aquellos cuyas administraciones hayan notificado a la UIT que se oponen a tales comunicaciones. {{< link id="G1B08" >}}
 
 Incluso en la misma banda, lo que se te permite hacer puede variar según el país. La UIT divide el mundo en tres regiones de radio:
 
@@ -39,7 +39,7 @@ Cuando los operadores de control pasan un mensaje en nombre de otra persona, se 
 
 Un invitado puede hablar si el mensaje está permitido. El operador de control tiene que permanecer en el punto de control, vigilando y supervisando al invitado todo el tiempo. Ciertas sanciones previas pueden impedir que una persona participe:
 
-> **Información clave:** Una persona cuya licencia de radioaficionado ha sido revocada y no restablecida queda descalificada para participar en la transmisión de un mensaje de terceros. {{< link id="G1E01" >}}
+> **Información clave:** Un tercero cuya licencia de radioaficionado ha sido revocada y no restablecida queda descalificado para participar en la transmisión de un mensaje a través de una estación de radioaficionado. {{< link id="G1E01" >}}
 
 La regla también cubre ciertas suspensiones y otras restricciones impuestas como sanción. El operador de control sigue siendo responsable de la transmisión incluso cuando otra persona está hablando.
 
@@ -47,7 +47,7 @@ Por lo general, puedes enviar mensajes de terceros entre estaciones bajo la juri
 
 Donde existe un acuerdo internacional de terceros, el mensaje todavía tiene límites:
 
-> **Información clave:** Los mensajes de terceros enviados a un país con el que hay un acuerdo de terceros deben estar relacionados con la radioafición, con comentarios de carácter personal, o con emergencias o ayuda en caso de catástrofe. {{< link id="G1E05" >}}
+> **Información clave:** Los mensajes enviados a un tercero en un país con el que hay un Acuerdo de Terceros deben estar relacionados con la radioafición, comentarios de carácter personal o mensajes relativos a emergencias o ayuda en caso de catástrofe. {{< link id="G1E05" >}}
 
 Un saludo personal es distinto de usar el enlace para negocios comerciales rutinarios. Para emergencias o ayuda en caso de desastre, una regla aparte permite mensajes de terceros hacia otro país sin el acuerdo usual. Esa regla no autoriza automáticamente mensajes rutinarios durante un simulacro ni durante un evento al que se le llame emergencia.
 
@@ -57,7 +57,7 @@ Al final de un intercambio internacional de terceros, identifícate con tu indic
 
 Las mismas reglas sobre mensajes aplican cuando alejas el punto de control del transmisor:
 
-> **Información clave:** Los mensajes de terceros se pueden transmitir por control remoto bajo cualquier circunstancia en la que las normas de la FCC permitan esos mensajes. {{< link id="G1E12" >}}
+> **Información clave:** Los mensajes de terceros se pueden transmitir a través de control remoto bajo aquellas circunstancias en las que los mensajes de terceros estén autorizados por las normas de la FCC. {{< link id="G1E12" >}}
 
 Por ejemplo, un operador que controla una estación a través de un enlace por Internet puede retransmitir un mensaje personal permitido.
 
@@ -66,8 +66,8 @@ Por ejemplo, un operador que controla una estación a través de un enlace por I
 Para los privilegios de operación, fíjate en dónde está ubicado el transmisor. El operador y el transmisor pueden estar en países distintos:
 
 > **Información clave:**
-> - Para operar una estación de EE. UU. por control remoto desde fuera del país, el operador de control debe tener una licencia de operador / estación primaria de EE. UU. {{< link id="G1D05" >}}
-> - Cuando se opera por control remoto a través de Internet, desde los Estados Unidos, una estación en Sudamérica, únicamente las reglas del país donde está la estación remota rigen la operación de radioaficionado. {{< link id="G1D12" >}}
+> - Cuando se opera una estación en EE. UU. por control remoto desde fuera del país, se le exige al operador de control una licencia de operador / estación primaria de EE. UU. {{< link id="G1D05" >}}
+> - Cuando se opera por control remoto una estación en Sudamérica a través de Internet desde los Estados Unidos, se aplican únicamente las reglas del país donde está la estación remota. {{< link id="G1D12" >}}
 
 En el primer caso, la estación sigue siendo una estación de EE. UU., que opera bajo las reglas de la Comisión Federal de Comunicaciones (FCC) y con los privilegios de EE. UU. del operador de control. El país donde te encuentras puede restringir cómo te conectas a una estación remota, aunque tengas licencia de EE. UU. Verifica también las reglas locales.
 

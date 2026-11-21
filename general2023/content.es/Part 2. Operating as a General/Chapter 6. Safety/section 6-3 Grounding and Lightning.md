@@ -14,7 +14,7 @@ Esa antena que se alza hacia el cielo hace un gran trabajo atrapando ondas de ra
 Un rayo lleva una energía enorme y encontrará un camino a tierra de una forma u otra. Tu trabajo es darle un camino atractivo que no pase por tus equipos, ni por ti. El principio fundamental es sencillo: mantén el camino del rayo fuera de tu edificio y asegúrate de que todos tus sistemas de tierra estén conectados entre sí.
 
 > **Información clave:**
-> - El sistema de puesta a tierra contra rayos debe estar localizado *fuera del edificio*. {{< link id="G0B04" >}}
+> - El sistema de puesta a tierra contra rayos de la estación debe estar localizado *fuera del edificio*. {{< link id="G0B04" >}}
 > - Las varillas de tierra (“ground rods”) de protección contra rayos deben estar unidas entre sí con el resto de tierras. {{< link id="G0B11" >}}
 
 Piensa en tu casa como una zona protegida. Las tierras contra rayos, los descargadores de rayos (pararrayos de línea) y las conexiones entre ellos van todos afuera. Cuando un rayo cae en tu sistema de antena, quieres que esa energía fluya directo a la tierra sin entrar nunca por tus paredes. Durante una descarga, unas tierras separadas y sin unir pueden estar por un momento a voltajes muy distintos. Si la tierra de tu torre está a un potencial y la tierra de tu servicio eléctrico está a otro, esa diferencia tratará de igualarse, posiblemente a través de tus equipos o de ti.
@@ -44,13 +44,13 @@ Un corrientazo o una quemadura de RF de un micrófono o una carcasa es razón pa
 Para la RF, una conexión a tierra no basta por sí sola. Unir eléctricamente las carcasas de los equipos ayuda a reducir las diferencias de voltaje de RF entre ellas. Las conexiones también tienen impedancia, así que su longitud y su disposición importan; la interconexión reduce un problema en lugar de garantizar que desaparezca toda la RF no deseada.
 
 > **Información clave:**
-> - Unir todas las carcasas de los equipos entre sí ayuda a minimizar los “puntos calientes” de RF en una estación de radioaficionado. {{< link id="G4C11" >}}
+> - Unir todas las cajas de los equipos entre sí ayuda a minimizar los “puntos calientes” de RF en una estación de radioaficionado. {{< link id="G4C11" >}}
 
 La interconexión también ayuda con otro problema: corrientes no deseadas en tus conexiones de audio. Los equipos pueden estar conectados tanto por sus conductores de tierra como por las mallas (“shields”) de los cables de audio. Pequeñas diferencias de voltaje pueden empujar corriente por esos múltiples caminos y crear un *lazo de tierra* (“ground loop”). Si esa corriente le añade zumbido a tu micrófono o al audio de la computadora, el transmisor envía el zumbido junto con la señal que querías enviar.
 
 > **Información clave:**
-> - Recibir informes de zumbido (“hum”) en la señal transmitida por tu estación puede ser un síntoma de un lazo de tierra en las conexiones de audio de la estación. {{< link id="G4C10" >}}
-> - Los lazos de tierra se pueden minimizar uniendo (“bond”) entre sí las carcasas de los equipos. {{< link id="G4C09" >}}
+> - Recibir informes de zumbido (“hum”) en la señal transmitida por tu estación puede ser un síntoma de un lazo de tierra en las conexiones de audio de tu estación. {{< link id="G4C10" >}}
+> - Los efectos de los lazos de tierra se pueden evitar conectando (“bond”) juntas todas las carcasas de los equipos. {{< link id="G4C09" >}}
 
 Un informe de zumbido es una pista, no una prueba de que todo zumbido venga de un lazo de tierra. Revisa las conexiones de audio y la interconexión de los equipos en lugar de suponer que más ganancia de micrófono va a ayudar.
 
@@ -60,7 +60,7 @@ Un punto común de interconexión ayuda a reducir las diferencias de voltaje ent
 
 Más allá de los rayos y la RF, está la seguridad eléctrica básica. Los equipos alimentados por la línea eléctrica que están diseñados para una tierra de protección necesitan esa tierra: el cable verde de un cable de alimentación típico. Los equipos con doble aislamiento y los dispositivos de bajo voltaje tienen diseños distintos; no añadas ni alteres una tierra de la red eléctrica sin entender el equipo.
 
-> **Información clave:** Las carcasas metálicas de los equipos de la estación se conectan a tierra para que no puedan aparecer voltajes peligrosos en el chasis. {{< link id="G4C12" >}}
+> **Información clave:** Las cajas metálicas de los equipos de la estación se conectan a tierra para asegurar que no puedan aparecer voltajes peligrosos en el chasis. {{< link id="G4C12" >}}
 
 Cuando falla el aislamiento o un componente hace cortocircuito dentro de tu equipo, el chasis podría quedar energizado al voltaje de la línea. Una tierra de seguridad adecuada le da a la corriente de falla un camino de baja impedancia, lo que permite que el fusible o el breaker (en el examen: disyuntor) desconecte la energía. Una varilla de tierra no reemplaza el cable de tierra de protección que regresa a la fuente de suministro eléctrico. La conexión a tierra reduce el peligro; no es un permiso para tocar un equipo que sospechas que tiene una falla.
 

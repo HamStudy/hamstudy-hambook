@@ -96,7 +96,7 @@ Por lo general, menos pérdidas dan un Q más alto. Cuando cambias el filtro de 
 
 ##### Pérdida de inserción
 
-> **Información clave:** La pérdida de inserción especifica la atenuación de un filtro dentro de su banda de paso. {{< link id="G7C07" >}}
+> **Información clave:** La pérdida de inserción especifica la atenuación de un filtro dentro de su banda pasante (“passband”). {{< link id="G7C07" >}}
 
 Idealmente, un filtro dejaría pasar las señales en las frecuencias deseadas sin debilitarlas, pero los componentes del mundo real siempre introducen alguna pérdida. Una pérdida de inserción más baja conserva más de la señal deseada; el ancho de banda y el rechazo también siguen importando.
 
@@ -112,7 +112,7 @@ Un valor más alto (medido en dB) significa un mejor filtrado de la interferenci
 
 Algunos filtros cumplen una doble función: acoplan impedancias además de seleccionar frecuencias. Otros dispositivos también pueden acoplar impedancias:
 
-> **Información clave:** Los transformadores, las redes en Pi y los tramos de línea de transmisión pueden utilizarse para adaptar la impedancia en frecuencias de radio. {{< link id="G5A10" >}}
+> **Información clave:** Un transformador, una red en Pi y un tramo de línea de transmisión pueden utilizarse para adaptar la impedancia en frecuencias de radio. {{< link id="G5A10" >}}
 
 Una red de acoplamiento cambia la relación entre voltaje y corriente que se ve en su entrada, de modo que una carga distinta puede parecer la impedancia que el equipo necesita. Algunos ejemplos comunes:
 

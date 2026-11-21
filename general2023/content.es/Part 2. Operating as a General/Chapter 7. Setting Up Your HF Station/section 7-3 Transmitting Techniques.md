@@ -18,7 +18,7 @@ El habla normal contiene picos breves y fuertes y muchos sonidos más suaves, as
 Una vez que hayas ajustado bien la ganancia del micrófono, un procesador de audio (“speech processor”) puede hacer que las partes más suaves de tu voz suenen más fuertes en relación con los picos. Esto sube la potencia media transmitida sin subir la potencia pico. El control puede estar rotulado **PROC**, **COMP** o algo parecido:
 
 > **Información clave:**
-> - El propósito de un procesador de audio en un transceptor es aumentar el volumen (“loudness”) aparente de las señales de voz transmitidas. {{< link id="G4D01" >}}
+> - El propósito de un procesador de audio en un radio es aumentar el volumen (“loudness”) aparente de las señales de voz transmitidas. {{< link id="G4D01" >}}
 > - Un procesador de audio aumenta la potencia media de una señal de voz de banda lateral única (SSB). {{< link id="G4D02" >}}
 > - Los efectos de un procesador de audio mal ajustado incluyen distorsión del habla, productos de intermodulación excesivos y ruido de fondo excesivo. {{< link id="G4D03" >}}
 
@@ -70,7 +70,7 @@ El CW ofrece otra forma de enviar una señal legible cuando el SSB es difícil d
 
 Una llave manual (“straight key”) te permite controlar la duración y el espaciado de cada elemento. Con una paleta (“paddle”) y un manipulador electrónico (“keyer”), tú escoges puntos o rayas y el manipulador genera su temporización automáticamente:
 
-> **Información clave:** La función de un manipulador electrónico es la generación automática de puntos y rayas para operar CW. {{< link id="G4A10" >}}
+> **Información clave:** La función de un manipulador electrónico es la generación automática de cadenas de puntos y rayas para operar CW. {{< link id="G4A10" >}}
 
 Cuando transmites con una paleta, todavía tienes que formar los caracteres y dejar los espacios entre letras y palabras. El manipulador mantiene uniformes los elementos individuales a la velocidad que escojas.
 

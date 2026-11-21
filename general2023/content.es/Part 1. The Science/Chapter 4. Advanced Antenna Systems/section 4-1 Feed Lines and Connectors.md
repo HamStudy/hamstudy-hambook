@@ -15,7 +15,7 @@ Como Technician, aprendiste que el acople de impedancias importa y que la SWR (e
 
 Toda línea de alimentación tiene una impedancia característica determinada por su construcción física. En un cable de RF común de bajas pérdidas, su impedancia nominal es casi constante en todo el rango de frecuencias para el que fue diseñado:
 
-> **Información clave:** La impedancia característica de una línea de alimentación de conductor paralelo la determinan la distancia entre los centros de los conductores y el radio de los conductores. {{< link id="G9A01" >}}
+> **Información clave:** La impedancia característica de una línea de alimentación de antena de conductor paralelo la determinan la distancia entre los centros de los conductores y el radio de los conductores. {{< link id="G9A01" >}}
 
 La física es de una sencillez hermosa:
 - ¿Separas más los conductores? La impedancia sube.
@@ -53,7 +53,7 @@ He aquí algo que da qué pensar: podrías estar perdiendo más potencia en tu l
 
 > **Información clave:**
 > - La atenuación del cable coaxial aumenta a medida que aumenta la frecuencia. {{< link id="G9A05" >}}
-> - La pérdida de una línea de alimentación de RF se expresa normalmente en decibeles por 100 pies. {{< link id="G9A06" >}}
+> - La pérdida de una línea de alimentación de RF se expresa normalmente en decibelios por 100 pies. {{< link id="G9A06" >}}
 
 Tres culpables te roban la señal:
 1. **Efecto pelicular (“skin effect”)**: En RF, la corriente se aglomera en la superficie del conductor. A medida que sube la frecuencia, esa capa superficial se vuelve más delgada y la resistencia aumenta.

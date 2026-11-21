@@ -35,7 +35,7 @@ Para FT8 en 20 metros, el ajuste de dial usual en USB es 14.074 MHz. Las señale
 
 La sincronización determina cuándo usar esa posición:
 
-> **Información clave:** Al responder a una estación que llama CQ en FT8, busca una frecuencia libre durante la franja de tiempo alterna a la de la estación que llama. {{< link id="G2E04" >}}
+> **Información clave:** Al responder a una estación llamando CQ usando FT8, busca una frecuencia libre durante la franja de tiempo alterna de la estación que llama. {{< link id="G2E04" >}}
 
 Si la estación llama en un período de 15 segundos, tu respuesta va en el período siguiente, cuando ella está recibiendo. Observa la actividad en ambos períodos antes de escoger tu posición de transmisión. Una frecuencia que se ve libre durante el CQ puede estar ya ocupada por alguien que transmite en el período opuesto.
 
@@ -51,9 +51,9 @@ Un intercambio normal establece los indicativos, pasa los reportes de señal y a
 Winlink ofrece otra opción: enviar un mensaje escrito a través de una red para que el destinatario lo recoja más tarde, de forma muy parecida al correo electrónico común. Le puede servir a un operador que tiene conexión por radio pero no tiene acceso local a internet:
 
 > **Información clave:**
-> - Winlink es una red de radioaficionados para enviar y recibir correo electrónico por internet, una forma de radio por paquetes (“packet radio”) y una red inalámbrica capaz de operar tanto en VHF como en HF. {{< link id="G2E12" >}}
+> - Winlink es una red inalámbrica de radioaficionado para enviar y recibir correo electrónico en Internet, una forma de radio-paquete (“packet radio”) y una red inalámbrica capaz de operar tanto en las bandas de VHF como en HF. {{< link id="G2E12" >}}
 > - Un Servidor de Mensajes Remotos de Winlink también se conoce como portal (“gateway”). {{< link id="G2E13" >}}
-> - VARA es un protocolo digital que se usa con Winlink. {{< link id="G2E02" >}}
+> - VARA es un protocolo digital usado en Winlink. {{< link id="G2E02" >}}
 
 Cuando envías un mensaje por Winlink, tu estación usa un protocolo como VARA para llevarlo por radio hasta un portal. En el ejemplo de abajo, el portal reenvía el mensaje por internet al destinatario. Winlink también puede entregar mensajes solo por radio si hay una ruta disponible. Las reglas sobre estaciones automáticas y mensajes que se cubren en el próximo capítulo siguen aplicando.
 
@@ -76,7 +76,7 @@ El software de mensajería envía esa solicitud usando el protocolo seleccionado
 
 Los protocolos con conexión pueden pedir que se vuelvan a enviar los datos dañados o perdidos. Eso ayuda a completar una transferencia, pero la interferencia puede impedir que avance:
 
-> **Información clave:** La interferencia en una transmisión de PACTOR o VARA puede causar reintentos o desenganches (“timeouts”) frecuentes, pausas largas en la transmisión del mensaje o fallos al establecer una conexión. {{< link id="G2E03" >}}
+> **Información clave:** La interferencia en una transmisión de PACTOR o VARA puede causar reintentos o desenganches (“timeouts”) frecuentes, pausas largas en la transmisión del mensaje o fallo en el establecimiento de una conexión entre estaciones. {{< link id="G2E03" >}}
 
 Escucha si hay otra actividad, verifica la configuración y, cuando haga falta, prueba otro portal o frecuencia alterna adecuada. Los intentos repetidos de conexión en un canal ocupado pueden empeorar el problema.
 

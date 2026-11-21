@@ -13,7 +13,7 @@ Que una banda tenga una atribución de radioaficionado no siempre significa que 
 
 Las categorías primaria y secundaria de una atribución describen cómo los servicios de radio comparten una banda, no qué contacto entre radioaficionados tiene prioridad:
 
-> **Información clave:** Cuando el Servicio de Radioaficionados es secundario en una banda, las estaciones de radioaficionado no deben causar interferencias perjudiciales a los usuarios primarios y deben aceptar las interferencias de ellos. {{< link id="G1A06" >}}
+> **Información clave:** Cuando el Servicio de Radioaficionados es secundario en una banda, las estaciones de radioaficionado no deben causar interferencias perjudiciales a los usuarios primarios y deben aceptar las interferencias de usuarios primarios. {{< link id="G1A06" >}}
 
 En 30 metros, los radioaficionados tienen que proteger a los servicios fijos que aparecen en las reglas de compartición: enlaces de radio entre ubicaciones fijas. Si le causas interferencia perjudicial a un usuario primario, debes corregirla o dejar de transmitir, aunque hayas estado primero en la frecuencia.
 
@@ -23,7 +23,7 @@ Aceptar interferencia significa que una estación secundaria *no puede exigir pr
 
 Algunas situaciones requieren pasos adicionales para proteger a otras estaciones. Una de ellas tiene que ver con el **espectro ensanchado** (“spread spectrum”), que distribuye deliberadamente una señal sobre un ancho de banda mayor:
 
-> **Información clave:** Hay que tomar medidas específicas para evitar interferencias perjudiciales cuando se opera a menos de una milla de una estación de monitoreo de la FCC, en una banda en la que el Servicio de Radioaficionados es secundario o con emisiones de espectro ensanchado. {{< link id="G1E04" >}}
+> **Información clave:** Un operador radioaficionado con licencia debe tomar medidas específicas para evitar interferencias perjudiciales a otros usuarios o instalaciones cuando se opera a menos de una milla de una estación de monitoreo de la FCC, cuando se utiliza una banda en la que el Servicio de Radioaficionados es secundario o cuando una estación transmite emisiones de espectro ensanchado. {{< link id="G1E04" >}}
 
 Cerca de una estación de monitoreo de la Comisión Federal de Comunicaciones (FCC), incluso una señal que cumpla con las demás reglas puede interferir con su trabajo. La FCC puede restringir tu operación para proteger esa estación. Cuando usas espectro ensanchado, debes proteger las señales que usan otros tipos de modulación permitidos y aceptar la interferencia que causen. La próxima sección cubre el límite de potencia del espectro ensanchado.
 
@@ -33,7 +33,7 @@ Las precauciones que necesitas dependen de la situación. Bajar la potencia, cam
 
 Reconocer un uso establecido antes de transmitir puede ayudarte a evitar interferencias. Una red de radiofaros (“beacons”) de propagación usa estas frecuencias:
 
-> **Información clave:** Normalmente debes evitar transmitir en 14.100, 18.110, 21.150, 24.930 y 28.200 MHz porque allí funciona un sistema de radiofaros de propagación. {{< link id="G1E10" >}}
+> **Información clave:** Normalmente debes evitar transmitir en 14.100, 18.110, 21.150, 24.930 y 28.200 MHz porque un sistema de radiofaros (“beacon”) de propagación funciona en esas frecuencias. {{< link id="G1E10" >}}
 
 Los radiofaros se turnan para transmitir sus indicativos (“call signs”) siguiendo un horario que se repite. Escuchar un radiofaro ubicado en un lugar conocido te ayuda a evaluar ese trayecto de radio. Un hueco en la secuencia no es necesariamente una frecuencia sin uso; puede haber un radiofaro transmitiendo que tú no escuchas.
 
@@ -55,7 +55,7 @@ Los Monitores Voluntarios tienen un papel distinto al de los examinadores volunt
 
 Supón que una portadora continua mantiene un repetidor transmitiendo. Si usas una antena direccional para buscar la señal de salida del repetidor, llegarás al repetidor, no necesariamente a la estación que causa el problema. Para investigar la señal original, *escucha en la entrada del repetidor*:
 
-> **Información clave:** Los Monitores Voluntarios pueden ayudar a localizar esa estación comparando los rumbos de sus antenas direccionales en la frecuencia de entrada del repetidor, tomados desde sus casas, con los de otros Monitores Voluntarios. {{< link id="G2D03" >}}
+> **Información clave:** Para localizar una estación cuya portadora continua está bloqueando un repetidor en su área, los Monitores Voluntarios pueden comparar rumbos en la frecuencia de entrada desde sus posiciones con los de otros Monitores Voluntarios. {{< link id="G2D03" >}}
 
 Cada rumbo da una dirección desde un punto de recepción. Trazar varias direcciones ayuda a reducir la búsqueda al área donde se cruzan, aunque los reflejos y los errores de medición pueden hacer que la ubicación sea incierta. Incluso encontrar la fuente no prueba que la interferencia sea deliberada; la causa puede ser un transmisor que se quedó pegado transmitiendo. Anota tus observaciones y sigue el proceso de reporte en vez de confrontar a nadie.
 
@@ -63,7 +63,7 @@ Cada rumbo da una dirección desde un punto de recepción. Trazar varias direcci
 
 Si la Parte 97 no cubre una situación, de todos modos exige buena ingeniería y buenas prácticas de radioaficionado:
 
-> **Información clave:** La FCC determina qué constituye la buena ingeniería y las buenas prácticas de radioaficionado en los aspectos que no cubre específicamente la Parte 97. {{< link id="G1B11" >}}
+> **Información clave:** La FCC determina “la buena ingeniería y las buenas prácticas de radioaficionado”, tal como se aplican a la operación de una estación de radioaficionado en todos los aspectos no cubiertos específicamente por las normas de la Parte 97. {{< link id="G1B11" >}}
 
 Los métodos de operación establecidos y la orientación técnica te ayudan a tomar una decisión sensata, pero una costumbre popular no puede estar por encima de una regla. Piensa en cómo tu decisión afecta a otras estaciones. Verifica las reglas que aplican y pide orientación si no están claras.
 

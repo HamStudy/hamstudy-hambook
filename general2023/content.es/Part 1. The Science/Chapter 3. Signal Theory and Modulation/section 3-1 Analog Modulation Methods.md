@@ -47,7 +47,7 @@ Con una modulación del 100% por un solo tono sinusoidal, cerca de dos tercios d
 
 AM es particularmente susceptible a un problema llamado aplanamiento de crestas (“flat-topping”). Sobreexcitar un transmisor de AM recorta los picos de la forma de onda dejándolos planos, lo que crea un sonido áspero y distorsionado e interferencia por salpicaduras (“splatter”) en las frecuencias adyacentes.
 
-> **Información clave:** El “aplanado de crestas” (“flat-topping”) en una señal de fonía AM se refiere a la distorsión de la señal causada por un exceso de nivel de excitación (“drive”) o de voz. {{< link id="G8A10" >}}
+> **Información clave:** El “aplanado de crestas” (“flat-topping”) en una señal de fonía modulada en amplitud se refiere a la distorsión de la señal causada por un exceso de nivel de excitación (“drive”) o de voz. {{< link id="G8A10" >}}
 
 ![Una envolvente AM normal se expande y se contrae suavemente, con picos redondeados por encima y por debajo de una línea central. En el ejemplo con crestas aplanadas, los picos más grandes llegan a un límite y se quedan planos durante parte del ciclo. Tanto el borde superior como el inferior están recortados. Esas secciones aplanadas sustituyen a los picos redondeados, de modo que la envolvente ya no sigue fielmente el audio. Esta es la forma distorsionada que causa un exceso de nivel de excitación o de voz.](../../../images/s3-1-flat-topping-es.svg)
 {.img-centered .mw-60 .img-mobile-full}

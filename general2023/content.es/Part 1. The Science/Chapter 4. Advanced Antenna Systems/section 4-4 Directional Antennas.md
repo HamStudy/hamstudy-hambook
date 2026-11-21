@@ -93,7 +93,7 @@ Imagínate que estás trabajando Europa desde la costa este mientras una estaci�
 
 Todo diseño de Yagi implica concesiones. ¿Quieres la máxima ganancia? Puede que sacrifiques ancho de banda. ¿Necesitas cubrir una banda completa con SWR baja? Puede que renuncies a algo de ganancia. Lo bonito es que puedes adaptar la antena a tu estilo de operación.
 
-> **Información clave:** La ganancia hacia adelante (“forward gain”), la relación frente/espalda y el ancho de banda de la ROE de una antena Yagi se pueden optimizar ajustando la longitud física del “boom”, el número de elementos en el “boom” y la separación de cada elemento a lo largo del “boom”. {{< link id="G9C10" >}}
+> **Información clave:** La ganancia hacia adelante (“forward gain”), la relación frente/espalda y el ancho de banda de la ROE de una antena Yagi se pueden optimizar ajustando la longitud física del “boom”, el número de elementos en el “boom” y el espaciamiento de cada elemento a lo largo del “boom”. {{< link id="G9C10" >}}
 
 El modelado por computadora ha revolucionado el diseño de antenas. Las Yagis modernas se optimizan para metas específicas: los cazadores de DX podrían escoger la máxima ganancia hacia adelante, los que participan en concursos (“contests”) suelen preferir un ancho de banda amplio para cambiar de frecuencia rápido, y quienes luchan contra el ruido podrían optimizar la relación frente-espalda.
 
@@ -145,7 +145,7 @@ Gira el lazo hasta que una señal desaparezca, y sabrás que la fuente está *pe
 
 **La antena Beverage** es la antena receptora definitiva para DX en las bandas bajas: un sencillo alambre largo (de 500 a 1000 pies) montado bajo, con un resistor de terminación. {{< link id="G9D09" >}}
 
-> **Información clave:** El uso principal de una antena Beverage es la recepción direccional para las bandas de MF y las bandas bajas de HF.
+> **Información clave:** El uso principal de una antena Beverage es la recepción direccional para bandas bajas de HF y MF.
 
 Una antena Beverage transmite de forma ineficiente, pero su directividad te puede ayudar a escuchar DX débil en 160 y 80 metros por encima del ruido que llega de otras direcciones. Las DXpediciones de primer nivel a menudo instalan varias antenas Beverage en direcciones diferentes para lograr la mejor recepción.
 

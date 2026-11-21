@@ -13,7 +13,7 @@ Cuando transmites, ¿a dónde va toda esa energía de RF? La mayor parte se irra
 
 Ya viste esto en tus estudios de Technician: a diferencia de la radiación ionizante de los rayos X, que daña las moléculas directamente, la energía de RF funciona más como un horno de microondas: causa calentamiento.
 
-> **Información clave:** La energía de RF puede afectar el tejido del cuerpo humano *calentándolo*. {{< link id="G0A01" >}}
+> **Información clave:** La energía de RF puede afectar el tejido del cuerpo humano porque *calienta el tejido corporal*. {{< link id="G0A01" >}}
 
 Los campos de RF fuertes pueden calentar los tejidos, y no puedes depender de sentir calor para juzgar si la exposición es segura. Tocar un componente energizado también puede causar una quemadura, un peligro aparte que se discute más adelante. Los ojos son particularmente vulnerables porque no disipan bien el calor.
 
@@ -21,7 +21,7 @@ Los campos de RF fuertes pueden calentar los tejidos, y no puedes depender de se
 
 Tres factores trabajan juntos para determinar cuánta exposición a RF recibe una persona:
 
-> **Información clave:** La exposición a RF se determina por la *frecuencia*, la *densidad de potencia* y el *ciclo de trabajo*. {{< link id="G0A02" >}}
+> **Información clave:** La exposición a la RF de una señal transmitida se determina por su *frecuencia*, su *densidad de potencia* y su *ciclo de trabajo*. {{< link id="G0A02" >}}
 
 La **frecuencia** determina con qué eficiencia tu cuerpo absorbe la energía. El cuerpo absorbe la RF con eficiencia en parte del rango de VHF, y los límites de densidad de potencia más bajos de la FCC aplican de 30 a 300 MHz. Quizás recuerdes los 50 MHz de tus estudios de Technician: un cuarto de longitud de onda en 6 metros es de unos 1.5 metros, o alrededor de 5 pies. Es un recordatorio útil de que el tamaño del cuerpo importa, no una resonancia exacta que comparte cada persona.
 
@@ -51,8 +51,8 @@ Por ejemplo, supón que una señal SSB de 100 vatios PEP tiene un promedio de la
 La FCC requiere que te asegures de que tu estación cumple con los límites de exposición a RF. Hay tres maneras aceptadas de hacerlo:
 
 > **Información clave:**
-> - Puedes determinar que tu estación cumple con las normas de exposición a RF de la FCC por cálculo basado en el Boletín FCC OET 65, por cálculo basado en el modelado por computadora o mediante la medición de la intensidad de campo utilizando un equipo calibrado. {{< link id="G0A03" >}}
-> - Se puede utilizar un medidor de intensidad de campo calibrado con una antena calibrada para medir con precisión la intensidad de un campo de RF. {{< link id="G0A09" >}}
+> - Puedes determinar que tu estación cumple con las normas de exposición a RF de la FCC por cálculo basado en el Boletín FCC OET 65, por cálculo basado en el modelado por ordenador (computadora) o mediante la medición de la intensidad de campo utilizando un equipo calibrado. {{< link id="G0A03" >}}
+> - Se puede utilizar un medidor de intensidad de campo calibrado con una antena calibrada para medir con precisión la fuerza de un campo de RF. {{< link id="G0A09" >}}
 
 El **Boletín OET 65** es el documento oficial de orientación de la FCC para la evaluación de la exposición a RF. “OET” significa Office of Engineering and Technology (Oficina de Ingeniería y Tecnología). El boletín ofrece fórmulas y tablas que te permiten calcular la exposición esperada según tu potencia, la ganancia de la antena y la distancia. Muchas calculadoras en línea automatizan estas matemáticas, pero el resultado solo es útil cuando sus suposiciones se ajustan a tu estación, incluida la altura, la dirección y la distancia de la antena.
 
@@ -68,8 +68,8 @@ Algunas estaciones califican para una exención de la evaluación rutinaria seg�
 
 > **Información clave:**
 > - Si tu estación no cumple con los criterios de exención de exposición a la RF de la FCC, debes llevar a cabo una evaluación de exposición a la RF siguiendo el Boletín 65 de OET de la FCC. {{< link id="G0A06" >}}
-> - Un operador radioaficionado debe realizar una evaluación rutinaria de la exposición a RF cuando se requiera y prevenir la exposición humana por encima de los límites aplicables, incluso restringiendo el acceso a las zonas de alta exposición identificadas. {{< link id="G0A08" >}}
-> - Si una evaluación muestra que la energía de RF radiada excede los límites permitidos para una posible absorción humana, debes tomar medidas para prevenir la exposición humana a los campos de RF excesivos. {{< link id="G0A05" >}}
+> - Un operador radioaficionado debe realizar una evaluación rutinaria de la exposición a RF cuando se requiera y prevenir la exposición humana por encima de los límites aplicables, incluso previniendo el acceso a cualquier zona de alta exposición identificada. {{< link id="G0A08" >}}
+> - Si una evaluación de tu estación muestra que la energía de RF radiada desde tu estación excede los límites permitidos para una posible absorción humana, debes tomar medidas para prevenir la exposición humana a los campos de RF excesivos. {{< link id="G0A05" >}}
 
 “Tomar medidas” puede significar varias cosas: reducir la potencia, subir o reubicar las antenas, limitar el acceso a las zonas de alta exposición durante la transmisión o cambiar los patrones de operación.
 
@@ -78,7 +78,7 @@ Algunas estaciones califican para una exención de la evaluación rutinaria seg�
 Algunos escenarios merecen atención adicional:
 
 > **Información clave:**
-> - Si la evaluación muestra que un vecino podría recibir más del límite permitido de exposición a RF desde el lóbulo principal de una antena direccional, toma precauciones para asegurar que la antena *no pueda orientarse en su dirección cuando esté presente*. {{< link id="G0A10" >}}
+> - Si la evaluación muestra que un vecino puede estar sometido a más del límite permitido de exposición a RF desde el lóbulo principal de una antena direccional, toma precauciones para asegurar que la antena *no puede ser orientada en la dirección donde está presente*. {{< link id="G0A10" >}}
 > - Al instalar una antena de transmisión en interiores, asegúrate de que no se excedan los **límites de MPE** en las áreas ocupadas. {{< link id="G0A11" >}}
 > - Todas las estaciones con una transmisión promediada en el tiempo de más de un milivatio están sujetas a las normas de la FCC sobre exposición a RF. {{< link id="G0A12" >}}
 {.compact-block}

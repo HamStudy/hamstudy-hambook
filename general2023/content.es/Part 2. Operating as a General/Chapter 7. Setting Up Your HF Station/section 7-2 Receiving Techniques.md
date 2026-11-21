@@ -39,7 +39,7 @@ El cambio rápido de corriente durante cada chispa produce un breve pulso de ene
 
 Los sistemas de ignición no son las únicas fuentes de ruido en un vehículo:
 
-> **Información clave:** El sistema de carga de la batería, el sistema de suministro de combustible y las computadoras de control de un vehículo pueden causar interferencia en la recepción a un transceptor de HF instalado en el vehículo. {{< link id="G4E07" >}}
+> **Información clave:** El sistema de carga de la batería, el sistema de suministro de combustible y las computadoras del vehículo pueden crear interferencia en la recepción a un transceptor de HF instalado en un vehículo. {{< link id="G4E07" >}}
 
 Parte de esta interferencia consiste en pulsos; otras fuentes producen un zumbido o un chillido constante. El ruido que sigue la velocidad del motor, o que empieza y se detiene cuando un equipo cercano se prende o se apaga, puede ayudarte a identificar la fuente.
 
@@ -79,7 +79,7 @@ Escuchar te dice si una señal se entiende. El medidor S (“S meter”) te da o
 > - Un medidor S (“S meter”) mide la intensidad de la señal recibida. {{< link id="G4D04" >}}
 > - Una unidad S representa típicamente un cambio de 6 dB en la fuerza de la señal. {{< link id="G4D06" >}}
 > - Una señal que lee 20 dB sobre S9 es 100 veces más potente que una que lee S9, suponiendo que el medidor S esté correctamente calibrado. {{< link id="G4D05" >}}
-> - La potencia de salida debe aumentarse aproximadamente 4 veces para cambiar la lectura del medidor S en un receptor distante de S8 a S9. {{< link id="G4D07" >}}
+> - La potencia de salida de un transmisor debe aumentarse aproximadamente 4 veces para cambiar la lectura del medidor S en un receptor distante de S8 a S9. {{< link id="G4D07" >}}
 
 Con 6 dB por unidad S, una señal S9 representa unas cuatro veces la potencia recibida de una S8 y dieciséis veces la de una S7. Por lo tanto, cambios pequeños en esta escala pueden representar cambios grandes en la potencia. Cada aumento de 10 dB multiplica la potencia por diez, así que 20 dB corresponden a $10 \times 10 = 100$ veces la potencia. De igual manera, aumentar la salida del transmisor de 100 a 400 vatios es un cambio de aproximadamente 6 dB. Si las demás condiciones no cambian, eso equivale a más o menos una unidad S adicional en el receptor distante.
 

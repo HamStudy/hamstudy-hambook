@@ -58,7 +58,7 @@ Estos medidores también se ganan su lugar mucho después del día de la instala
 
 Un medidor de SWR es excelente para vigilar las cosas mientras operas, pero tiene dos limitaciones. Requiere que transmitas para hacer una medición, y solo muestra la SWR en la frecuencia en la que estás transmitiendo. Cuando estás construyendo, ajustando o buscando averías en una antena, lo que quieres es un instrumento que genere su propia señal de prueba de baja potencia: un analizador de antenas.
 
-> **Información clave:** Cuando se utiliza un analizador de antena para mediciones de ROE (“SWR”), deben estar conectadas la antena y la línea de alimentación. {{< link id="G4B11" >}}
+> **Información clave:** Cuando se utiliza un analizador de antena para mediciones de ROE (“SWR”), deben conectarse la antena y la línea de alimentación. {{< link id="G4B11" >}}
 
 Los analizadores te permiten probar antenas antes de instalarlas, localizar averías midiendo en distintos puntos del sistema, identificar una línea de alimentación dañada y graficar la SWR y la impedancia a lo largo de una banda. Un analizador puede ayudar con las verificaciones iniciales, pero haz las mediciones finales con la antena en su posición definitiva. Su altura y los objetos cercanos pueden cambiar el resultado. Más adelante en este capítulo profundizaremos en lo que los analizadores pueden medir.
 

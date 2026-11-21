@@ -11,13 +11,13 @@ Un contacto de voz ordinario en HF comienza de una de tres maneras: contestas un
 
 #### Ajusta la ganancia del micrófono y el VOX
 
-> **Información clave:** En un transceptor de banda lateral única (SSB), típicamente se ajusta la ganancia del audio transmitido o la ganancia del micrófono para lograr la configuración correcta del ALC. {{< link id="G2A12" >}}
+> **Información clave:** En un radio de radioaficionado de banda lateral única (SSB), típicamente se ajusta la ganancia del audio transmitido o la ganancia del micrófono para una configuración correcta del ALC. {{< link id="G2A12" >}}
 
 Ajusta la ganancia del micrófono mientras hablas normalmente, con el ajuste de potencia de RF en el nivel que piensas usar. Sigue el procedimiento del radio para el modo de voz; la indicación de ALC que recomienda puede ser distinta de la guía de configuración para modos digitales del capítulo anterior.
 
 Puedes cambiar entre transmisión y recepción con el PTT o dejar que tu voz active el cambio:
 
-> **Información clave:** La transmisión activada por voz (VOX) permite operar con manos libres, en comparación con presionar para hablar (PTT). {{< link id="G2A10" >}}
+> **Información clave:** La operación de VOX (transmisión activada por voz) permite operar con manos libres, en comparación con la operación de PTT (presionar para hablar). {{< link id="G2A10" >}}
 
 La sensibilidad del VOX determina el nivel de audio que inicia la transmisión. Cuando dejas de hablar, el retardo (“delay”) determina cuánto tiempo espera el radio antes de volver a recepción. El anti-VOX reduce la probabilidad de que el audio de la bocina del radio active la transmisión.
 
@@ -28,7 +28,7 @@ Ajusta el VOX para que el habla normal active el transmisor sin que el ruido del
 Una frecuencia que parece tranquila puede estar en uso. Puede que solo escuches un lado de un contacto, o que los participantes estén entre transmisiones. Escucha antes de llamar y deja espacio también para las señales cercanas:
 
 > **Información clave:**
-> - Al seleccionar una frecuencia de transmisión en SSB, debe utilizarse una separación mínima de 2 a 3 kHz de las estaciones en frecuencias cercanas para reducir al mínimo la interferencia. {{< link id="G2B05" >}}
+> - Al seleccionar una frecuencia de transmisión en SSB, debe utilizarse una separación mínima de 2 kHz a 3 kHz de las estaciones en frecuencias cercanas para reducir al mínimo la interferencia. {{< link id="G2B05" >}}
 > - Antes de llamar CQ en una frecuencia aparentemente vacía, envía “QRL?” en CW seguido de tu indicativo o, si utilizas fonía, pregunta si la frecuencia está en uso, seguido de tu indicativo. {{< link id="G2B06" >}}
 
 Deja más separación cuando las señales son más anchas o cuando una estación fuerte cercana todavía causa interferencia. Toma en cuenta la banda lateral y el ancho de banda que vas a transmitir, como se explicó en el capítulo anterior.
@@ -45,7 +45,7 @@ El alfabeto completo está en el [apéndice]({{% pageref "phonetics" %}}). W1ABC
 
 Para invitar a un contacto con cualquier estación disponible, llama CQ:
 
-> **Información clave:** Para indicar que buscas un contacto en HF con cualquier estación, repite “CQ” unas cuantas veces, seguido de “this is” (“esta es”) y tu indicativo varias veces; luego haz una pausa para escuchar y repite cuanto sea necesario. {{< link id="G2D05" >}}
+> **Información clave:** Para indicar que buscas un contacto en HF con cualquier estación, repite “CQ” unas cuantas veces, seguido de “esta es” (“this is”), luego tu indicativo varias veces, haz una pausa para escuchar y repite cuanto sea necesario. {{< link id="G2D05" >}}
 
 Por ejemplo:
 

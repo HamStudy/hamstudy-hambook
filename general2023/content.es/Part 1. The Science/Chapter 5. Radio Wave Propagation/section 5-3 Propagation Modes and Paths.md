@@ -15,7 +15,7 @@ Las señales de HF usan la ionosfera como una estación repetidora natural y reb
 
 La distancia que cubre cada salto depende de qué capa de la ionosfera hace la refracción. {{< link id="G3B09" >}} {{< link id="G3B10" >}}
 
-> **Información clave:** Distancia máxima de un solo salto:
+> **Información clave:** Distancia máxima a lo largo de la superficie de la Tierra cubierta normalmente en un salto:
 > - Región F2: aproximadamente *2,500 millas*
 > - Región E: aproximadamente *1,200 millas*
 
@@ -32,7 +32,7 @@ El paso largo (“long path”) va en la dirección opuesta, por el lado largo d
 
 Cuando ambos trayectos abren a la vez, puede que escuches una pista útil. {{< link id="G3B01" >}}
 
-> **Información clave:** Una característica de las señales de onda ionosférica que llegan tanto por el paso corto como por el paso largo es que se puede escuchar un *eco ligeramente retardado*.
+> **Información clave:** Una característica de las señales de onda ionosférica que llegan a tu ubicación por propagación tanto por el paso corto como por el largo es que se puede escuchar un *eco ligeramente retardado*.
 
 En nuestro ejemplo, las rutas sobre la superficie difieren en unas 11,400 millas, aproximadamente 60 milisegundos de tiempo de viaje a la velocidad de la luz. Los trayectos reales por la ionosfera son algo más largos. La llegada más tardía puede crear un *sonido hueco característico*. Es una pista para probar el rumbo opuesto de la antena direccional, aunque otros trayectos múltiples también pueden causar ecos.
 
@@ -41,10 +41,10 @@ En nuestro ejemplo, las rutas sobre la superficie difieren en unas 11,400 millas
 La zona de silencio (“skip zone”) debería estar callada: demasiado lejos para la onda terrestre y demasiado cerca para el salto normal. De vez en cuando, la propagación por dispersión (“scatter”) trae una señal débil a esa zona “muerta”. En lugar de una refracción limpia, tu señal choca con irregularidades de la ionosfera y se dispersa en varias direcciones, como la luz que da en una bola de discoteca. {{< link id="G3C06" >}} {{< link id="G3C07" >}} {{< link id="G3C08" >}} {{< link id="G3C09" >}}
 
 > **Información clave:** Características de la dispersión en HF:
-> - Produce señales con un *sonido de aleteo* (“fluttering”)
-> - Suena *distorsionada* porque la energía se dispersa a través de varios trayectos
+> - Las señales tienen un *sonido de aleteo* (“fluttering”)
+> - Las señales suenan a menudo *distorsionadas* porque la energía se dispersa hacia la zona de silencio a través de diferentes trayectos
 > - Permite que se escuchen las señales en la *zona de silencio* de la estación transmisora
-> - Las señales suelen ser *débiles* porque solo una *pequeña parte* de la energía se dispersa hacia la zona de silencio
+> - Las señales en la zona de silencio suelen ser *débiles* porque solo una *pequeña parte* de la energía de la señal se dispersa en la zona de silencio
 
 Las múltiples señales dispersas llegan con tiempos y fases ligeramente distintos y se combinan en tu receptor para producir el *inconfundible sonido ondulante* de la propagación por dispersión. La mayor parte de tu señal sigue su trayecto normal o es absorbida; solo *una fracción minúscula se dispersa de vuelta hacia la zona de silencio*, lo que explica por qué estas señales apenas sobresalen del nivel de ruido de fondo. Los modos digitales se destacan aquí, ya que pueden decodificar señales demasiado débiles para la comunicación por voz.
 
@@ -52,7 +52,7 @@ Las múltiples señales dispersas llegan con tiempos y fases ligeramente distint
 
 A veces necesitas cobertura en una región de unos cientos de millas de ancho, incluidos lugares dentro de la zona de silencio habitual. La onda ionosférica de incidencia casi vertical (NVIS) envía las señales casi directamente hacia arriba para que la ionosfera las curve de vuelta hacia estaciones cercanas. {{< link id="G3C10" >}}
 
-> **Información clave:** La propagación NVIS es propagación en MF o HF a corta distancia utilizando *ángulos de elevación elevados*.
+> **Información clave:** La propagación de onda ionosférica de incidencia casi vertical (NVIS) es propagación en ondas MF o HF a corta distancia utilizando *ángulos de elevación elevados*.
 
 Para una red (“net”) de emergencia regional en terreno montañoso, hasta un dipolo horizontal bajo puede ser útil. Una altura de 0.1 a 0.25 longitudes de onda favorece los ángulos altos que necesitas. Escoge una frecuencia por debajo de la frecuencia crítica para que haya retorno vertical, pero lo bastante alta como para evitar una absorción excesiva en la región D. De día, 40 o 60 metros pueden funcionar bien. A medida que la ionización baja después del anochecer, 80 o 160 metros pueden funcionar mejor. Prueba las bandas en tu trayecto y pregúntales a los operadores locales cuáles les funcionan para sus redes regionales.
 
@@ -75,7 +75,7 @@ Escoger la frecuencia correcta en relación con la MUF determina el éxito de la
 
 La tecnología moderna te da otra forma de revisar las condiciones de las bandas. {{< link id="G3B04" >}}
 
-> **Información clave:** Se puede determinar la propagación actual usando una red de estaciones receptoras automáticas en internet para ver dónde están siendo recibidas tus transmisiones.
+> **Información clave:** Se puede determinar la propagación actual en una banda dada desde tu estación usando una red de estaciones receptoras automáticas en Internet para ver dónde están siendo recibidas tus transmisiones.
 
 Redes como la Reverse Beacon Network y PSK Reporter muestran dónde los receptores participantes han escuchado señales. Envía un CQ en un modo que la red vigile, y los informes pueden aparecer en cuestión de segundos en la Reverse Beacon Network o en unos pocos minutos en PSK Reporter. Esa es una prueba directa de un trayecto que funciona. Que no haya informes no prueba que el trayecto esté cerrado: puede que no haya un receptor, que esté ocupado o que no pueda decodificar tu señal.
 
@@ -83,7 +83,7 @@ Redes como la Reverse Beacon Network y PSK Reporter muestran dónde los receptor
 
 Encontrar un trayecto abierto es solo parte del trabajo; tu señal también tiene que competir con el ruido. El verano trae retos particulares para la operación en HF. {{< link id="G3B12" >}}
 
-> **Información clave:** Las frecuencias más bajas de HF suelen tener altos niveles de ruido atmosférico o “estática” durante el *verano*.
+> **Información clave:** Las frecuencias de HF más bajas suelen tener altos niveles de ruido atmosférico o “estática” durante el *verano*.
 
 Las tronadas en los trópicos y en las regiones templadas generan ruido de radio que afecta a 160, 80 y 40 metros desde finales de la primavera hasta principios del otoño. Cada rayo funciona como un transmisor de banda ancha y eleva los niveles de ruido, lo que puede tapar las señales débiles. Mientras más baja la frecuencia, peor es el ruido. Los operadores suelen llamar QRN a esta estática y QRM a la interferencia de otras señales; la diferencia es ruido frente a señales que interfieren, no simplemente natural frente a hecho por el ser humano. Los filtros y los controles de ruido pueden ayudar, pero no siempre pueden separar el ruido de una señal deseada en la misma banda de paso.
 

@@ -17,7 +17,7 @@ Para un radioaficionado, esos parches oscuros son una pista visible de lo que po
 
 > **Información clave:**
 > - Números más altos de manchas solares indican generalmente una mayor probabilidad de buena propagación a frecuencias más altas.
-> - Las bandas de 15, 12 y 10 metros son las menos confiables para las comunicaciones a larga distancia durante los períodos de baja actividad solar.
+> - Las bandas de 15 metros, 12 metros y 10 metros son las menos confiables para las comunicaciones a larga distancia durante los períodos de baja actividad solar.
 > - La banda de 20 metros suele mantener la propagación mundial durante las horas diurnas en cualquier punto del ciclo solar.
 
 A medida que aumenta el número de manchas solares, el aumento de la radiación ionizante por lo general mejora las probabilidades de propagación en 15, 12 y hasta 10 metros. Cerca del pico del ciclo de actividad del Sol, que dura unos 11 años, 10 metros puede abrir a todo el mundo incluso con poca potencia y una antena sencilla. No hay ningún número de manchas solares que garantice que una banda en particular esté abierta en tu trayecto.
@@ -65,7 +65,7 @@ Esta demora convierte una crisis en una cuenta regresiva. Los servicios de meteo
 
 No todas las perturbaciones vienen de explosiones. Los agujeros coronales son regiones más frías y menos densas de la corona solar (la atmósfera exterior del Sol) con campos magnéticos abiertos. Pueden funcionar como mangas de bombero para el viento solar rápido, la corriente de partículas cargadas que sale del Sol hacia afuera; una de esas corrientes puede llegar a la Tierra cuando un agujero queda de frente a nosotros. {{< link id="G3A14" >}}
 
-> **Información clave:** La radiocomunicación de HF a larga distancia por lo general se ve perturbada por las partículas cargadas que llegan a la Tierra desde los agujeros de la corona solar.
+> **Información clave:** La comunicación en HF a larga distancia por lo general se ve perturbada por las partículas cargadas que llegan a la Tierra desde los agujeros de la corona solar.
 
 A diferencia de la furia repentina de las erupciones, los agujeros coronales causan un acoso persistente. La corriente constante de partículas sacude nuestro campo magnético día tras día y a veces perturba la propagación durante varios días. Como estos agujeros pueden durar meses y giran con el Sol, pueden traer un patrón conocido de problemas aproximadamente cada *27 días*, cada vez que un agujero persistente vuelve a quedar de frente a la Tierra.
 
@@ -96,7 +96,7 @@ El índice A resume *la actividad magnética de un día completo*. {{< link id="
 
 #### El ciclo de rotación solar
 
-> **Información clave:** Las condiciones de propagación en HF varían periódicamente en un ciclo de 26 a 28 días (el examen en español dice “aproximadamente 28 días”) causado por la rotación de las capas superficiales del Sol. {{< link id="G3A10" >}}
+> **Información clave:** Las condiciones de propagación en HF varían periódicamente en un ciclo de 26 a 28 días (el examen en español dice “aproximadamente 28 días”) causado por la rotación de las capas superficiales del Sol sobre su eje. {{< link id="G3A10" >}}
 
 A medida que el Sol gira, las mismas regiones activas (grupos de manchas solares, agujeros coronales) quedan de frente a la Tierra aproximadamente cada 27 días. Si hoy hay una propagación excelente en 10 metros gracias a un grupo específico de manchas solares, unas condiciones parecidas podrían regresar 27 días después, cuando ese grupo vuelva a quedar a la vista.
 

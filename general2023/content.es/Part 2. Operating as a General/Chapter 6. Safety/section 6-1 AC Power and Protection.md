@@ -48,7 +48,7 @@ Podemos aprovechar esta propiedad haciendo pasar la corriente por un alambre peq
 El NEC especifica qué calibres de cable son seguros para distintas cargas de corriente. **AWG** significa American Wire Gauge (calibre de alambre estadounidense); un número más pequeño significa un cable más grueso:
 
 > **Información clave:**
-> - De acuerdo con el Código Eléctrico Nacional, el tamaño mínimo de cable que se puede usar con seguridad con un disyuntor (“breaker”) de 20 amperios es AWG número 12. {{< link id="G0B02" >}}
+> - De acuerdo con el Código Eléctrico Nacional, el tamaño mínimo de cable que se puede usar con seguridad para el cableado con un disyuntor (“breaker”) de 20 amperios es AWG número 12. {{< link id="G0B02" >}}
 > - Un fusible o disyuntor (“breaker”) de 15 amperios sería apropiado para usar con un circuito que utiliza cableado AWG número 14. {{< link id="G0B03" >}}
 
 **Ejemplos comunes de cable de cobre y breaker:**
@@ -65,7 +65,7 @@ Estos ejemplos con cable de cobre suponen condiciones de instalación adecuadas;
 
 Además del calibre, importa *dónde* colocas la protección del circuito. Si te equivocas, un equipo podría parecer apagado y seguir siendo peligroso.
 
-> **Información clave:** En un circuito de 240 V CA de cuatro conductores, solo los cables activos deben conectarse a fusibles o disyuntores (“breaker”). {{< link id="G0B01" >}}
+> **Información clave:** En una conexión de cuatro conductores de un circuito de 240 V CA, solo los cables activos deben conectarse a fusibles o disyuntores (“breaker”). {{< link id="G0B01" >}}
 
 ![En este circuito de 240 voltios de cuatro cables, ambos conductores vivos pasan por un breaker enlazado antes de llegar a la carga. El breaker desconecta los dos vivos a la vez. El neutro llega a la carga sin pasar por el breaker y se mantiene separado del chasis del equipo. La tierra de protección se conecta al chasis. Esto es un concepto de protección, no un plan de cableado para una instalación.](../../../images/s6-1-hot-wire-protection-es.svg)
 {.img-centered .mw-70 .img-mobile-full caption="En este circuito de 240 V de cuatro cables, el breaker protege ambos cables vivos y el neutro se mantiene separado del chasis. Es un diagrama conceptual; sigue los códigos de cableado aplicables."}

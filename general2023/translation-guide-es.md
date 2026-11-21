@@ -273,3 +273,34 @@ s6-1-hot-wire-protection, s6-2-solar-power, s6-5-time-averaging,
 s7-1-station-signal-path, s7-3-ssb-frequency-edges, s7-5-digital-waterfall,
 s7-6-rf-sampling-path, s8-3-cw-break-in-timing, s8-5-ft8-turn-taking,
 s9-5-remote-station-jurisdiction (all `.svg`), and `circle_sine_animated` (`.gif`).
+
+## 8. Información clave wording and known Spanish-pool defects
+
+Every "Información clave" statement restates the official Spanish pool's
+question and correct answer as one sentence, reusing the pool's words (only
+grammar, the *tú* register, and the pool's own English glosses are adapted).
+For "Todas estas opciones son correctas" questions, list each option in the
+pool's wording. All statements were checked against `pool.es.json` in
+Nov 2026.
+
+Where the Spanish pool is wrong or loses meaning, the book keeps the correct
+meaning instead of copying the error:
+
+| ID | Spanish pool problem | Book |
+|---|---|---|
+| G9A08 | correct answer reads "301" | 5:1 |
+| G3B06 | "completamente absorbidas" overstates "attenuated" | "se atenúan" + note quoting the Spanish exam |
+| G3A10 | "aproximadamente 28 días" for "26- to 28-day" | 26 a 28 días + note |
+| G8A14 | "mínimo recibido" for "minimum required" | "requerido" |
+| G9B06 | "centímetros" for "inches" | "pulgadas" |
+| G2D01 | "preparados" for "enlisted" | "reclutados" |
+| G2B05 | "USB" where the English says SSB | SSB |
+| G9D03 | adds "portátil" | omitted |
+| G2C02 | "QRS" without "?" | note in 8.3 |
+| G5C02 | question drops "4:1" | keeps 4:1 |
+| G8A12 | answer is missing a word | "usando" added |
+| G8A13 | singular "ganancia de la antena" | "ganancia de las antenas" |
+| G1B04 | drops "pronóstico" (forecast) | keeps it |
+| G1E12, G2D03, G6B04 | agreement slips | corrected grammar |
+| G6A08 | "coste" (Spain) | "costo" (PR) |
+| G0A03 | "ordenador" | "ordenador (computadora)" |

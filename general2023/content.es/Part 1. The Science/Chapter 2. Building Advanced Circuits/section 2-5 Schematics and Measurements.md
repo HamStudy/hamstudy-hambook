@@ -79,7 +79,7 @@ Volvamos al ejemplo de la fuente de poder. Dos fuentes podrían mostrar lecturas
 
 Toda medición tiene una complicación: el instrumento pasa a formar parte del circuito. Conecta un voltímetro a través de un resistor y le añades otro camino a la corriente, en paralelo con ese resistor. Si el medidor consume suficiente corriente, cambia el voltaje que querías medir. Esto se llama *carga* (“loading”).
 
-> **Información clave:** Los voltímetros tienen alta impedancia de entrada para disminuir la carga en los circuitos a medir. {{< link id="G4B05" >}}
+> **Información clave:** Los voltímetros tienen alta impedancia de entrada porque disminuye la carga en los circuitos a medir. {{< link id="G4B05" >}}
 
 Un kilohmio es 1,000 ohmios. Considera dos resistores de 10 kilohmios en serie conectados a una fuente de 10 voltios. Antes de conectar un medidor, cada resistor tiene 5 voltios entre sus terminales. Un medidor con solo 10 kilohmios de resistencia de entrada, colocado en paralelo con el resistor de abajo, hace que esa combinación en paralelo sea de 5 kilohmios. Ahora el divisor tiene 10 kilohmios arriba y 5 kilohmios abajo, así que el voltaje medido pasa a ser $10 \times 5/(10+5)$, o unos 3.3 voltios. El medidor cambió el circuito.
 
