@@ -22,3 +22,6 @@ poolUpToDateAsOf: Actualizado al
 subelement: Subelemento
 poolSection: Sección
 theEnd: ¡FIN!
+figureFor: "Figura para {{ .ID }}"
+studyingAlt: Persona estudiando en su escritorio
+phoneIconAlt: Icono de HamStudy en un teléfono

@@ -47,7 +47,7 @@ Por lo general, puedes enviar mensajes de terceros entre estaciones bajo la juri
 
 Donde existe un acuerdo internacional de terceros, el mensaje todavía tiene límites:
 
-> **Información clave:** Los mensajes enviados a un tercero en un país con el que hay un Acuerdo de Terceros deben estar relacionados con la radioafición, comentarios de carácter personal o mensajes relativos a emergencias o ayuda en caso de catástrofe. {{< link id="G1E05" >}}
+> **Información clave:** Los mensajes de terceros enviados a un país con el que hay un acuerdo de terceros deben estar relacionados con la radioafición, con comentarios de carácter personal, o con emergencias o ayuda en caso de catástrofe. {{< link id="G1E05" >}}
 
 Un saludo personal es distinto de usar el enlace para negocios comerciales rutinarios. Para emergencias o ayuda en caso de desastre, una regla aparte permite mensajes de terceros hacia otro país sin el acuerdo usual. Esa regla no autoriza automáticamente mensajes rutinarios durante un simulacro ni durante un evento al que se le llame emergencia.
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="inverted-v-title inverted-v-desc">
   <title id="inverted-v-title">Un dipolo en V invertida</title>
-  <desc id="inverted-v-desc">A single tall mast supports the center feed point. Two dipole wire legs slope down to either side with a gentle sag. End insulators separate the wires from support ropes, which keep the wire ends above ground. Coax runs from the radio up to the center feed point, where it feeds the two legs.</desc>
+  <desc id="inverted-v-desc">Un solo mástil alto sostiene el punto de alimentación central. Los dos brazos de alambre del dipolo bajan hacia los lados, con una ligera curvatura por su peso. Los aisladores de los extremos separan los alambres de las cuerdas de soporte, que mantienen los extremos elevados sobre el suelo. El coaxial sube desde el radio hasta el punto de alimentación central, donde alimenta ambos brazos.</desc>
   <!-- Original vector drawing for HamBook. Light palette is also the print palette. -->
   <style>
     .background { fill: #fff; }

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="289" viewBox="0 66 640 289" role="img" aria-labelledby="title desc">
-<title id="title">El tiempo de transmisión depende del período de promedio</title><desc id="desc">A transmitter runs from minute zero to five and receives from minute five to ten. In a six-minute window starting at zero, it transmits five-sixths of the time, about 83 percent. Over ten minutes it transmits one-half the time, 50 percent.</desc>
+<title id="title">El tiempo de transmisión depende del período de promedio</title><desc id="desc">Un transmisor transmite del minuto cero al cinco y recibe del minuto cinco al diez. En un intervalo de seis minutos que comienza en cero, transmite durante cinco sextas partes del tiempo, cerca del 83 por ciento. Durante los diez minutos, transmite la mitad del tiempo, el 50 por ciento.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111"/></marker>
 <!-- Math glyphs from the KaTeX fonts already used by this book.
 The MIT License (MIT)

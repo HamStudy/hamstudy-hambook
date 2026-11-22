@@ -25,7 +25,7 @@ Para la voz, hay un patrón útil:
 
 > **Información clave:** Cuando a los licenciatarios de categoría General no se les permite utilizar toda la porción de voz de una banda, la porción de frecuencia superior está disponible para ellos. {{< link id="G1A11" >}}
 
-Por ejemplo, el segmento de fonía completo de 20 metros es 14.150–14.350 MHz; los privilegios General cubren *la parte superior, 14.225–14.350 MHz*. En 40 metros, el segmento de fonía General comienza en 7.175 MHz:
+Por ejemplo, el segmento de fonía completo de 20 metros es 14.150–14.350 MHz; los privilegios General cubren *la parte superior, 14.225–14.350 MHz*. En el segmento superior de fonía de 40 metros, los privilegios General comienzan en 7.175 MHz:
 
 > **Información clave:** Un licenciado de categoría General tiene prohibido operar como operador de control en transmisiones de 7.125 MHz a 7.175 MHz. {{< link id="G1A05" >}}
 
@@ -103,8 +103,10 @@ La siguiente tabla resume los privilegios General comunes para una estación en 
 | 12 m | 24.890–24.990 | 24.890–24.930 | 24.930–24.990 |
 | 10 m | 28.000–29.700 | 28.000–28.300 | 28.300–29.700 |
 
-Algunas áreas geográficas tienen disposiciones distintas. Las atribuciones aparte de 630 y 2200 metros también tienen [requisitos especiales en la Sección 97.303(g)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-D/section-97.303) que no se resumen aquí.
+Algunas áreas geográficas tienen disposiciones distintas. **En Puerto Rico**, por ejemplo, una estación con operador de control General también puede transmitir fonía e imagen de **7.075 a 7.100 MHz**, además del segmento de 7.175 a 7.300 MHz que aparece en la tabla. Esta autorización corresponde a estaciones de la Región 2 al sur de 20° de latitud norte, según las [Secciones 97.305(c)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-D/section-97.305) y [97.307(f)(11)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-D/section-97.307). Toda la señal debe quedar dentro del segmento autorizado. Esta disposición no amplía los privilegios General al intervalo de 7.125 a 7.175 MHz.
+
+Las atribuciones aparte de 630 y 2200 metros también tienen [requisitos especiales en la Sección 97.303(g)](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-D/section-97.303) que no se resumen aquí.
 
 Mantén una tabla de bandas actualizada cerca de tu posición de operación y verifica las frecuencias que no conozcas antes de transmitir. Una vez que la frecuencia y el modo estén permitidos, el próximo límite que debes verificar es la potencia y la instalación de antena que piensas usar.
 
-<!-- Editorial sources, checked 2026-09-26: 47 CFR 97.301, 97.303, 97.305, 97.307, 97.205; Federal Register 2026-00587 (effective 2026-02-13). -->
+<!-- Editorial sources, checked 2026-09-26: 47 CFR 97.301, 97.303, 97.305, 97.307, 97.205; Federal Register 2026-00587 (effective 2026-02-13). Puerto Rico 40-meter note checked 2026-11-21: 47 CFR 97.301(d), 97.305(c)(3)(v), and 97.307(f)(11). -->

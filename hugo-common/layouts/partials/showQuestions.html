@@ -59,7 +59,7 @@
       {{- $imagePath := printf "figures/%s" (strings.Replace $question.image ".png" ".svg") -}}
       {{- $imgId := replaceRE "\\..*$" "" $question.image -}}
       {{- if and $question.image (not (index $shownFigures $question.image)) -}}
-        {{- $figureAlt := index ($.Site.Params.figureDescriptions | default dict) (lower $imgId) | default (printf "Figure for %s" $questionID) -}}
+        {{- $figureAlt := index ($.Site.Params.figureDescriptions | default dict) (lower $imgId) | default (i18n "figureFor" (dict "ID" $questionID)) -}}
         <div class="question-figure figure-{{ $imgId }}">
           <img src="{{ $imagePath | relURL }}" alt="{{ $figureAlt }}" class="q-figure"
             style="filter: var(--icon-filter); max-width: 500px; max-height: 400px;" />
@@ -96,6 +96,9 @@
             {{- end -}}
           {{- end -}}
         </ul>
+        {{- with index ($.Site.Params.questionNotes | default dict) (lower $questionID) }}
+          <div class="question-note">{{ . | markdownify }}</div>
+        {{- end }}
       </div>
     {{- end -}}
   {{- end -}}

@@ -1,5 +1,6 @@
 const fs = require('fs/promises');
 const path = require('path');
+const { isAllChoicesAnswer } = require('../pool-utils');
 
 /**
  * @typedef {Object} PoolQuestion
@@ -41,8 +42,8 @@ function formatQuestionMarkdown(question, qId) {
     const correctAnswerLetter = question.answer;
     const correctAnswerText = question.answers[correctAnswerLetter];
     let content = '\n';
-    if (correctAnswerText.toLowerCase().includes('all of these') || 
-        correctAnswerText.toLowerCase().includes('all these choices')) {
+    if (correctAnswerText.toLowerCase().includes('all of these') ||
+        isAllChoicesAnswer(correctAnswerText)) {
         content += `**${qId}**: (${question.answer}) ${question.text}\n\n`;
         for (const [letter, text] of Object.entries(question.answers)) {
             content += `* **${letter}.**: ${text}\n`;

@@ -34,7 +34,7 @@ Si tienes oxidados tus conocimientos de Technician, o quieres un **estudio más 
 
 Para un **repaso rápido para el examen**, empieza con los recuadros de **Información clave** y los *datos del examen en cursiva*. Si aprobaste Technician hace poco, las preguntas al final de cada sección te pueden ayudar a identificar lo que es nuevo. Cuando una respuesta te sorprenda, vuelve a la explicación relacionada e inténtalo otra vez.
 
-{{< web-only >}}Al final de cada sección, el enlace **Open in HamStudy** abre una sesión de estudio con las preguntas de esa sección.{{< /web-only >}}
+{{< web-only >}}Al final de cada sección, el enlace **Abrir en HamStudy** abre una sesión de estudio con las preguntas de esa sección.{{< /web-only >}}
 
 {{< print-only >}}Los códigos QR al final de las secciones abren una sesión de estudio con las preguntas que acabas de cubrir. Escanea uno con tu celular para repasar ese material en HamStudy.{{< /print-only >}}
 

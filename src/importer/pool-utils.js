@@ -4,6 +4,13 @@ const POOL_TITLES = {
     es: (startYear, endYear, poolClass) => `Banco de preguntas de la clase ${poolClass} ${startYear}-${endYear}`,
 };
 
+// Recognize "all of the other options" answers in any pool language.
+function isAllChoicesAnswer(answerText) {
+    const normalized = String(answerText).trim().replace(/\s+/g, ' ').toLowerCase();
+    return normalized.includes('all these choices')
+        || /^todas estas opciones(?: son correctas)?[.!]?$/.test(normalized);
+}
+
 function formatPoolData(poolDoc, lang) {
     /** lang: optional language code (e.g. "es") for a translated pool */
     const startDate = new Date(poolDoc.valid_from);
@@ -38,7 +45,7 @@ function formatPoolData(poolDoc, lang) {
 
             for (const q of sec.questions) {
                 const answers = q.answers;
-                const allCorrect = answers[q.answer].toLowerCase().includes('all these choices');
+                const allCorrect = isAllChoicesAnswer(answers[q.answer]);
                 questionMap[q.id] = {
                     text: q.text,
                     fccpart: q.fccpart,
@@ -74,4 +81,5 @@ function formatPoolData(poolDoc, lang) {
 
 module.exports = {
     formatPoolData,
+    isAllChoicesAnswer,
 };

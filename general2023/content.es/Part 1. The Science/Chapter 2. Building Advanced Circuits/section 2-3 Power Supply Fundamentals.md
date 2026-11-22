@@ -70,7 +70,7 @@ El examen cubre dos diseños comunes de rectificador de onda completa: con trans
 
 ##### **Diseño con transformador con derivación central**
 
-> **Información clave:** Un circuito rectificador de onda completa utiliza dos diodos y un transformador con derivación central. {{< link id="G7A03" >}}
+> **Información clave:** Un circuito rectificador que utiliza dos diodos y un transformador con derivación central es de onda completa. {{< link id="G7A03" >}}
 
 ![Una fuente de AC alimenta un transformador cuyo embobinado secundario tiene una conexión en su punto medio, llamada derivación central (“center tap”). Cada extremo del secundario se conecta a través de su propio diodo, D1 o D2, al mismo lado positivo de la carga. El otro lado de la carga regresa a la derivación central. Cuando el extremo superior es positivo con respecto a la derivación, conduce D1; cuando el extremo inferior es positivo, conduce D2. Ambos caminos hacen pasar la corriente por la carga en la misma dirección, así que ambos semiciclos producen pulsos de salida positivos.](../../../images/s2-3-center-tap-rectifier-es.svg)
 {.img-centered .mw-70 .img-mobile-full caption="Los dos diodos conducen en semiciclos alternos y mantienen la corriente por la carga en la misma dirección."}

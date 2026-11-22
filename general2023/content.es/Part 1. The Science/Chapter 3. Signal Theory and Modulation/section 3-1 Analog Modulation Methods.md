@@ -70,7 +70,7 @@ Sin embargo, SSB tiene sus concesiones. Requiere equipos más complejos, una sin
 Una manera común de construir un transmisor de SSB usa dos circuitos clave que trabajan juntos:
 
 > **Información clave:**
-> - Un modulador balanceado produce RF modulada por una doble banda lateral. {{< link id="G7C02" >}}
+> - Un modulador balanceado produce RF modulada en doble banda lateral. {{< link id="G7C02" >}}
 > - Se usa un filtro para seleccionar una de las bandas laterales provenientes de un modulador balanceado. {{< link id="G7C01" >}}
 
 **Paso 1: el modulador balanceado:**

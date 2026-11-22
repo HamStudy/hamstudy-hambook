@@ -41,7 +41,7 @@ Los indicativos (“call signs”) contienen letras que pueden sonar parecidas e
 
 > **Información clave:** Alpha, Bravo, Charlie y Delta son ejemplos del Alfabeto Fonético de la OTAN. {{< link id="G2D07" >}}
 
-El alfabeto completo está en el [apéndice]({{% pageref "phonetics" %}}). W1ABC se convierte en “Whiskey One Alpha Bravo Charlie”. Habla con claridad y a un ritmo constante; repite la parte que el otro operador no captó en lugar de cambiar todas las palabras fonéticas.
+El alfabeto completo está en el [apéndice]({{% pageref "phonetics" %}}). W1ABC se convierte en “Whiskey One Alpha Bravo Charlie”. Puedes conversar en español, pero debes transmitir tu indicativo en inglés cuando te identifiques por voz. Habla con claridad y a un ritmo constante; repite la parte que el otro operador no captó en lugar de cambiar todas las palabras fonéticas.
 
 Para invitar a un contacto con cualquier estación disponible, llama CQ:
 
@@ -49,7 +49,7 @@ Para invitar a un contacto con cualquier estación disponible, llama CQ:
 
 Por ejemplo:
 
-> “CQ CQ CQ, this is W1ABC, Whiskey One Alpha Bravo Charlie, calling CQ and standing by.” (“CQ CQ CQ, esta es W1ABC, Whiskey Uno Alpha Bravo Charlie, llamando CQ y a la escucha”).
+> “CQ CQ CQ, this is W1ABC, Whiskey One Alpha Bravo Charlie, calling CQ and standing by.” (“CQ CQ CQ, esta es W1ABC, Whiskey One Alpha Bravo Charlie, llamando CQ y a la escucha”).
 
 La pausa para escuchar es parte de la llamada. Una estación no puede contestar mientras tú sigues transmitiendo. Cuando contestes el CQ de otra persona, espera esa pausa y da su indicativo seguido del tuyo: “W2XYZ, this is W1ABC, Whiskey One Alpha Bravo Charlie”.
 

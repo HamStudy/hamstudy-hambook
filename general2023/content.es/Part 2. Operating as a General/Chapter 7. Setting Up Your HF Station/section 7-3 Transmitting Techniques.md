@@ -39,7 +39,7 @@ Con LSB cerca del borde inferior de un segmento, la señal se extiende hacia aba
 > - Una señal LSB de 3 kHz, cuando la frecuencia portadora (“carrier”) visualizada se ajusta a 7.178 MHz, ocupa de 7.175 MHz a 7.178 MHz. {{< link id="G4D08" >}}
 > - Cuando se utiliza LSB de 3 kHz de ancho, la frecuencia portadora (“carrier”) que se muestra debe estar al menos 3 kHz por encima del borde del segmento. {{< link id="G4D10" >}}
 
-Si le restas 0.003 MHz a 7.178 MHz obtienes 7.175 MHz, el borde inferior del segmento de fonía para General en 40 metros. Si en cambio pusieras la pantalla en ese borde inferior, la banda lateral quedaría por debajo de él.
+Si le restas 0.003 MHz a 7.178 MHz obtienes 7.175 MHz, el borde inferior del segmento superior de fonía para General en 40 metros. Si en cambio pusieras la pantalla en ese borde inferior, la banda lateral quedaría por debajo de él.
 
 Con USB cerca del borde superior, deja el mismo espacio por encima de la frecuencia que muestra la pantalla:
 

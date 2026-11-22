@@ -24,6 +24,12 @@ async function convertToPdfImageProcessor(sourcePath, destPath, options = {}) {
     // }
 }
 
+// Labels for generated pages and metadata, by output language.
+const DIRECTORY_LABELS = {
+    en: { toc: 'Table of Contents', language: 'en-US' },
+    es: { toc: 'Tabla de contenido', language: 'es-PR' },
+};
+
 /**
  * Writes book content to a Hugo project structure
  * @param {Object} book - The book object with parts and sections
@@ -39,7 +45,8 @@ async function writeSingleDirectoryBook(book, outputPath, sourcePath, lang = und
     const dataDir = path.join(outputPath, 'data');
     const sourceDir = path.resolve(sourcePath);
 
-    const poolData = formatPoolData(book.pool, sourceDir);
+    const poolData = formatPoolData(book.pool, lang);
+    const labels = DIRECTORY_LABELS[lang] || DIRECTORY_LABELS.en;
 
     // Create the necessary directories
     await fs.mkdir(contentDir, { recursive: true });
@@ -204,7 +211,7 @@ async function writeSingleDirectoryBook(book, outputPath, sourcePath, lang = und
 
     // Write the table of contents with frontmatter
     const tocFrontMatter = {
-        title: "Table of Contents",
+        title: labels.toc,
         weight: 0,
         layout: "toc",
     };
@@ -224,7 +231,7 @@ async function writeSingleDirectoryBook(book, outputPath, sourcePath, lang = und
         author: book.toc?.frontMatter?.author || "Unknown Author",
         sections: sectionFiles,
         date: new Date().toISOString().split('T')[0],
-        language: book.toc?.frontMatter?.language || "en-US"
+        language: book.toc?.frontMatter?.language || labels.language
     };
 
     // Write bookImages.json for EPUB generation

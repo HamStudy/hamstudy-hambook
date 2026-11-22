@@ -111,7 +111,7 @@ Una computadora puede detectar una señal débil, pero eso no garantiza que recu
 
 ##### Corrección de errores hacia adelante (FEC)
 
-> **Información clave:** La corrección de errores hacia adelante (“FEC”) permite que el receptor corrija los errores en los datos transmitiendo información redundante con los datos. {{< link id="G8C10" >}}
+> **Información clave:** La corrección de errores hacia adelante (“FEC”) permite que el receptor corrija los errores transmitiendo información redundante con los datos. {{< link id="G8C10" >}}
 
 Es como enviar el mismo mensaje de varias maneras ligeramente distintas: si el ruido o el desvanecimiento dañan una versión, las otras aportan suficiente información para reconstruir lo que se quiso decir. ¡No hace falta retransmitir para los errores que el código puede corregir! Como ejemplo pequeño, envía 111 para representar 1. Si el ruido lo cambia a 101, un voto por mayoría todavía apunta a 1. Los códigos reales usan patrones más eficientes, y demasiados errores pueden vencerlos.
 
@@ -166,7 +166,7 @@ Al empezar a operar como General, los modos digitales te pueden ofrecer varias v
 
 - **Mayor alcance**: los modos digitales a menudo funcionan con señales demasiado débiles para la voz analógica
 - **Intercambios automatizados**: el software puede encargarse de partes de un intercambio, aunque las responsabilidades de control de la estación siguen aplicando; consulta la [Sección 9.4]({{% pageref "9.4" %}})
-- **Control de errores**: según el protocolo, la detección, la corrección o la retransmisión de errores pueden mejorar la confiabilidad de los mensajes
+- **Control de errores**: según el protocolo, la detección de errores, su corrección o la retransmisión de datos pueden mejorar la confiabilidad de los mensajes
 - **Reportes de señal**: los reportes digitales ofrecen estimados numéricos con una referencia definida
 - **Capacidades de red**: los modos digitales pueden conectarse a través de redes y portales (“gateways”)
 - **Comunicación de emergencia**: los modos digitales funcionan bien en condiciones difíciles

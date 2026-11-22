@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="409" viewBox="0 7 640 409" role="img" aria-labelledby="title desc">
-<title id="title">Regiones de la ionosfera de día y de noche</title><desc id="desc">Daytime regions in order upward are D, E, F1, and F2. At night lower-region ionization weakens greatly and a combined F region remains. Regions have gradual boundaries; diagram not to scale.</desc>
+<title id="title">Regiones de la ionosfera de día y de noche</title><desc id="desc">De día, las regiones en orden ascendente son D, E, F1 y F2. De noche, la ionización de las regiones inferiores se debilita mucho y queda una región F combinada. Los límites entre regiones son graduales; el diagrama no está a escala.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111"/></marker></defs>
 <style>text{font-family:Arial,Helvetica,sans-serif;font-size:24px;fill:#111} .small{font-size:22px} .head{font-weight:bold} .wire{fill:none;stroke:#111;stroke-width:4;stroke-linecap:round;stroke-linejoin:round} .thin{fill:none;stroke:#555;stroke-width:2.5} .dash{stroke-dasharray:8 6} .arrow{fill:none;stroke:#111;stroke-width:3;marker-end:url(#arrow)} .box{fill:#fff;stroke:#111;stroke-width:2.5} .light{fill:#eee;stroke:#555;stroke-width:2} </style>
 

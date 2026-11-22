@@ -70,7 +70,7 @@ Este método obtiene la frecuencia más alta a partir de una referencia estable.
 
 Aquí es donde el heterodinaje se complica. Las señales que están a la misma distancia por encima y por debajo del oscilador local pueden producir la misma frecuencia diferencia y, por lo tanto, la misma FI:
 
-> **Información clave:** La respuesta imagen es la interferencia de una señal al doble de la frecuencia intermedia (FI) de la señal deseada. {{< link id="G8B02" >}}
+> **Información clave:** La respuesta imagen es la interferencia de una señal cuya frecuencia está separada de la señal deseada por el doble de la frecuencia intermedia (FI). {{< link id="G8B02" >}}
 
 Veamos un ejemplo concreto. Digamos que quieres recibir 14.230 MHz usando una FI de 9 MHz. Tu oscilador local tiene que estar en una de estas frecuencias:
 

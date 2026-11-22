@@ -37,8 +37,12 @@ HamStudy `E3_2023_es`) so the reader recognizes the exam wording.
 - **Key Information blocks:** `> **Información clave:**` (exactly this,
   lowercase *clave*). The sentence(s) in a Key Information block restate an
   exam question and its correct answer: base them on the Spanish pool wording
-  given in the pool-pairs file for that section, adjusted only enough to read
-  as a statement. Keep the `{{< link id=... >}}` after the sentence.
+  given in the pool-pairs file for that section, adjusted to read as an accurate
+  statement. Preserve conditions such as center-tapped transformers, frequency
+  separations, and whose behalf a message is sent on; matching words must not
+  reverse or broaden a claim. For a source-pool error, teach the correct meaning,
+  record the exception in section 8, and add a reader-facing clarification when
+  the displayed pool could mislead. Keep the `{{< link id=... >}}` after the sentence.
 - **Typography:** Spanish opening marks `¿ ¡`. Use curly double quotes “ ”
   (as the pool does), not « ». The em dash (—) is fine for asides; don't
   overuse it. Capitalize only the first word of headings and titles (Spanish
@@ -49,8 +53,11 @@ HamStudy `E3_2023_es`) so the reader recognizes the exam wording.
 - Address the reader as **tú** (conversational, like the English and like the
   Spanish Technician HamBook). Never *vosotros*.
 - Keep the English text's tone: friendly, direct, a teacher talking to an
-  adult learner. Don't add content, jokes, or explanations that aren't in the
-  English; don't drop content. Preserve paragraph and list structure.
+  adult learner. Preserve its teaching sequence, key information, and
+  paragraph and list structure; don't drop content. Add a concise
+  clarification when needed to correct a pool error or explain a
+  Puerto Rico-specific rule; document the source and reason in the review.
+  Avoid unrelated additions and jokes.
 - Prefer natural Spanish sentence order over word-for-word calques. Avoid
   anglicisms that aren't actually used in PR (e.g. "aplicar" for "apply for
   a license" → "solicitar"; "eventualmente" meaning "finally" → "con el
@@ -60,26 +67,31 @@ HamStudy `E3_2023_es`) so the reader recognizes the exam wording.
 
 ## 3. Terminology policy
 
-Evidence: the official Spanish pool (`pool.es.json`), plus research into Puerto
-Rico ham usage: PR club sites (KP3AV, WP4LTR, Radio Club de PR / KP4MD, PRARL
-KP4ES), Negociado de Telecomunicaciones (NET) press releases, and PR press
-(Primera Hora, Metro). PR hams code-switch constantly and use many English
-terms as **masculine** nouns (el radio, el repetidor, el net, el coaxial, el
-power supply, el breaker, el upgrade).
+Evidence must distinguish the Spanish pool (`pool.es.json`), writing by Puerto
+Rican radio amateurs, and broader Puerto Rican technical usage. Sources linked
+below attest particular terms; they do not establish which term is most common
+across the community. English and Spanish terms coexist in local writing.
+Do not infer that a Spanish term is foreign to Puerto Rico merely because a
+club or magazine uses an English name. PR hams code-switch freely, and English
+terms used in Spanish are treated as **masculine** nouns (el radio, el
+repetidor, el net, el coaxial, el power supply, el breaker, el upgrade).
 
 Rules:
 
-1. **Exam wording wins inside Key Information blocks.** Those blocks restate
-   pool questions, so they use the pool's terms (e.g. *disyuntor (“breaker”)*,
-   *fuente de alimentación*, *panel solar*, *categoría General*).
+1. **Use exam wording inside Key Information blocks when it preserves the
+   correct meaning.** Those blocks restate pool questions, so they normally
+   use the pool's terms (e.g. *disyuntor (“breaker”)*, *fuente de alimentación*,
+   *panel solar*, *categoría General*). Technical accuracy takes precedence over
+   copying a defect; document exceptions in section 8.
 2. **PR usage wins in running prose** where the pool term is not what PR hams
    actually say. Where the two differ and the section's Key Information uses
    the pool term, the first prose mention in that section connects them, e.g.
    *fuente de poder (en el examen: fuente de alimentación)*, *SWR (en el
    examen: ROE)*. Do this once per section, not every time.
-   Second-pass research (Nov 2026) moved four terms to PR usage in prose:
-   SWR (not ROE), capacitor (not condensador), AC/DC (not CA/CC), and
-   *subir de clase* (not *subir de categoría*).
+   The second pass selected SWR, capacitor, AC/DC, and *subir de clase* for
+   consistent running prose. Retain these as editorial choices with bridges
+   to the pool. Local sources also use ROE and *acoplador*; the alternatives
+   are not errors merely because the book chooses another form.
 3. **Gloss the English** in parentheses with curly quotes the first time a
    glossed term appears in a section: *indicativo (“call sign”)*. After that use the
    Spanish (or the agreed form) alone. Don't gloss everything — only terms
@@ -150,7 +162,7 @@ Rules:
 | voltage | **voltaje** (not *tensión*) | |
 | current / power | corriente / potencia | |
 | resistor | resistor; resistance = **resistencia** | |
-| capacitor | prose: **capacitor**; Key Info: *condensador* (pool); bridge *capacitor (en el examen: condensador)* | PR usage (UPR labs use *capacitor* only; in PR *condensadora* is the A/C outdoor unit) |
+| capacitor | prose: **capacitor**; Key Info: *condensador* (pool); bridge *capacitor (en el examen: condensador)* | Attested in writing by WP4OV and in UPR Humacao lab material; see sources below |
 | capacitance | prose: **capacitancia** (first mention: *capacitancia (en el examen: capacidad)*); Key Info and restated questions: *capacidad* | *capacidad* alone also means "capacity"; keep pool term *sombrero de capacidad* |
 | (impedance) mismatch | **desacople** (de impedancias) (“mismatch”) | pool has no term |
 | matching | acoplamiento / acople | pool: *adaptar la impedancia* in G5A10 |
@@ -168,7 +180,7 @@ Rules:
 | forward/reverse biased | polarizado directamente / inversamente | |
 | transistor, FET, gate, drain, source | transistor, FET, puerta (“gate”), drenaje (“drain”), fuente (“source”) | pool |
 | op-amp | amplificador operacional (op-amp) | |
-| logic gate (AND/OR) | compuerta lógica AND/OR | PR: compuerta |
+| logic gate (AND/OR) | compuerta lógica AND/OR | Editorial choice; local prevalence remains unverified |
 | shift register | registro de desplazamiento | |
 | oscillator / mixer / IF / LO | oscilador / mezclador / frecuencia intermedia (FI, “IF”) / oscilador local (OL, “LO”) | |
 | image frequency | frecuencia imagen | |
@@ -195,10 +207,10 @@ Rules:
 | highway | expreso | PR |
 | error correction (FEC), checksum | corrección de errores hacia adelante (FEC), suma de comprobación | |
 | antenna tuner / matching network | **sintonizador de antena (“tuner”)**; *acoplador de antena* where pool says so; red de acoplamiento | |
-| SWR | prose: **SWR** (*la SWR*); Key Info: *ROE* (pool); bridge *SWR (en el examen: ROE)* | PR club magazine is titled “SWR” (WP4CRG); no PR source uses ROE |
+| SWR | prose: **SWR** (*la SWR*); Key Info: *ROE* (pool); bridge *SWR (en el examen: ROE)* | SWR is the editorial prose choice; WP4OV also uses ROE in SWR Magazine. Both occur in Puerto Rican ham writing |
 | SWR meter / wattmeter | medidor de SWR / vatímetro (direccional) | |
 | antenna analyzer | analizador de antenas | |
-| dummy load | **carga ficticia (“dummy load”)** | **never *carga fantasma*** (PR = phantom power draw) |
+| dummy load | **carga ficticia (“dummy load”)** | Editorial choice with an English gloss; relative local usage of alternatives remains unverified |
 | feed line | **línea de alimentación** | 4.1 may mention PR slang *bajante* once |
 | coax | **cable coaxial**, **el coaxial** (gloss “coax” once) | |
 | window line / ladder line / twin-lead | línea de escalerilla (“window line”) / línea paralela (“twin-lead”) | |
@@ -276,23 +288,26 @@ s9-5-remote-station-jurisdiction (all `.svg`), and `circle_sine_animated` (`.gif
 
 ## 8. Información clave wording and known Spanish-pool defects
 
-Every "Información clave" statement restates the official Spanish pool's
-question and correct answer as one sentence, reusing the pool's words (only
-grammar, the *tú* register, and the pool's own English glosses are adapted).
-For "Todas estas opciones son correctas" questions, list each option in the
-pool's wording. All statements were checked against `pool.es.json` in
-Nov 2026.
+"Información clave" statements restate the Spanish pool's questions and
+correct answers, reusing their wording wherever it preserves the concept.
+Retain qualifications and logical direction when combining a question and
+answer into a statement. For "Todas estas opciones son correctas" questions,
+list the substantive options; the publishing code must show those options too.
+The November 2026 review found that word matching alone had introduced errors
+in G7A03 and G1E05. The corrected statements preserve the teaching meaning.
 
 Where the Spanish pool is wrong or loses meaning, the book keeps the correct
 meaning instead of copying the error:
 
 | ID | Spanish pool problem | Book |
 |---|---|---|
-| G9A08 | correct answer reads "301" | 5:1 |
+| G9A08 | correct answer reads "301" | 5:1; reader-facing note in 4.2 and the pool appendix |
 | G3B06 | "completamente absorbidas" overstates "attenuated" | "se atenúan" + note quoting the Spanish exam |
 | G3A10 | "aproximadamente 28 días" for "26- to 28-day" | 26 a 28 días + note |
-| G8A14 | "mínimo recibido" for "minimum required" | "requerido" |
-| G9B06 | "centímetros" for "inches" | "pulgadas" |
+| G8A14 | "mínimo recibido" for "minimum required" | "requerido"; reader-facing note in 4.2 and the pool appendix |
+| G9B06 | "centímetros" for "inches" | "pulgadas"; clarified in the pool appendix |
+| G8B02 | wording can imply an absolute frequency of twice the IF | explicitly separates image and desired frequencies by twice the IF |
+| G1E05 | both pool versions describe messages sent to a third party; the ambiguity is inherited from English | "mensajes de terceros enviados a un país"; definition and pool appendix clarify the regulatory on-behalf-of meaning |
 | G2D01 | "preparados" for "enlisted" | "reclutados" |
 | G2B05 | "USB" where the English says SSB | SSB |
 | G9D03 | adds "portátil" | omitted |
@@ -304,3 +319,26 @@ meaning instead of copying the error:
 | G1E12, G2D03, G6B04 | agreement slips | corrected grammar |
 | G6A08 | "coste" (Spain) | "costo" (PR) |
 | G0A03 | "ordenador" | "ordenador (computadora)" |
+
+
+## 9. Traceable terminology evidence (reviewed 2026-11-21)
+
+These examples support local usage, not a statistical ranking of variants.
+
+| Source | What it supports | Limit |
+|---|---|---|
+| [KP3AV, Nuestros Repetidores](https://www.kp3av.net/nuestros-repetidores/) | The operator's own equipment descriptions use *fuente de poder*, *Power Supply*, *bajante*, and *repetidor*. | One operator/site; not a community survey. |
+| [Juan R. Montijo, WP4OV, “De Transmatch a ATU,” SWR Magazine, Nov. 2026, pp. 27–31](https://fliphtml5.com/kqkyd/SWR_Noviembre_2026_ES_Contenido_Enlazado/) | A Puerto Rican amateur's article uses *ROE*, *acoplador*, and *capacitores*. | Refutes “no PR source uses ROE”; does not prove ROE or SWR is more common. |
+| [UPR Humacao, FISI 3143 laboratory 2](https://mate.uprh.edu/~iramos/fisi3143/lab2.pdf) | Puerto Rican teaching material uses *capacitor*, *capacitancia*, and ac/dc notation. | Academic technical usage, not direct evidence of ham-community prevalence. |
+| [Radio Club de Puerto Rico material hosted by KP4MD](https://www.qsl.net/kp4md/rcprsp.htm) | A traceable historical club source. | KP4MD is the host's call sign, not the club call sign; historical wording is not a current frequency survey. |
+
+Terms such as *carga ficticia*, *portal*, *paleta*, *choque*, *gorjeo*, *vientos*,
+*filtro de techo*, *puerta/compuerta*, and *cifra de ruido* still need direct
+local practitioner validation before anyone claims they are the most common
+Puerto Rican ham terms. Keep clear glosses and accurate pool bridges meanwhile;
+do not replace them solely on an unsupported dialect preference.
+
+The raw `pool.es.json` remains the synchronized exam source. The Spanish pool
+appendix identifies substantive translation defects for readers, and section
+4.2 explains the G9A08 and G8A14 contradictions next to the lesson. These are
+editorial clarifications, not a claim that the exam authority has issued errata.

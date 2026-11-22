@@ -17,6 +17,29 @@ languages:
     contentDir: "content.es"
     weight: 2
     params:
+      questionNotes:
+        g1e05: >-
+          **Nota del libro:** Los mensajes de terceros se transmiten **en nombre de otra persona**; no son simplemente mensajes dirigidos a una tercera persona.
+        g2b05: >-
+          **Nota del libro:** La separación de 2 kHz a 3 kHz se refiere a **SSB**, tanto USB como LSB; el banco español dice solo USB.
+        g2c02: >-
+          **Nota del libro:** La pregunta inglesa dice **QRS?** y la española **QRS**; ambas esperan “transmitir más despacio”. Formalmente, QRS pide al otro operador que reduzca la velocidad; QRS? pregunta si tú debes reducirla.
+        g2d01: >-
+          **Nota del libro:** Se refiere a voluntarios incorporados formalmente al **Programa de Monitores Voluntarios**; “preparados” cambia el sentido de “enlisted”.
+        g3a10: >-
+          **Nota del libro:** El período de rotación solar usado en la pregunta original es de **26 a 28 días**; el banco español lo resume como aproximadamente 28 días.
+        g3b06: >-
+          **Nota del libro:** Por debajo de la frecuencia mínima utilizable, las señales se **atenúan** antes de llegar a su destino; “completamente absorbidas” es demasiado absoluto.
+        g5c02: >-
+          **Nota del libro:** La pregunta original especifica un transformador reductor con relación de vueltas **4:1**, dato omitido en español.
+        g8a14: >-
+          **Nota del libro:** El margen de enlace compara la señal recibida con el nivel mínimo **requerido** por el receptor.
+        g8b02: >-
+          **Nota del libro:** La señal imagen está **separada de la señal deseada por dos veces la FI**. No significa que su frecuencia absoluta sea dos veces la FI.
+        g9a08: >-
+          **Nota del libro:** La opción B aparece como **“301”**; el valor correcto es **5:1**. La opción A también está mal transcrita: “61” debe ser 1:1. El acople en el transmisor no cambia la ROE de la línea hacia la antena.
+        g9b06: >-
+          **Nota del libro:** Los alambres radiales de una antena vertical montada en tierra se colocan sobre la superficie o se entierran unas pocas **pulgadas**; el banco español cambia pulgadas por centímetros.
       figureDescriptions:
         g7-1: >-
           La Figura G7-1 es un diagrama esquemático con once componentes numerados. Los cables

@@ -22,3 +22,6 @@ poolUpToDateAsOf: Up to date as of
 subelement: Subelement
 poolSection: Section
 theEnd: THE END!
+figureFor: "Figure for {{ .ID }}"
+studyingAlt: Person studying at desk
+phoneIconAlt: HamStudy phone icon

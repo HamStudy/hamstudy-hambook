@@ -49,6 +49,8 @@ Una pérdida mayor crea una ilusión peligrosa. La línea con pérdidas atenúa 
 
 > **Información clave:** Si la ROE de una línea de alimentación de antena es de 5:1, y una red de ajuste (“matching network”) en el extremo del transmisor se ajusta para presentarle una ROE de 1:1 al transmisor, la ROE resultante en la línea de alimentación sigue siendo de 5:1. {{< link id="G9A08" >}}
 
+**Nota sobre G9A08:** En la versión española del banco incluida en esta edición, la opción B aparece como “301” por un error de transcripción. El valor correcto es **5:1**: el sintonizador junto al transmisor no cambia la ROE en la línea que va hacia la antena.
+
 La red de acoplamiento (el sintonizador de antena o “tuner”) transforma la impedancia que ve el transmisor para que este trabaje con la carga para la que fue diseñado. Sin embargo, entre el sintonizador y la antena, *esa SWR de 5:1 sigue existiendo*, con todas sus pérdidas. El sintonizador no cambia la frecuencia de resonancia de tu antena: un dipolo de 40 metros sigue siendo resonante en 7.150 MHz, uses o no un sintonizador.
 
 En cambio, un sintonizador adecuado en el punto de alimentación de la antena sí puede acoplar la antena a la línea de alimentación, lo que reduce la SWR y las pérdidas a lo largo de la línea. ¡La ubicación importa!
@@ -83,6 +85,8 @@ $$50-2+3-124+3-1=-71\text{ dBm}$$
 Ambas ganancias de antena usan la referencia isotrópica de la [Sección 1.5]({{% pageref "1.5" %}}), y la pérdida en el trayecto usa esa misma referencia. Esto ilustra la contabilidad, no un pronóstico para un trayecto de HF en particular.
 
 > **Información clave:** El margen de un enlace (“link margin”) es la diferencia entre el nivel de potencia recibido y el nivel de señal mínimo requerido en la entrada del receptor. {{< link id="G8A14" >}}
+
+**Nota sobre G8A14:** El banco español dice “nivel de señal mínimo recibido”. Se refiere al nivel mínimo **requerido** para recibir la señal, no a una segunda medición de la señal que llega.
 
 Este es tu colchón de seguridad contra el desvanecimiento (“fading”) y la interferencia. Si tu receptor necesita un mínimo de -100 dBm y recibe -71 dBm, tienes 29 dB de margen de enlace.
 
